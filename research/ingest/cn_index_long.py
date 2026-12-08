@@ -1,4 +1,4 @@
-"""A 股宽基指数长历史日线（ATREND 快速否证，docs/research/ATREND-plan.md）。
+"""A 股宽基指数长历史日线（ATREND 快速否证，docs/research/retired/ATREND-a-share-trend.md）。
 
 来源（公开，无需登录）：
   中证全收益指数（含分红再投资）：akshare stock_zh_index_hist_csindex，H00300 / H00905 / H00016 / H00852，2004 年起

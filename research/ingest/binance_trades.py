@@ -1,4 +1,4 @@
-"""下载 Binance U 本位永续 BTCUSDT、ETHUSDT 的公开历史数据并入库（OPP-006 第 2 轮 D4，docs/research/OPP006-ml-plan.md）。
+"""下载 Binance U 本位永续 BTCUSDT、ETHUSDT 的公开历史数据并入库（OPP-006 第 2 轮 D4，docs/research/retired/OPP-006-crypto-wick.md）。
 
 数据来源都是公开的（data.binance.vision），不需要 API Key：
   - 逐笔成交 aggTrades：月度归档，入库时聚合为 1 秒 K 线 → lake: bn_swap_1s

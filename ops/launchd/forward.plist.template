@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<!-- 前向纸面记录的 launchd 模板（由已停止的可转债前向记录改写，2026-12-08）。
+     用法：复制为 com.investment.<名字>-forward.plist，把 __NAME__ 换成方向名（如 opp007），
+     __SCRIPT__ 换成脚本路径（如 research/forward/opp007_forward.py），按需调整运行时间。
+     本机时区为北京时间。加密市场每天都开，A 股只在工作日运行（把下面的 Weekday 1～5 各写一项）。
+
+     前向脚本应遵守的约定（来自可转债前向记录的做法）：
+       - 规则直接调用回测用的同一份代码，启动时校验代码和冻结参数文件的哈希，不一致就拒绝运行；
+       - Mac 休眠或断网错过时，launchd 会在唤醒后补跑一次；当天没采到的快照记入 gaps.csv，不插值、不补采；
+       - 评估日之前只采集和重放，不打印收益（与封存段同等对待）；
+       - 数据写到 data/forward/__NAME__/。
+
+     安装：cp ops/launchd/com.investment.__NAME__-forward.plist ~/Library/LaunchAgents/ && launchctl bootstrap gui/$(id -u) ~/Library/LaunchAgents/com.investment.__NAME__-forward.plist
+     卸载：launchctl bootout gui/$(id -u)/com.investment.__NAME__-forward && rm ~/Library/LaunchAgents/com.investment.__NAME__-forward.plist -->
+<plist version="1.0">
+<dict>
+  <key>Label</key>
+  <string>com.investment.__NAME__-forward</string>
+  <key>ProgramArguments</key>
+  <array>
+    <string>/bin/zsh</string>
+    <string>-c</string>
+    <string>cd /Users/kebin/Documents/GitHub/investment &amp;&amp; chflags nohidden .venv/lib/python3.13/site-packages/*.pth; mkdir -p data/forward/__NAME__ &amp;&amp; date &gt;&gt; data/forward/__NAME__/run.log &amp;&amp; .venv/bin/python __SCRIPT__ daily &gt;&gt; data/forward/__NAME__/run.log 2&gt;&amp;1</string>
+  </array>
+  <key>StartCalendarInterval</key>
+  <!-- 每天 08:30（北京时间，即 00:30 UTC，日线收盘后半小时） -->
+  <dict><key>Hour</key><integer>8</integer><key>Minute</key><integer>30</integer></dict>
+  <key>StandardErrorPath</key>
+  <string>/Users/kebin/Documents/GitHub/investment/data/forward/__NAME__/launchd.err</string>
+</dict>
+</plist>

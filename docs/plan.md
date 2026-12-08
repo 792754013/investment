@@ -2,7 +2,7 @@
 
 - 版本：v3.0
 - 日期：2026-11-03
-- 状态：**已确认**（用户 2026-11-03 确认，第 9 节的默认值一并确认）。取代 v2，v2 已归档到 `docs/archive/plan-v2.md`；v1.1 在 `docs/archive/plan-v1.1.md`。
+- 状态：**已确认**（用户 2026-11-03 确认，第 9 节的默认值一并确认）。取代 v2，v2、v1.1 的归档文件已于 2026-12-08 删除，可在 git 提交 55fce55 中找回（`docs/archive/plan-v2.md`、`docs/archive/plan-v1.1.md`）。
 - 依据：
   - v1.1 的两期研究：OPP-001 加密资金费、OPP-002 可转债，见附录 B；
   - v2 的三次研究：OPP-003 ～ OPP-005，见附录 B；
@@ -318,7 +318,7 @@
   2. 手工执行明显做不过来，或者执行偏差已经吃掉收益；
   3. 按实际资金算，每年的净收益明显超过工程投入的时间成本。
 
-  满足后，再参考 v1.1 第 5～18 节的设计（`docs/archive/plan-v1.1.md`），只实现需要的部分。
+  满足后，再参考 v1.1 第 5～18 节的设计（已删除，见 git 提交 55fce55 中的 `docs/archive/plan-v1.1.md`），只实现需要的部分。
 
 ---
 
@@ -329,7 +329,7 @@
   - 创业板需要 24 个月交易经验和 10 万元资产；可转债需要 24 个月交易经验，以及开通前 20 个交易日日均资产 10 万元。尽早完成第一笔交易，可以开始累计交易经验。
   - 开户时问清楚各类品种的佣金和最低收费（清单见 E4）。
 - **信息优势前向记录**：不使用内幕信息，遵守所在单位的交易限制（第 5.2 节）。
-- **加密资产**：用户 2026-11-03 决定，法律风险由用户自行判断，不再作为研究和执行的前置条件。v1.1 第 23 节（`docs/archive/plan-v1.1.md`）的提示只作背景。
+- **加密资产**：用户 2026-11-03 决定，法律风险由用户自行判断，不再作为研究和执行的前置条件。v1.1 第 23 节（git 提交 55fce55 中的 `docs/archive/plan-v1.1.md`）的提示只作背景。
 - **数据**：遵守各数据来源的服务条款，控制抓取频率，只供个人研究。
 - **税务**：账本是申报依据，按所在地规定申报。
 
@@ -353,7 +353,7 @@
 - OPP-004、OPP-005 停止。
 - 加密方向不再以法律风险为前置条件，由用户自行判断。加密候选和其他增量机会一样，按准入七问（第 7 问仍为硬门槛）、G0、G1 走；第 3.2 节的非目标（纯价格预测、高频等）不变。
 - OPP-007（加密货币日线趋势跟踪，2026-11-04）：用户在 OPP-006 结论后选择这个方向。第 7 问写不出专属门槛（这是公开的风格溢价），按与 OPP-006 相同的方式破例，**2026-11-05 用户确认**。另外它是规则化趋势跟踪，不训练预测模型，但仍然属于第 1.4 节"不转向价格预测"的例外，也按用户的选择记录。G1 条件同日确认，见 `docs/research/OPP007-G1-criteria.md`。
-- OPP-006（加密永续插针）两处破例，均由用户决定、如实记录：准入第 7 问写不出专属门槛仍建卡；第 2 轮允许机器学习择时（第 1.4、3.2 节原列为不做），方案见 `docs/research/OPP006-ml-plan.md`。其他机会不适用。
+- OPP-006（加密永续插针）两处破例，均由用户决定、如实记录：准入第 7 问写不出专属门槛仍建卡；第 2 轮允许机器学习择时（第 1.4、3.2 节原列为不做），方案和结论见 `docs/research/retired/OPP-006-crypto-wick.md`。其他机会不适用。
 
 **2026-11-03 确认 v3（用户按草稿默认值确认）：**
 
@@ -399,19 +399,21 @@ review_log:
     note: 建卡（plan v3）
 ```
 
-## 附录 B：结论文件索引（均在 `docs/research/` 下）
+## 附录 B：结论文件索引
+
+2026-12-08 整合：每个已停止的方向合并成一份结论，原来的分份报告和机会卡片已删除，可在 git 提交 55fce55 中找回。
 
 | 主题 | 文件 |
 |---|---|
-| 加密 P0 / G0 / G1 门槛 | `P0-exchange-comparison.md`、`G0-economics.md`、`G1-criteria.md` |
-| 加密研究与结论 | `R01-exec-map.md`、`R02-bt01.md`、`R03-oracle-bound.md`、`G1-threshold-review.md`、`G1-conclusion.md` |
-| 可转债计划与数据 | `CB-P0-plan.md`、`CB-G0-economics.md`、`data-cb.md`、`CB-G1-criteria.md` |
-| 可转债研究与结论 | `C1-double-low.md`、`C1b-diagnose-2025.md`、`C3C4-events.md`、`C1v5-events-overlay.md`、`CB-G1-conclusion.md`、`CB-forward.md` |
-| OPP-003 | `OPP003-quick-falsify.md` |
-| OPP-004 | `OPP004-quick-falsify.md`、`OPP004-G1-criteria.md`、`OPP004-G1-conclusion.md`、`OPP004-round2-plan.md`、`OPP004-round2-conclusion.md` |
-| OPP-005 | `OPP005-quick-falsify.md`、`OPP005-G1-criteria.md`、`OPP005-G1-conclusion.md` |
-| OPP-006 | `OPP006-quick-falsify.md`、`OPP006-ml-plan.md`、`OPP006-ml-conclusion.md`、`OPP006-round3-plan.md`、`OPP006-round3-conclusion.md` |
-| OPP-007 | `OPP007-trend-plan.md`、`OPP007-quick-falsify.md`、`OPP007-round2-plan.md`、`OPP007-round2-report.md`、`OPP007-G1-criteria.md` |
-| A 股指数日线趋势（未建卡） | `ATREND-plan.md`、`ATREND-quick-falsify.md` |
-| 执行研究 | `E03-cash-management.md`、`E04-tax-fees.md` |
-| 底仓配置的历史回看（4.1 节，供写投资政策说明参考） | `ALLOC-history.md`（交互页面见文中说明） |
+| 跨方向的教训（新方向先读） | `docs/research/LESSONS.md` |
+| 数据目录（新方向先查现有数据够不够） | `docs/data-catalog.md` |
+| OPP-001 加密资金费 carry | `docs/research/retired/OPP-001-funding-carry.md` |
+| OPP-002 可转债双低 + 事件 | `docs/research/retired/OPP-002-convertible.md` |
+| OPP-003 QDII / LOF 溢价申购 | `docs/research/retired/OPP-003-lof-premium.md` |
+| OPP-004 封闭 / 定开基金折价 | `docs/research/retired/OPP-004-cfund-discount.md` |
+| OPP-005 中小盘指数调样 | `docs/research/retired/OPP-005-index-rebal.md` |
+| OPP-006 加密永续插针 | `docs/research/retired/OPP-006-crypto-wick.md` |
+| A 股指数日线趋势（未建卡） | `docs/research/retired/ATREND-a-share-trend.md` |
+| OPP-007 加密日线趋势（进行中） | `docs/research/OPP007-conclusion.md`、`docs/research/OPP007-G1-criteria.md`、`docs/opportunities/OPP-007.yaml` |
+| 执行研究 | `docs/research/E03-cash-management.md`、`docs/research/E04-tax-fees.md` |
+| 底仓配置的历史回看（4.1 节，供写投资政策说明参考） | `docs/research/ALLOC-history.md`（交互页面见文中说明） |

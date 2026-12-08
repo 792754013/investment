@@ -1,4 +1,4 @@
-"""下载 Binance 现货日线和 U 本位永续资金费的公开归档并入库（OPP-007，docs/research/OPP007-trend-plan.md）。
+"""下载 Binance 现货日线和 U 本位永续资金费的公开归档并入库（OPP-007，docs/research/OPP007-conclusion.md）。
 
 来源 data.binance.vision，不需要 API Key。只下载到 2026-04；2026-05 之后的封存段本轮不需要，也不下载。
   - 现货日线 → lake: bn_spot_1d（inst_id = BTCUSDT 等）

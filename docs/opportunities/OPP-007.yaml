@@ -19,8 +19,8 @@ my_cost_advantage: 无，只有低频带来的成本占比小
 g0_annual_rmb: 约 6.9 万元（30 万本金、永续口径、历史回测，不代表未来）
 data_sources: [Binance 现货日线（data.vision）, Binance U 本位永续资金费（data.vision）]
 entry_gate: 快速否证 → G0 → G1
-quick_falsify_plan: 见 docs/research/OPP007-trend-plan.md（看结果之前写定）
-kill_criteria: 见 docs/research/OPP007-trend-plan.md 第 4 节
+quick_falsify_plan: 见 docs/research/OPP007-conclusion.md 第 3 节（原 OPP007-trend-plan.md，看结果之前写定）
+kill_criteria: 见 docs/research/OPP007-conclusion.md 第 3 节（原 OPP007-trend-plan.md 第 4 节）
 review_log:
   - date: 2026-11-04
     note: 建卡。用户在 OPP-006 结论后选择"日线趋势"；第 7 问专属门槛按用户决定破例；plan.md 1.4 节"不转向价格预测"对本卡按用户选择破例（规则化趋势跟踪，不训练预测模型）。方案和停止条件在看结果之前写定

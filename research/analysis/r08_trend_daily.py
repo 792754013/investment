@@ -1,4 +1,4 @@
-"""OPP-007 日线趋势跟踪：快速否证（docs/research/OPP007-trend-plan.md，看结果之前写定）。
+"""OPP-007 日线趋势跟踪：快速否证（docs/research/OPP007-conclusion.md 第 3 节，原 OPP007-trend-plan.md 看结果之前写定）。
 
 数据：bn_spot_1d（Binance 现货日线）、bn_funding（U 本位永续资金费）。只用样本内。
 信号在第 t 天 UTC 收盘计算；按第 t+1 天收盘成交（LAG=1），持有期收益从 t+2 天起算；延迟敏感性 LAG=2。
