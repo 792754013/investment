@@ -3,11 +3,12 @@
 数据来源都是公开的（data.binance.vision），不需要 API Key：
   - 逐笔成交 aggTrades：月度归档，入库时聚合为 1 秒 K 线 → lake: bn_swap_1s
   - 持仓量、多空比 metrics：日度归档，5 分钟一条 → lake: bn_metrics
-只下载到 2026-04（之后是封存段，本轮用不到）。
+2022-01 ～ 2026-11。2026-05 起的部分由 lake.write 自动写进封存段（NEWS 线市场侧用，用户 2026-12-09 决定补）。
 
 用法（可重复运行，已下载的文件会跳过）：
   uv run python research/ingest/binance_trades.py download
   uv run python research/ingest/binance_trades.py ingest
+  uv run python research/ingest/binance_trades.py ingest 2026-05   # 只重建这个月份及以后的逐笔分区
 """
 
 import asyncio
@@ -24,7 +25,7 @@ from lab.paths import raw_dir
 
 BASE = "https://data.binance.vision/data/futures/um"
 SYMBOLS = ["BTCUSDT", "ETHUSDT"]
-FIRST, LAST = date(2022, 1, 1), date(2026, 4, 30)
+FIRST, LAST = date(2022, 1, 1), date(2026, 11, 30)
 AGG_COLS = ["agg_trade_id", "price", "quantity", "first_trade_id", "last_trade_id", "transact_time", "is_buyer_maker"]
 
 
@@ -121,10 +122,12 @@ def to_1s(df: pl.DataFrame, inst: str) -> pl.DataFrame:
     )
 
 
-def cmd_ingest() -> None:
+def cmd_ingest(since: str = "") -> None:
     for s in SYMBOLS:
         inst = f"{s[:-4]}-USDT-SWAP"
         for p in sorted((root() / "aggTrades" / s).glob("*.zip")):
+            if p.stem < since:
+                continue
             df = to_1s(read_zip_csv(p, AGG_COLS), inst)
             lake.write("bn_swap_1s", df, ts_col="ts", part=f"{inst}-{p.stem}")
             print(f"  bn_swap_1s {inst} {p.stem}: {df.height} 秒", flush=True)
@@ -146,6 +149,6 @@ if __name__ == "__main__":
     if cmd == "download":
         asyncio.run(cmd_download_async())
     elif cmd == "ingest":
-        cmd_ingest()
+        cmd_ingest(sys.argv[2] if len(sys.argv) > 2 else "")
     else:
         sys.exit(__doc__)
