@@ -1,0 +1,13 @@
+﻿line,step,previous,clean,feedback,flash
+102,1,初始,OOO,,OOO
+140,3,监控,JJJ,JJJ,JJJ
+155,1,初始,OOO,,OOO
+170,1,初始,OOO,,OLL
+203,5,监控,???,O?O,???
+474,2,监控,OOO,OOO,OOO
+547,3,解除,OOO,OOO,OOO
+621,1,初始,OOO,,OOO
+776,1,初始,OOO,,OOO
+814,5,监控,???,???,???
+863,5,监控,JJJ,OOO,JJJ
+909,1,初始,OOO,,OOO

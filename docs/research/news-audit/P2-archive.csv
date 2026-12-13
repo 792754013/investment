@@ -1,0 +1,131 @@
+﻿line,step,fact,quote,stage,sale,why
+102,1,O,,other,,未见兑付义务
+102,2,O,,other,,未见兑付义务
+102,3,O,,other,,未见兑付义务
+102,4,L,Temporarily Suspends Withdrawals,shock,,未见兑付义务
+102,5,?,Temporarily Suspends Withdrawals,shock,,未见兑付义务
+140,1,O,,other,,未见兑付义务
+140,2,O,,other,,未见兑付义务
+140,3,J,Top Executives Arrested,shock,,高管被捕可能引发信任危机，但未见明确兑付中断或清算义务。
+140,4,?,Top Executives Arrested,shock,,高管被捕可能引发信任危机，但未见明确兑付中断或资产出售证据。
+140,5,?,Top Executives Arrested,shock,,高管被捕可能引发挤兑，但未见明确兑付中断或抛售证据。
+155,1,O,,other,,标题仅涉及破产程序中的动议被驳回，未提及兑付中断、破产或清算的新事实。
+155,2,?,bankruptcy process,other,,未见兑付义务
+155,3,O,,other,,未见兑付义务
+155,4,O,,other,,未见兑付义务
+155,5,O,,other,,未见兑付义务
+155,6,O,,other,,未见兑付义务
+155,7,O,,other,,未见兑付义务
+155,8,O,,other,,未见兑付义务
+170,1,O,,other,,未见兑付义务
+170,2,O,,other,,未见兑付义务
+170,3,O,,other,,未见兑付义务
+170,4,O,,other,,未见兑付义务
+170,5,O,,other,,未见兑付义务
+170,6,O,,other,,未见兑付义务
+203,1,?,USDD Depegs,shock,,USDD脱锚但未提及具体资金缺口或抛售义务，无法推断后续兑付中断。
+203,2,?,USDD Depegs,shock,,USDD脱锚，但未提及具体资金缺口或抛售证据。
+203,3,O,,other,,未见兑付义务
+203,4,?,USDD Depegs,shock,,USDD脱锚，但未提及具体资金缺口或抛售证据。
+203,5,?,USDD Depegs,shock,,USDD脱锚，但未提及具体兑付中断或抛售义务。
+211,1,O,,other,,未见兑付义务
+211,2,O,,other,,未见兑付义务
+211,3,O,,other,,未见兑付义务
+254,1,O,,other,,未见兑付义务
+254,2,O,,other,,未见兑付义务
+254,3,O,,other,,未见兑付义务
+298,1,O,,other,,未见兑付义务
+298,2,O,,other,,未见兑付义务
+298,3,O,,other,,未见兑付义务
+425,1,O,,other,,未见兑付义务
+425,2,O,,other,,未见兑付义务
+425,3,O,,other,,未见兑付义务
+425,4,H,Wallet Linked with [机构A] Gets Hacked: $27 Million [机构B] Lost,shock,,未见兑付义务
+425,5,?,Wallet Linked with [机构A] Gets Hacked: $27 Million [机构B] Lost,shock,,未见兑付义务
+425,6,O,,other,,未见兑付义务
+474,1,O,,other,,未见兑付义务
+474,2,O,,other,,未见兑付义务
+474,3,O,,other,,未见兑付义务
+474,4,O,,other,,未见兑付义务
+526,1,R,Pays Out Over $2.5B,relief,,破产计划管理人已支付超过25亿美元，表明资金实际到账，缓解了兑付压力。
+526,2,?,Pays Out Over $2.5B,relief,,破产计划管理人已向债权人支付超过25亿美元，表明资金实际到账，缓解了兑付压力。
+526,3,?,Pays Out Over $2.5B,relief,,"破产计划管理人已向251,000名债权人分配超过25亿美元，表明资金实际到账，缓解了兑付压力。"
+526,4,?,Pays Out Over $2.5B,relief,,破产管理人已向债权人支付超过25亿美元，表明资金实际到账，缓解了兑付压力。
+526,5,?,Pays Out Over $2.5B,relief,,破产程序中的分配表明偿付正在进行，未见新的兑付中断或清算风险。
+526,6,?,"distributes $2.5B to 251,000 creditors",relief,,未见兑付义务
+526,7,?,"distributes $2.5B to 251,000 creditors",relief,,未见兑付义务
+547,1,O,,other,,未见兑付义务
+547,2,O,,other,,未见兑付义务
+547,3,O,,other,,未见兑付义务
+547,4,O,,other,,未见兑付义务
+621,1,O,,other,,未见兑付义务
+621,2,O,,other,,未见兑付义务
+621,3,O,,other,,未见兑付义务
+621,4,O,,other,,未见兑付义务
+621,5,O,,other,,未见兑付义务
+640,1,O,,other,,未见兑付义务
+640,2,O,,other,,未见兑付义务
+640,3,O,,other,,未见兑付义务
+640,4,O,,other,,未见兑付义务
+640,5,O,,other,,未见兑付义务
+642,1,O,,other,,标题仅涉及诉讼传闻和反驳，无兑付中断、破产或清算证据
+642,2,O,,other,,未见兑付义务
+642,3,O,,other,,未见兑付义务
+642,4,O,,other,,未见兑付义务
+642,5,O,,other,,未见兑付义务
+642,6,O,,other,,未见兑付义务
+642,7,O,,other,,未见兑付义务
+642,8,O,,other,,未见兑付义务
+666,1,L,to halt crypto services in France,other,,仅提及在法国停止加密服务，未明确是否涉及偿付或清算，无法判断抛售。
+666,2,?,to halt crypto services in France,other,,仅提及停止法国加密服务，未明确是否涉及偿付或清算，无法推断抛售。
+666,3,?,to halt crypto services in France,shock,,未见兑付义务
+666,4,?,Suspends Crypto Operations In France,shock,,未见兑付义务
+666,5,?,Suspends Operations for 14 Days,shock,,监管暂停运营，未提及资金缺口或资产出售。
+666,6,?,halt local operations,other,,未见兑付义务
+743,1,O,,other,,未见兑付义务
+743,2,O,,other,,未见兑付义务
+743,3,O,,other,,未见兑付义务
+743,4,R,Resumes [主流币2] Withdrawals,relief,,未见兑付义务
+776,1,O,,other,,未见兑付义务
+776,2,O,,other,,未见兑付义务
+776,3,O,,other,,未见兑付义务
+776,4,O,,other,,未见兑付义务
+776,5,J,Korean police reportedly arrest first person involved in [机构A] collapse,shock,,逮捕可能引发更多法律行动，但无明确兑付中断或清算证据。
+776,6,O,,other,,未见兑付义务
+776,7,O,,other,,未见兑付义务
+776,8,O,,other,,未见兑付义务
+814,1,O,,other,,未见兑付义务
+814,2,O,,other,,未见兑付义务
+814,3,O,,other,,未见兑付义务
+814,4,O,,other,,未见兑付义务
+814,5,?,Former [机构A] CEO Arrested,shock,,未见兑付义务
+863,1,O,,other,,未见兑付义务
+863,2,O,,other,,未见兑付义务
+863,3,O,,other,,未见兑付义务
+863,4,O,,other,,未见兑付义务
+863,5,O,,other,,未见兑付义务
+863,6,O,,other,,未见兑付义务
+863,7,O,,other,,未见兑付义务
+863,8,O,,other,,未见兑付义务
+863,9,O,,other,,未见兑付义务
+863,10,O,,other,,未见兑付义务
+898,1,O,,other,,未见兑付义务
+898,2,O,,other,,未见兑付义务
+898,3,O,,other,,未见兑付义务
+898,4,O,,other,,未见兑付义务
+898,5,O,,other,,未见兑付义务
+898,6,O,,other,,未见兑付义务
+898,7,O,,other,,未见兑付义务
+898,8,O,,other,,未见兑付义务
+909,1,O,,other,,未见兑付义务
+909,2,L,PBOC Officially Bans 'Unapproved' Yuan-Pegged Stablecoins,shock,,未见兑付义务
+909,3,?,PBOC Officially Bans 'Unapproved' Yuan-Pegged Stablecoins,shock,,未见兑付义务
+909,4,O,,other,,未见兑付义务
+932,1,O,,other,,未见兑付义务
+932,2,L,"suspends trading of Floki, Turbo, and Giga memecoins in New York",other,,未见兑付义务
+932,3,?,"to Halt Trading of Meme Coins Floki, Turbo, and Giga in New York",other,,未见兑付义务
+932,4,?,"to Halt Trading of Meme Coins Floki, Turbo, and Giga in New York",other,,未见兑付义务
+970,1,O,,other,,未见兑付义务
+970,2,O,,other,,未见兑付义务
+970,3,O,,other,,未见兑付义务
+970,4,O,,other,,未见兑付义务

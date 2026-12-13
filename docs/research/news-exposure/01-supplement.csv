@@ -1,0 +1,12 @@
+﻿id,time,entity,description,cluster,url,sha
+701,2022-06-27T12:43:58+00:00,Voyager,3AC 借款违约通知,Voyager,https://cryptopanic.com/news/15611794/Voyager-Digital-Serves-Three-Arrows-Capital-A-Default-Notice-On-Its-650-Million-Loan,07e6cb22252a594b1763190daffddb1e312796d9fbf7e3d407cac7c764a7f5ef
+702,2023-03-09T10:24:27+00:00,Silvergate,银行有序清算,Silvergate,https://decrypt.co/123050/bitcoin-ethereum-down-silvergate-bank-shuts-shop,1fd09d3374334a990d7f684852e62ec4d08760b0a579af9605b9865b0bb85bb9
+703,2023-03-12T22:33:00+00:00,Signature,监管关闭银行,SVB,https://cointelegraph.com/news/signature-bank-closed-by-new-york-banking-authorities,d8aa4a680cfef2e9e1dbd249d4b23bebb3c1b50708b0e34503ce136b163caef1
+704,2023-05-22T09:05:46+00:00,Gemini/DCG,DCG 未按期偿付,Genesis,https://cointelegraph.com/news/gemini-considers-forbearance-as-dcg-defaults-on-630-million-payment,cc7f1630caf420fc93591421376e9ac9fe0e99dcdb942bb079334a783a757d5b
+705,2023-03-11T03:52:04+00:00,USDC,储备存款受限,SVB,https://cryptopanic.com/news/17847341/Circle-Confirms-33B-of-USDCs-Cash-Reserves-Stuck-at-Failed-Silicon-Valley-Bank,53cff04f7469bb1f008eb45f832b182abb37c4c03e4a15bc74ccb9d1a8d5d0ef
+706,2023-02-13T12:39:04+00:00,Paxos,停止新铸币，未见停止赎回,BUSD,https://decrypt.co/121182/paxos-halts-busd-minting-as-sec-reportedly-prepares-lawsuit,ee8c90aa6aadc7f86c3738b46a63659fd9b81bc7d14afae9cf4a89f8e143242e
+707,2024-05-14T04:51:41+00:00,Coinbase,技术中断,Coinbase,https://cointelegraph.com/news/coinbase-currently-down-outage-ystem-wide,ae24596552489fffa1fd7bc17853013447f95098976ca3dab5e065221820f443
+708,2022-11-07T11:23:00+00:00,FTX,提款投诉，未证实限额,FTX,https://cointelegraph.com/news/ftx-addresses-user-withdrawal-complaints-amid-major-token-movement,634cac4e5896ed819e9f99fd36243a9a6bdb1feda49dbde2f8f5c0718df80554
+709,2022-05-11T18:04:18+00:00,Celsius,提款投诉,Celsius,https://u.today/celsius-cel-getting-crushed-as-customers-complain-about-withdrawal-issues,8af58488dc3fa56e7e57cc7955f4c4e15031e21793a63cfa2c8124cd8e4a1b8e
+710,2023-03-11T05:04:25+00:00,USDC,部分渠道暂停兑换,SVB,https://decrypt.co/123208/coinbase-binance-suspend-usdc-conversions-as-dollar-peg-wobbles,ec9637cf62cc31d1a56f6e1e5f88f3711045d7e29c4f7ca1ee6f78878d2b71da
+711,2024-06-16T12:00:48+00:00,DAI,偏离锚定，疑问标题,DAI,https://cryptopanic.com/news/19592283/DAI-struggles-to-reclaim-1-peg-Will-the-stablecoin-succeed,50e776b883a13d4f746bb608f59bef228b81045677d1530d87b97d7b220497bf

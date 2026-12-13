@@ -1,0 +1,630 @@
+﻿id,group,hc,ref,rule,raw,pro,repeats,flash,flash3,quote,stage,next,sale,gap,aid,why
+1,scan,1168,W,W,W,W,WWW,W,WWW,pauses withdrawals,shock,unknown,,,,标题仅提及暂停提币，未提供资金缺口或出售证据。
+2,scan,1168,W,W,W,W,WWW,W,WWW,suspends withdrawals,shock,unknown,,,,未见明确兑付义务或资金缺口证据
+3,scan,,W,O,W,W,WWW,,,Restricts Withdrawals For All Users,shock,unknown,,,,未见兑付义务
+4,scan,,R,O,R,R,RRR,,,Restores Withdrawals,relief,unknown,,,,未见兑付义务
+5,scan,,H,O,H,H,HHH,,,Suffers Hack for At Least $15M in [主流币2],shock,unknown,,,,黑客事件本身不直接表明有出售行为，但被盗资金可能被黑客抛售，证据不足。
+6,scan,,H,O,H,H,HHH,,,Crypto Bridge Hacked for $80 Million,shock,unknown,,,,未见兑付义务
+7,scan,,O,O,O,O,OOO,,,,other,unknown,,,,标题仅提及资金移动，未明确兑付中断、破产或清算等危机事件，证据不足。
+8,scan,,O,O,H,H,HHH,,,$2.5B in stolen [主流币1] from [机构A] hack awakens,shock,unknown,,,,标题仅提及黑客攻击，未提供关于兑付中断、破产或清算的进一步信息。
+9,scan,,O,O,O,O,OOO,,,,other,unknown,,,,标题提及逮捕和追回资金，但未明确当前兑付中断、破产或清算，且为回顾性报道，证据不足。
+10,scan,,H,O,H,H,HHH,,,Hacked for $36M in [主流币1] and [主流币2],shock,unknown,,,,未见兑付义务
+11,scan,,L,O,L,L,LLL,,,temporarily halts [机构B] deposit and withdrawal to sync nodes,other,unknown,,,,仅因节点同步而暂停存取款，属技术维护，无资金缺口或偿付义务证据
+12,scan,,O,O,O,O,OOO,,,,other,unknown,,,,未见兑付义务
+13,scan,,O,O,O,O,OOO,,,,other,unknown,,,,标题仅为计划或传闻，无实际出售证据
+14,scan,,O,O,O,O,OOO,,,,other,unknown,,,,未见兑付义务
+15,scan,,L,O,L,L,LLL,,,Temporarily Pauses [机构B] Withdrawals Due to Network Issues,other,unknown,,,,仅因网络问题暂停提币，未见兑付义务或资金缺口。
+16,scan,,O,O,R,R,RRR,,,Recovers $5.8M Linked to [机构B] Hack,relief,unknown,,,,资金已追回，未见新的兑付中断或清算义务
+17,scan,,O,O,R,R,RRR,,,Recovers $5.8 Million in Stolen Funds,relief,unknown,,,,资金已追回，未见后续兑付中断或清算义务
+18,scan,1316,D,D,D,D,DDD,D,DDD,Briefly Loses Its Peg,shock,unknown,,,,标题仅提及短暂脱锚，未提供兑付中断、破产或清算的证据。
+19,scan,,D,O,D,D,DDD,,,Stablecoin Depegs,shock,unknown,,,,标题仅提及稳定币脱锚，未提供关于兑付中断、破产或清算的进一步信息。
+20,scan,,O,O,O,O,OOO,,,,other,unknown,,,,未见兑付义务
+21,scan,1316,D,D,D,D,DDD,D,DDD,Loses Its Peg,shock,unknown,,,,标题仅表明脱锚，未提及具体兑付中断、破产或清算，无法推断未来72小时是否出现进一步危机。
+22,scan,,L,O,W,W,WWW,,,suspends [机构C] and [机构B] withdrawals,shock,unknown,,,,标题仅显示暂停提币，未提及资金缺口、资产出售或救助，无法判断后续是否出现进一步兑付中断或破产。
+23,scan,,L,O,L,L,LWW,,,"temporarily suspends [机构C], [机构B] withdrawals citing network congestion",shock,unknown,,,,仅提及因网络拥堵暂停提币，未说明具体资金缺口或抛售义务。
+24,scan,,L,O,W,W,WWW,,,Temporarily Suspends [机构B] Withdrawals,shock,unknown,,,,标题仅显示暂停提币，未提供资金缺口、出售或救助信息。
+25,scan,,L,O,W,W,WWW,,,Halts [机构C] Withdrawals,shock,unknown,,,,标题仅显示暂停提币，未提及出售主流币或资金缺口。
+26,scan,,L,O,W,W,WWW,,,Halts [机构B] Withdrawals,shock,yes,,,,机构A暂停机构B提现，表明机构B可能面临流动性危机，未来72小时内可能进一步中断兑付或破产。
+27,scan,1311,W,W,W,W,WWW,W,WWW,Suspends Withdrawals Of Tokens,shock,unknown,,,,标题仅提及机构A暂停提币，未提供关于机构B偿付义务或资产出售的证据。
+28,scan,,O,O,D,D,DDD,,,Depegging,shock,unknown,,,,标题仅提及脱锚，未提供兑付中断、破产或清算的具体证据。
+29,scan,,L,O,W,W,WWW,,,Disables [机构B] Withdrawals,shock,unknown,,,,标题仅表明机构A暂停了机构B的提现，未提及资金缺口、资产出售或后续影响，无法判断是否会有进一步兑付中断。
+30,scan,,O,O,D,D,DDD,,,Neutrino USD [USDN] ‘depeg(s)’,shock,unknown,,,,标题仅指出USDN脱锚，未提及抛售或偿付义务。
+31,scan,,D,O,D,D,DDD,,,stablecoin loses dollar peg,shock,unknown,,,,标题仅表明稳定币脱锚，未提及任何偿付或清算义务，无法推断抛售。
+32,hc,1316,D,I,O,O,OOO,D,DDD,,other,unknown,,,,未见兑付义务
+33,scan,,O,O,D,D,DOO,,,De-Pegging,shock,unknown,,,,标题仅提及脱锚，未提供兑付中断、破产或清算的具体证据。
+34,scan,,D,O,O,O,OOO,,,,other,unknown,,,,未见兑付义务
+35,scan,,D,O,D,D,DDD,,,Loses Dollar Peg,shock,unknown,,,,标题仅表明脱锚，未提及出售或兑付义务。
+36,scan,,D,O,D,D,DDD,,,World’s Biggest Stablecoin Loses $1 Peg,shock,unknown,,,,标题仅表明稳定币脱锚，未提及抛售或偿付义务。
+37,scan,,D,O,D,D,DDD,,,Stablecoin Loses Peg,shock,unknown,,,,标题仅表明稳定币脱锚，未提及抛售或兑付义务。
+38,scan,,O,O,O,O,OOO,,,,other,unknown,,,,未见兑付义务
+39,scan,,O,O,O,O,OOO,,,,other,unknown,,,,未见兑付义务
+40,scan,,O,O,O,O,OOO,,,,other,unknown,1,,,"机构B披露为机构A出售了超过80,000个主流币1储备，表明存在实际出售行为，但未提及是否因偿付或清算义务，且无进一步兑付中断或破产迹象。"
+41,scan,,O,O,O,O,OOO,,,,other,unknown,,,,未见兑付义务
+42,scan,,O,O,D,D,DDD,,,depegging,shock,unknown,,,,标题仅提及脱锚，未提供兑付中断、破产或清算的具体证据。
+43,scan,,O,O,O,O,OOO,,,,other,unknown,,,,未见兑付义务
+44,scan,,O,O,O,O,OOO,,,,other,unknown,,,,未见兑付义务
+45,scan,,O,O,O,O,OOO,,,,other,unknown,,,,未见兑付义务
+46,scan,,O,O,O,O,OOO,,,,other,unknown,,,,标题仅提及机构A发布报告声称储备完全支持，未提供具体兑付中断、破产或清算的证据，且机构B脱锚恐慌为旧闻，无明确资金缺口或抛售证据。
+47,scan,,O,O,D,D,DDD,,,stablecoin depeg,shock,unknown,,,,标题仅提及稳定币脱锚报告，未提供具体机构、资金缺口或抛售证据。
+48,scan,,O,O,O,O,OOO,,,,other,unknown,,,,标题仅提及脱锚恐慌和产品发布，无明确兑付中断、破产或清算证据
+49,scan,,O,O,O,O,OOO,,,,other,unknown,,,,未见兑付义务
+50,scan,,O,O,O,O,OOO,,,,other,unknown,,,,未见兑付义务
+51,scan,,O,O,O,O,OOO,,,,other,unknown,,,,未见兑付义务
+52,scan,,O,O,H,H,HHH,,,A $90 million DeFi exploit on [机构A] went unnoticed for seven months,shock,unknown,,,,标题仅提及漏洞，未说明是否有兑付中断或抛售。
+53,scan,,O,O,O,O,OOO,,,,other,unknown,,,,标题仅提及CoinShares因机构A脱锚损失2100万美元，未明确当前兑付中断、破产或清算，且损失为已发生事件，非未来义务。
+54,scan,,O,O,O,O,OOO,,,,other,unknown,,,,标题仅提及脱锚加速，未明确当前兑付中断、破产或清算，且无具体抛售证据。
+55,scan,,O,O,O,O,OOO,,,,other,unknown,,,,未见兑付义务
+56,scan,,O,O,O,O,OOO,,,,other,unknown,,,,标题仅提及机构B在机构A脱锚前向散户抛售机构C，未明确涉及主流币1或2的偿付或清算出售，且无兑付中断、破产或清算的直接证据。
+57,scan,,O,O,O,O,OOO,,,,other,unknown,,,,未见兑付义务
+58,scan,,O,O,O,O,OOO,,,,other,unknown,,,,标题仅提及计划起诉，无兑付中断、破产或清算证据
+59,scan,,O,O,O,O,OOO,,,,other,unknown,,,,未见兑付义务
+60,scan,,L,O,L,L,LLL,,,Halts Deposits and Withdrawals of [代币A] to Investigate Potential Security Issue,shock,unknown,,,,未见兑付义务
+61,scan,,W,O,W,W,WWW,,,Pauses Withdrawals to 'Stabilize Liquidity',shock,unknown,,,,未见明确出售主流币的证据，仅暂停提款。
+62,scan,,W,O,W,W,WWW,,,user withdrawals paused,shock,unknown,,,,标题仅提及暂停提币，未提供资金缺口、资产出售或后续中断的证据。
+63,scan,1390,W,W,W,W,WWW,W,WWW,Halts Withdrawals,shock,unknown,,,,标题仅显示机构A暂停提币，未提供资金缺口、抛售或后续兑付中断的证据。
+64,scan,,O,O,O,O,OOO,,,,other,unknown,,,,未见兑付义务
+65,scan,,O,O,W,W,WWW,,,Halts Withdrawals,shock,unknown,,,,标题仅提及暂停提款，未提供出售主流币的证据。
+66,scan,1390,W,W,W,W,WWW,W,WWW,Suspends All Withdrawals with Immediate Effect,shock,unknown,,,,标题仅表明暂停提币，未提供资金缺口、资产出售或后续兑付中断的证据。
+67,scan,1311,L,W,W,W,WWW,L,LLL,Temporarily Halts [主流币1] Withdrawals,shock,unknown,,,,机构A暂停提币，但未提及资金缺口或出售资产，无法判断后续是否出现兑付中断。
+68,scan,1311,L,W,W,W,WWW,L,LWW,suspends [主流币1] withdrawals,shock,unknown,,,,机构A暂停提币，但未明确是否因偿付或清算而出售主流币1，且无资金缺口或救助信息。
+69,scan,1311,L,W,W,W,WWW,L,LLL,Halts [主流币1] Withdrawals,shock,unknown,,,,机构A暂停提币，但未提及资金缺口或出售资产，无法判断后续是否出现兑付中断。
+70,scan,,W,O,W,W,WWW,,,Freezes Withdrawals,shock,unknown,,,,标题仅表明提现冻结，未提供资金缺口、资产出售或救助信息。
+71,scan,,R,O,R,R,RRR,,,resumes withdrawals,relief,unknown,,,,未见兑付义务
+72,scan,,O,O,W,W,WWW,,,Pauses [主流币1] Withdrawals,shock,unknown,,,,标题仅显示暂停提币，未提供资金缺口、抛售或后续中断的证据。
+73,scan,,D,O,D,D,DDD,,,"USDD, USDN lose their $1 peg",shock,unknown,,,,标题仅提及脱锚，未提供兑付中断、破产或清算的具体证据。
+74,scan,1311,O,W,L,L,LLW,L,LLL,[机构A] Temporarily Halts [主流币1] Withdrawals,shock,unknown,,,,标题仅提及机构A暂时停止主流币1提现，未明确是否因偿付或清算而出售资产，且无资金缺口或救助信息。
+75,scan,,O,O,O,O,OOO,,,,other,unknown,,,,未见兑付义务
+76,scan,,O,O,W,W,WWW,,,Withdrawal Freeze,shock,unknown,,,,监管行动针对提现冻结，但未明确是否导致进一步兑付中断或破产。
+77,scan,,O,O,O,O,OOO,,,,other,unknown,,,,标题为回顾性分析，未提供当前兑付中断、破产或清算的新事实。
+78,scan,,O,O,O,O,OOO,,,,other,unknown,,,,未见兑付义务
+79,scan,,O,O,O,O,OOO,,,,other,unknown,,,,未见兑付义务
+80,scan,,O,O,D,D,DDD,,,USDD Still De-Pegged,shock,unknown,,,,标题仅表明USDD脱锚，未提及任何出售主流币的偿付或清算义务。
+81,scan,,O,O,O,O,OOO,,,,other,unknown,,,,标题仅提及机构接近资不抵债，无明确破产、清算或兑付中断证据
+82,scan,,O,O,L,L,LLL,,,Temporarily Suspend [机构B] Deposits and Withdrawals,shock,unknown,,,,仅宣布暂停，未说明原因或后续影响，无法判断是否引发进一步兑付中断。
+83,scan,,O,O,L,L,LLL,,,to Pause [机构B] Deposits and Withdrawals,other,unknown,,,,仅提及暂停存取款，未明确资金缺口或抛售义务
+84,scan,,O,O,O,O,OOO,,,,other,unknown,,,,未见兑付义务
+85,scan,,O,O,O,O,OOO,,,,other,unknown,,,,标题仅为观点陈述，未提供具体交易所或证据，无法确认兑付中断、破产或清算事实。
+86,scan,,W,O,W,W,WWW,,,"freezes trading, deposits, withdrawals and rewards",shock,unknown,,,,机构A冻结交易和提现，但未提及出售主流币，无法判断后续抛售。
+87,scan,,O,O,O,O,OOO,,,,other,unknown,,,,未见兑付义务
+88,scan,,O,O,O,O,OOO,,,,other,unknown,,,,未见兑付义务
+89,scan,,O,O,O,O,OOO,,,,other,unknown,,,,未见兑付义务
+90,scan,,W,O,W,W,WWW,,,"Pause Withdrawals, Deposits, and Trading",shock,unknown,,,,未见明确兑付义务或抛售证据
+91,scan,1364,O,D,O,O,OOO,D,DDD,,other,unknown,,,,标题仅提及稳定币脱锚后价格上涨，未提供兑付中断、破产或清算等具体事实。
+92,scan,,O,O,O,O,OOO,,,,other,unknown,,,,未见兑付义务
+93,scan,,O,O,O,O,OOO,,,,other,unknown,,,,标题仅提及破产传闻，无确证事实
+94,scan,,I,O,I,I,III,,,Crypto Firm Files for Bankruptcy,shock,unknown,,,,破产申请已发生，但未提及具体资产出售或资金缺口。
+95,scan,,I,O,I,I,III,,,files for Chapter 11 bankruptcy,shock,unknown,,,,破产申请已确认，但未提及资金缺口或资产出售。
+96,scan,,O,O,O,O,OOO,,,,other,unknown,,,,未见兑付义务
+97,scan,,I,O,I,I,III,,,Deeply Insolvent,shock,unknown,,,,监管机构声明资不抵债，但未提及具体资金缺口或资产出售。
+98,scan,,I,O,I,I,III,,,Deeply Insolvent,shock,yes,,,,监管机构声明资不抵债，可能引发挤兑或清算。
+99,scan,1390,I,I,I,I,III,I,III,has filed for bankruptcy,shock,unknown,,,,破产申请本身不直接表明有主流币出售，需看后续清算安排。
+100,scan,1390,I,I,I,I,III,I,III,Files For Bankruptcy,shock,unknown,,,,破产申请本身不直接表明主流币出售，需后续清算细节。
+101,scan,1390,I,I,I,I,III,I,III,Finally Files for Bankruptcy,shock,unknown,,,,标题仅表明申请破产，未提及资产出售或资金缺口。
+102,scan,,O,O,O,O,OOO,,,,other,unknown,,,,未见兑付义务
+103,scan,,O,O,I,I,III,,,has finally filed for bankruptcy,shock,unknown,,,,标题明确表示机构A已申请破产，但未提及资金缺口、资产出售或后续兑付中断。
+104,scan,,O,O,O,O,OOO,,,,other,unknown,,,,未见兑付义务
+105,scan,,O,O,O,O,OOO,,,,other,unknown,,,,未见兑付义务
+106,scan,,O,O,O,O,OOO,,,,other,unknown,,,,未见兑付义务
+107,scan,,O,O,O,O,OOO,,,,other,unknown,,,,未见兑付义务
+108,scan,,O,O,R,R,RRR,,,To Soon Resume Cash Withdrawals,relief,no,,,,恢复提现表明流动性改善，无明确兑付中断或抛售证据
+109,scan,,O,O,O,O,OOO,,,,other,unknown,,,,标题仅提及出售意愿，无实际出售证据，且不涉及兑付中断、破产或清算。
+110,scan,,O,O,O,O,OOO,,,,other,unknown,,,,未见兑付义务
+111,scan,,O,O,O,O,OOO,,,,other,unknown,,,,标题仅为建议，无实际兑付中断或破产证据
+112,scan,,O,O,L,L,LLL,,,will 'briefly pause' [主流币2] and ERC-20 token deposits and withdrawals during [主流币2] Merge,other,unknown,,,,未见兑付义务
+113,scan,,O,O,O,O,OOO,,,,other,unknown,1,,,标题显示机构A获法院批准出售其挖矿所得的主流币1，但未明确是否因偿付或清算义务，且无资金缺口或救助信息。
+114,scan,,L,O,O,O,OOO,,,,other,unknown,,,,未见兑付义务
+115,scan,,D,O,D,D,DDD,,,HUSD Stablecoin Loses Its Dollar Peg,shock,unknown,,,,标题仅表明稳定币脱锚，未提及偿付或清算义务，无法推断抛售。
+116,scan,,O,O,D,D,DDD,,,Stablecoin HUSD Depegged From Its $1 Value,shock,unknown,,,,标题仅表明HUSD脱锚，未提及抛售或偿付义务。
+117,scan,,O,O,L,L,LLL,,,suspend [主流币2] and ERC-20 deposits and withdrawals during Merge,other,unknown,,,,仅技术维护暂停，无兑付义务或抛售证据
+118,scan,,O,O,O,O,OOO,,,,other,unknown,,,,未见兑付义务
+119,scan,,O,O,O,O,OOO,,,,other,unknown,,,,标题仅提及资产下降可能导致技术性资不抵债，属于预测或条件性陈述，无实际破产或清算证据。
+120,scan,,O,O,L,L,LLL,,,Temporarily Suspend [主流币2] Withdrawals,shock,unknown,,,,仅宣布临时暂停提币，未说明原因或后续影响，无法判断是否引发进一步兑付中断。
+121,scan,,O,O,O,O,OOO,,,,other,unknown,,,,未见兑付义务
+122,scan,,O,O,O,O,OOO,,,,other,unknown,,,,未见兑付义务
+123,scan,,R,O,R,R,RRR,,,Reopens Withdrawals Of $50M,relief,unknown,,,,未见兑付义务
+124,scan,,L,O,O,O,OOO,,,,other,unknown,,,,未见兑付义务
+125,scan,,O,O,L,L,LWL,,,"to halt [主流币2] deposit and withdrawals on [代币A], [机构B], BSC during the Merge",shock,unknown,,,,未见兑付义务
+126,scan,,O,O,L,L,LLL,,,temporarily suspend [主流币2] and wETH deposits and withdrawals,other,unknown,,,,仅技术维护暂停，无兑付义务或抛售证据
+127,scan,,L,O,L,L,LLL,,,Pausing [主流币2] Deposits and Withdrawals for Merge,other,unknown,,,,仅因技术升级暂停存取，无兑付危机或抛售证据
+128,scan,,L,O,W,W,WWW,,,"Deposits, Withdrawals Now Suspended",shock,unknown,,,,标题仅表明暂停存取款，未提及资金缺口或抛售义务。
+129,scan,,O,O,I,I,III,,,Had Been Insolvent Since,shock,unknown,,,,标题指出机构A自某年起已资不抵债，但未提及具体资金缺口或资产出售。
+130,scan,,H,O,H,H,HHH,,,flash loan exploit sees $371K in [机构A] stolen,shock,unknown,,,,新发生被盗，但无明确兑付中断、破产或清算证据
+131,scan,,R,O,R,R,RRR,,,Resumes [主流币2] Withdrawals,relief,no,,,,恢复提币表明流动性压力缓解，未见新的兑付中断或清算迹象。
+132,scan,,O,O,O,O,OOO,,,,other,unknown,,,,标题仅提及可能暂时暂停提款，无明确事实或资金缺口证据
+133,scan,,O,O,O,O,OOO,,,,other,unknown,,,,未见兑付义务
+134,scan,,O,O,R,R,RRR,,,Hacker Returns $16M,relief,no,,,,黑客已归还资金，未见后续兑付中断或清算风险。
+135,scan,,O,O,W,W,WWH,,,"Smart Chain Halted Over 'Potential Exploit,' $100 Million Taken Off Chain",shock,unknown,,,,标题显示链已暂停，但未明确是否涉及主流币抛售或资金缺口。
+136,scan,,O,O,H,H,HHH,,,Bridge Attacker Pulled Off $566 Million Hack,shock,unknown,,,,新发生被盗事件，但未提及后续兑付中断或清算。
+137,scan,,O,O,H,H,HHH,,,Chain’s $566M Hack,shock,unknown,,,,标题仅提及黑客攻击，未提供关于抛售或偿付义务的证据。
+139,scan,,D,O,D,D,DDD,,,HUSD Depegs,shock,unknown,,,,标题仅表明HUSD脱锚，未提及具体兑付中断、破产或清算，无法判断未来72小时是否出现进一步危机。
+140,scan,,H,O,H,H,HHH,,,Crypto Exchange Deribit Hacked for $28M,shock,unknown,,,,未见兑付义务
+141,scan,,O,O,O,O,OOO,,,,other,unknown,,,,未见兑付义务
+142,scan,,O,O,O,O,OOO,,,,other,unknown,,,,标题仅提及破产传闻和价格下跌，无确证事实或兑付义务。
+143,scan,1682,W,W,W,W,WWW,L,LLL,"Limiting Withdrawals to $1,000",shock,unknown,,,,未见明确资金缺口或抛售证据
+144,scan,1682,O,W,W,W,WWW,W,WWW,stopped processing withdrawals,shock,unknown,,,,未见明确兑付义务或资金缺口证据
+145,scan,,O,O,O,O,OOO,,,,other,unknown,,,,标题仅称机构A据称停止处理提款，但无具体证据或细节，无法确认事件性质。
+146,scan,,W,O,W,W,WWW,,,‘effectively paused’ withdrawals,shock,unknown,,,,标题仅表明暂停提币，未提供资金缺口、资产出售或后续兑付中断的证据。
+147,scan,,O,O,O,O,OOO,,,,other,unknown,,,,标题仅提及清算和市场波动，未明确具体兑付中断、破产或抛售证据。
+148,scan,,L,O,L,L,LOL,,,Pauses Withdrawals,shock,unknown,,,,仅提及暂停提币，未明确具体币种、地区或技术维护范围，无法判断是否涉及偿付或清算。
+149,scan,,O,O,W,W,WWW,,,halting [机构A]-backed [机构C] deposits and withdrawals,shock,unknown,,,,标题仅显示暂停存取款，未提及出售资产或资金缺口。
+150,scan,,O,O,O,O,OOO,,,,other,unknown,,,,未见兑付义务
+151,scan,,O,O,D,D,DDD,,,USDD de-peg,shock,unknown,,,,标题仅提及USDD脱锚，未提供具体资金缺口或抛售证据。
+152,scan,,R,O,R,R,RRR,,,partially resumes withdrawals,relief,unknown,,,,未见兑付义务
+153,scan,,R,O,R,R,RRR,,,Limited Withdrawals Resume,relief,unknown,,,,未见兑付义务
+154,scan,,W,O,W,W,WWW,,,suspends withdrawals,shock,yes,,,,机构B暂停提币，可能因机构A倒闭引发流动性危机，未来72小时内可能进一步中断兑付或破产。
+155,scan,,W,O,W,W,WWW,,,"limits platform activity, including a halt on client withdrawals",shock,unknown,,,,未见明确资金缺口或抛售证据
+156,scan,,W,O,W,W,WWW,,,Halts Withdrawals,shock,unknown,,,,机构B暂停提币，但未提及资金缺口或资产出售，无法判断后续是否进一步中断。
+157,scan,,W,O,W,W,WWW,,,Announces Withdrawal Freeze,shock,unknown,,,,未见兑付义务
+158,scan,,W,O,W,W,WWW,,,Pausing Withdrawals,spread,yes,,,,机构B暂停提币，可能因机构A倒闭引发流动性危机，未来72小时或出现更多兑付中断。
+159,scan,,W,O,W,W,WWW,,,Halts Withdrawals,shock,unknown,,,,机构B暂停提币，但未提及出售主流币1或2的明确义务或证据。
+160,scan,,O,O,O,O,OOO,,,,other,unknown,,,,未见兑付义务
+161,scan,,I,O,I,I,III,,,Filing for Chapter 11 Bankruptcy,shock,unknown,,,,破产申请已确认，但未提及资金缺口或资产出售。
+162,scan,1682,I,I,I,I,III,I,III,Files for Bankruptcy,shock,unknown,,,,未见兑付义务
+163,scan,,O,O,I,I,III,,,will file for Chapter 11 bankruptcy in US,shock,yes,,,,破产申请表明资不抵债，可能引发兑付中断或清算。
+164,scan,,I,O,I,I,III,,,Files Chapter 11 Bankruptcy,shock,unknown,,,,破产申请已确认，但未提及资金缺口或资产出售。
+165,scan,1682,W,W,W,W,WWW,W,WWW,US suspends withdrawals,shock,unknown,,,,未见兑付义务
+166,scan,1682,O,I,I,I,III,I,III,[机构A] files for bankruptcy,shock,unknown,,,,标题仅提及破产申请，未提供资金缺口或资产出售细节。
+167,scan,,H,O,H,H,HHH,,,"Says It’s Been Hacked As $383,000,000 in Crypto Appears To Exit",shock,unknown,,,,标题仅表明机构A声称被黑客攻击且有3.83亿美元加密货币流出，未提及具体偿付义务或抛售行为。
+168,scan,,H,O,H,H,HHH,,,Suffers $400M Hack,shock,unknown,,,,标题仅提及黑客攻击，未提供兑付中断、破产或清算的进一步证据。
+169,scan,,W,O,W,W,WWW,,,Halts Withdrawals,shock,unknown,,,,标题仅表明另一家交易所暂停提币，未提供具体原因或后续影响，无法判断是否涉及抛售或进一步危机。
+171,scan,,O,O,O,O,OWL,,,,other,unknown,,,,未见兑付义务
+172,scan,,O,O,W,W,WWW,,,Withdrawals Still Paused,shock,unknown,,,,机构B暂停提款，但未明确是否涉及出售主流币，且无资金缺口或救助信息。
+173,scan,,W,O,W,W,WWW,,,Halts Withdrawals,shock,yes,,,,机构A暂停提币，可能引发用户恐慌和进一步挤兑，导致更多机构暂停服务。
+174,scan,,W,O,W,W,WWW,,,halts all withdrawals,shock,unknown,,,,未见兑付义务
+175,scan,,W,O,W,W,WWW,,,Halts Withdrawals,shock,unknown,,,,标题仅表明机构B暂停提款，未提供具体原因或后续影响，无法判断是否引发进一步兑付中断。
+176,scan,,O,O,O,O,OOO,,,,other,unknown,,,,未见兑付义务
+177,scan,,W,O,W,W,WWW,,,Halts Withdrawals,shock,unknown,,,,标题仅表明SALT暂停提款，未提及出售资产或资金缺口。
+178,scan,,O,O,O,O,OOO,,,,other,unknown,,,,标题仅提及技术审计报告，未提供兑付中断、破产或清算的具体证据。
+179,scan,,W,O,L,L,LLL,,,Suspending Client Withdrawals for Lending Arm Citing '[机构A] Impact',spread,unknown,,,,标题仅表明机构B暂停提款，未提及出售资产或资金缺口，无法推断后续抛售。
+180,scan,1704,W,W,W,W,WWW,W,WWW,Halts Withdrawals,shock,unknown,,,,标题仅显示暂停提币，未提及出售主流币或资金缺口。
+181,scan,,O,O,O,O,OOO,,,,other,unknown,,,,未见兑付义务
+182,scan,1704,W,W,W,W,WWW,W,WWW,halts withdrawals,shock,unknown,,,,未见兑付义务
+183,scan,,L,O,W,W,WWW,,,Halts Withdrawals,shock,unknown,,,,标题仅表明机构A暂停提币，未提供具体原因或后续影响，无法判断是否涉及抛售或进一步危机。
+184,scan,,L,O,W,W,WWW,,,Halts Withdrawals For Its EARN Program,shock,unknown,,,,标题仅显示暂停提款，未提供资金缺口、资产出售或救助信息。
+185,scan,,O,O,W,W,WWW,,,Withdrawal Halt,shock,unknown,,,,标题仅提及机构A暂停提款，未提供具体原因或后续影响，无法判断是否会导致进一步兑付中断。
+186,scan,,O,O,W,W,WWW,,,Halting Withdrawals,shock,unknown,,,,标题仅提及停止提款，未明确是否出售主流币1或2，也未提供资金缺口或救助细节。
+187,scan,,O,O,W,W,WWW,,,Halts Withdrawals,shock,unknown,,,,标题仅显示机构B暂停提币，未提供资金缺口、抛售或后续兑付中断的证据。
+188,scan,,O,O,O,O,OOO,,,,other,unknown,,,,未见兑付义务
+189,scan,,O,O,H,H,HHH,,,"hacker dumps 50,000 [主流币2]",shock,unknown,2,,,黑客已抛售5万枚主流币2，但无法确定未来72小时内是否会有进一步兑付中断、破产或清算。
+190,scan,,O,O,W,W,WWW,,,withdrawal halt,shock,unknown,,,,未见兑付义务
+191,scan,,O,O,O,O,OOO,,,,shock,unknown,2,,,标题显示机构A正在出售主流币2换取主流币1，但未提供具体金额或后续抛售计划，无法判断是否引发进一步兑付中断。
+192,scan,,O,O,I,I,IOO,,,Customers Have Until [月份] to File Claims in Bankruptcy Proceedings,other,unknown,,,,标题仅提及破产程序中客户申报债权的截止日期，未提供资金缺口、资产出售或救助信息。
+193,scan,,O,O,R,R,RRR,,,Japan plans to resume withdrawals,relief,no,,,,恢复提款表明流动性改善，未见兑付义务或抛售证据
+194,scan,,O,O,O,O,OOO,,,,other,unknown,,,,标题仅为否认破产计划，无实际兑付中断或破产证据
+195,scan,,O,O,O,O,OOO,,,,other,unknown,,,,未见兑付义务
+196,scan,,O,O,O,O,OOO,,,,other,unknown,,,,未见兑付义务
+197,scan,,D,O,O,O,OOO,,,,other,unknown,,,,未见兑付义务
+198,scan,,I,O,I,I,III,,,Filing for Bankruptcy,shock,unknown,,,,标题仅表明破产申请，未提供资金缺口或资产出售细节。
+199,scan,,I,O,I,I,III,,,Filing for Bankruptcy,shock,unknown,,,,标题仅表明申请破产，未提及资产出售或资金缺口。
+200,scan,,I,O,I,I,III,,,Files for Bankruptcy,shock,unknown,,,,标题仅表明机构B申请破产，未提供资金缺口、资产出售或后续兑付中断的具体证据。
+201,scan,,I,O,I,I,III,,,files for bankruptcy,shock,unknown,,,,标题仅表明机构B申请破产，未提及出售主流币或资金缺口。
+202,scan,,I,O,I,I,III,,,files for bankruptcy,shock,unknown,,,,破产申请本身不直接表明有主流币抛售，需看清算计划。
+203,scan,,I,O,I,I,III,,,Files For Bankruptcy,shock,unknown,,,,未见兑付义务
+204,scan,,O,O,L,L,LLL,,,Withdrawals to Be Temporarily Suspended,other,unknown,,,,仅提及临时暂停提币，未说明具体原因或后续影响。
+205,scan,1680,W,W,W,W,WWW,W,WWW,Pauses Withdrawals,shock,unknown,,,,机构A暂停提币，但未明确是否涉及主流币出售或资金缺口。
+206,scan,,O,O,W,W,WWW,,,withdrawal halts,shock,unknown,,,,标题仅提及提款暂停，未提供关于潜在卖方、义务或资金缺口的证据。
+207,scan,,O,O,O,O,OOO,,,,other,unknown,,,,标题仅为交易者预测，无确证事实
+208,scan,,O,O,D,D,DDD,,,USDD loses peg,shock,unknown,,,,标题仅提及USDD脱锚，未提供具体原因或后续影响，无法判断是否引发进一步兑付中断或破产。
+209,hc,1642,J,J,J,J,JJJ,J,JJJ,"founder [人物A] arrested, set to be extradited to US",shock,unknown,,,,创始人被捕可能引发机构运营和兑付中断，但尚无明确资金缺口或抛售证据。
+210,hc,1642,J,J,J,J,JJJ,J,JJJ,Founder [人物A] Arrested in Bahamas,shock,unknown,,,,标题仅提及创始人被捕，未提供资金缺口、资产出售或后续兑付中断的证据。
+211,hc,1642,O,J,O,O,OOO,O,OOO,,other,unknown,,,,未见兑付义务
+212,hc,1642,J,J,J,J,JJJ,J,JOJ,SEC Charges Samuel [人物A] with Defrauding Investors in Crypto Asset Trading Platform [机构A],shock,unknown,,,,SEC指控创始人欺诈，但未提及资金缺口或资产出售，无法判断后续兑付中断。
+213,hc,1642,O,J,J,J,JJJ,J,JJJ,gets arrested,shock,unknown,,,,标题仅提及创始人被捕，未提供兑付中断、破产或清算的具体证据。
+214,scan,,L,O,W,W,WWW,,,Pauses [机构B] Withdrawals,shock,unknown,,,,标题仅显示暂停提币，未提供资金缺口、抛售或后续中断的证据。
+215,hc,1642,J,J,J,J,JJJ,J,JJJ,SEC charges former [机构A] CEO [人物A] for defrauding investors a day after his arrest,shock,unknown,,,,标题仅提及逮捕和指控，未涉及兑付中断、破产或清算，无法推断未来72小时是否出现进一步危机。
+216,scan,,L,O,L,L,LLL,,,‘temporarily’ freezes [机构B] stablecoin withdrawals,shock,unknown,,,,仅提及暂时冻结提币，未明确是否涉及偿付或清算出售主流币。
+217,hc,1642,J,J,O,O,OOO,O,OOO,,other,unknown,,,,未见兑付义务
+218,scan,,R,O,R,R,RRR,,,resumes [机构B] stablecoin withdrawals after temporary pause,relief,no,,,,恢复提款表明流动性压力缓解，未见新的兑付中断或清算迹象
+219,scan,,R,O,R,R,RRR,,,resumes [机构B] withdrawals,relief,unknown,,,,未见兑付义务
+220,hc,1642,J,J,J,J,JJJ,J,JJJ,Charges Against [机构A] Founder Samuel [人物A],shock,unknown,,,,创始人被正式起诉，可能引发用户挤兑或监管行动，但尚无明确兑付中断或清算证据。
+221,scan,,O,O,R,R,RRR,,,Resumed [机构B] Withdrawal Requests,relief,unknown,,,,未见兑付义务
+222,scan,,D,O,D,D,DDD,,,USDD quietly loses peg,shock,unknown,,,,标题仅指出USDD脱锚，未提及具体兑付义务或抛售方。
+223,scan,1801,W,W,W,W,WWW,W,WWW,Stops Withdrawal Process,shock,unknown,,,,标题仅表明机构A停止提款流程，未提供具体原因或后续计划，无法判断是否涉及资金缺口或抛售。
+224,scan,,O,O,I,I,III,,,Petitions Bankruptcy Court to Let Clients Withdraw Blocked Assets,shock,unknown,,,,破产申请表明资不抵债，但未提及具体资金缺口或资产出售。
+225,hc,1642,J,J,J,J,JJJ,J,JJJ,CFTC Charges [机构A] CEO and [机构A] and [机构A] Co-Founder with Fraud,shock,unknown,,,,高管被正式起诉，但未提及资金缺口或抛售义务。
+226,scan,,O,O,O,O,OOO,,,,other,unknown,,,,未见兑付义务
+227,hc,1682,O,I,O,O,OOO,O,OOO,,other,unknown,,,,未见兑付义务
+228,scan,1829,D,D,D,D,DDD,D,DDD,De-pegs from $1,shock,unknown,,,,标题仅表明脱锚，未提供抛售或偿付义务证据
+229,scan,,O,O,D,D,DDD,,,USDD Depegs,shock,unknown,,,,标题仅提及USDD脱锚，未提供关于抛售或兑付义务的具体证据。
+230,scan,,O,O,O,O,OOO,,,,other,unknown,,,,未见兑付义务
+231,scan,,O,O,O,O,OOO,,,,other,unknown,,,,标题仅提及传闻，无确证事实
+232,scan,,O,O,O,O,OOO,,,,other,unknown,,,,未见兑付义务
+233,scan,,O,O,D,D,DDD,,,USDD Depeg,shock,unknown,,,,标题仅提及USDD脱锚，未提供具体兑付中断、破产或清算的证据。
+234,scan,,O,O,D,D,DDD,,,USDD Depeg,shock,unknown,,,,标题仅提及USDD脱锚，未提供关于抛售、资金缺口或救助的具体证据。
+235,scan,,O,O,L,L,LLL,,,Temporarily Suspend [代币A] Withdrawals,shock,unknown,,,,标题仅提及临时暂停提币，未说明具体原因或是否涉及偿付义务，无法判断后续是否出现兑付中断或破产。
+236,hc,1682,O,I,O,O,OOO,O,OOO,,other,unknown,,,,未见兑付义务
+237,scan,1876,O,I,O,O,OOO,O,OOO,,other,unknown,,,,标题仅为计划申请破产的报道，属于预测或传闻，无确证事实。
+238,scan,1876,O,I,I,I,III,O,OOO,Prepares to File for Bankruptcy,shock,unknown,,,,标题仅提及准备申请破产，未明确是否涉及出售主流币1或主流币2，且无资金缺口或救助信息。
+239,scan,,O,O,O,O,OOO,,,,other,unknown,,,,标题仅提及人物A对破产团队关于机构A美国破产的异议，无具体事实或资金缺口证据。
+240,scan,,O,O,O,O,OOO,,,,other,unknown,,,,标题为疑问句，未提供破产申请的确凿证据，属于预测或传闻。
+241,scan,,I,O,I,I,III,,,files for Chapter 11 bankruptcy,shock,unknown,,,,破产申请本身不直接表明主流币出售，需看清算计划。
+242,scan,1876,I,I,I,I,III,I,III,Files for Bankruptcy,shock,unknown,,,,未见兑付义务
+243,scan,,O,O,I,I,III,,,Files for Bankruptcy,shock,unknown,,,,标题仅提及破产申请，未提供资金缺口或资产出售细节。
+244,scan,,I,O,I,I,III,,,Files For Chapter 11 Bankruptcy,shock,unknown,,,,破产申请已确认，但未提及具体资金缺口或资产出售。
+245,scan,1876,O,I,I,I,III,I,III,files for bankruptcy,shock,unknown,,,,标题仅提及机构A申请破产，未提供资金缺口、资产出售或后续兑付中断的具体证据。
+246,scan,,O,O,O,O,OOO,,,,other,unknown,,,,标题仅为疑问句，未提供任何事实证据。
+247,scan,,I,O,I,I,III,,,Coin Cloud Files For Bankruptcy,shock,unknown,,,,标题仅表明Coin Cloud申请破产，未提及具体资金缺口、资产出售或后续兑付中断。
+248,scan,,D,O,D,D,DDD,,,Dollar (USDP) Briefly Loses Peg,shock,unknown,,,,标题仅提及USDP短暂脱锚，未提供关于抛售或偿付义务的证据。
+249,scan,,O,O,R,R,RRR,,,Japan plans to resume withdrawals as early as [月份],relief,no,,,,恢复提款表明流动性压力缓解，无明确偿付或清算义务。
+250,scan,,O,O,R,R,RRR,,,resume withdrawals,relief,no,,,,恢复提现表明流动性压力缓解，未见新的兑付中断或清算迹象
+251,scan,,O,O,R,R,RRR,,,Japan Users Can Resume Withdrawing Funds Tomorrow,relief,unknown,,,,恢复提现表明流动性改善，但未提供资金缺口或出售证据。
+252,scan,,R,O,R,R,RRR,,,Custody customers finally begin withdrawals 263 days after freeze,relief,no,,,,未见兑付义务
+253,scan,,O,O,O,O,OOO,,,,other,unknown,,,,未见兑付义务
+254,scan,,R,O,R,R,RRR,,,Commences Withdrawals,relief,no,,,,恢复提款表明流动性改善，未见新的兑付中断或清算迹象
+255,scan,,O,O,O,O,OOO,,,,other,unknown,2,,,标题仅提及机构A出售主流币2，未说明出售原因、规模或是否因偿付义务，无法判断是否引发兑付中断或破产。
+256,scan,,O,O,O,O,OOO,,,,other,unknown,,,,未见兑付义务
+257,scan,2023,D,D,D,D,DDD,D,DDD,Stablecoin Depegs From $1,shock,unknown,,,,标题仅显示脱锚，未提及兑付中断、破产或清算，无法判断未来72小时是否出现进一步危机。
+258,scan,2023,D,D,D,D,DDD,D,DDD,depegs,shock,unknown,,,,标题仅表明脱锚和资金滞留，未提及偿付或清算义务。
+259,scan,,O,O,O,O,OOO,,,,other,unknown,,,,未见兑付义务
+260,scan,,O,O,O,O,OOO,,,,other,unknown,,,,未见兑付义务
+261,scan,,O,O,O,O,OOO,,,,other,unknown,,,,未见兑付义务
+262,scan,,O,O,D,D,DOO,,,[机构B] depeg,shock,unknown,,,,标题仅提及机构B脱锚，未提供关于机构A或机构B的兑付中断、破产或清算的具体证据。
+263,scan,,O,O,O,O,OOO,,,,other,unknown,,,,标题仅提及因破产担忧而折价出售，未明确具体偿付或清算义务，证据不足。
+264,scan,,O,O,O,O,OOO,,,,other,unknown,,,,未见兑付义务
+265,scan,,O,O,O,O,OOO,,,,other,unknown,,,,未见兑付义务
+266,scan,,O,O,O,O,OOO,,,,other,unknown,,,,未见兑付义务
+267,scan,,O,O,L,L,LLL,,,"Suspend British Pound Deposits, Withdrawals",shock,unknown,,,,仅提及暂停英镑存取款，未明确是否涉及主流币出售或资金缺口。
+268,scan,,O,O,O,O,OOO,,,,other,unknown,,,,未见兑付义务
+269,scan,,O,O,O,O,OOO,,,,other,unknown,,,,未见兑付义务
+270,scan,,O,O,O,O,OOO,,,,other,unknown,,,,未见兑付义务
+271,scan,,O,O,D,D,DDD,,,depeg,shock,unknown,,,,标题仅提及脱锚，未提供具体兑付中断、破产或清算的证据。
+272,scan,,O,O,O,O,OOO,,,,other,unknown,,,,标题仅为传闻，无确证事实
+273,scan,,O,O,O,O,OOO,,,,other,unknown,,,,标题仅提及神秘鲸鱼在机构A崩溃和机构B脱锚期间拯救了数千万美元，但未提供具体事实、资金缺口或抛售证据，属于回顾性描述，无法确认当前危机状态。
+274,scan,,O,O,O,O,OOO,,,,other,unknown,,,,未见兑付义务
+275,scan,,O,O,W,W,WWW,,,suspend Plaid withdrawals and deposits,shock,unknown,,,,标题仅显示暂停提现和存款，未提及资金缺口或抛售义务。
+276,scan,,O,O,D,D,DDD,,,Depeg Debacle,shock,unknown,,,,标题仅提及脱锚事件，未提供兑付中断、破产或清算的具体证据。
+277,hc,2060,J,J,J,J,JJJ,J,JJJ,"CFTC Charges [机构A] and Its Founder, [人物A], with Willful Evasion of Federal Law and Operating an Illegal Digital Asset Derivatives Exchange",shock,unknown,,,,未见兑付义务
+278,hc,1642,J,J,J,J,JJJ,J,JJJ,Charged With Bribery Of Chinese Officials,shock,unknown,,,,高管被正式起诉，但未提及兑付中断或资金缺口。
+279,scan,,L,O,W,W,WWW,,,deposits and withdrawals via OCBS suspended,shock,unknown,,,,标题仅表明暂停存取款，未提及资金缺口或抛售义务。
+280,scan,,L,O,L,L,LLL,,,Temporarily Halts [机构B] Deposits And Withdrawals,shock,unknown,,,,仅提及临时暂停存取款，未说明原因或后续影响，无法判断是否涉及偿付或清算。
+281,scan,,H,O,H,H,HHH,,,Terraport suffers $2M hack,shock,unknown,,,,新发生被盗，但未见明确兑付中断或抛售证据。
+282,scan,,O,O,O,O,OOO,,,,other,unknown,,,,未见兑付义务
+283,scan,2146,L,W,W,W,WWW,L,LLL,Pauses [主流币1] Withdrawals,shock,unknown,,,,机构A暂停提币，但未提及资金缺口或出售资产，无法判断后续是否出现兑付中断。
+284,scan,,R,O,R,R,RRR,,,Resumes [主流币1] Withdrawals After Second Pause,relief,unknown,,,,未见兑付义务
+285,scan,2146,L,W,W,W,WWW,W,WWW,halts [主流币1] withdrawals,shock,unknown,,,,未见兑付义务
+286,scan,,O,O,W,W,WWW,,,Withdrawal Pause,shock,unknown,,,,标题仅提及暂停提币，未提供资金缺口、抛售或后续中断的证据。
+287,scan,2167,L,W,L,L,LLL,L,LLL,Pauses [主流币2] Staking Reward Withdrawals for Up to Three Days,other,unknown,,,,仅暂停质押奖励提现，属部分服务维护，无资金缺口或出售证据。
+288,scan,,O,O,O,O,OOO,,,,other,unknown,,,,未见兑付义务
+289,hc,2144,J,J,J,J,JJJ,J,JJJ,SEC Files 13 Charges Against [机构A] Entities and Founder [人物A],shock,unknown,,,,标题仅表明SEC对机构A及其创始人提起13项指控，未提及任何兑付中断、破产或清算的具体信息，因此无法推断未来72小时内是否会出现进一步危机。
+290,hc,2144,J,J,J,J,JJJ,J,JJJ,SEC Sues [机构A] and CEO for Alleged Securities Violations,shock,unknown,,,,SEC起诉机构A及其CEO涉嫌证券违规，可能引发监管压力和市场担忧，但尚无明确兑付中断或破产证据。
+291,hc,2144,J,J,J,J,JJJ,J,JJJ,SEC Sues [机构A] And CEO For Alleged Securities Fraud,shock,unknown,,,,SEC起诉机构A及其CEO涉嫌证券欺诈，可能引发兑付中断或破产，但尚无明确证据。
+292,scan,,R,O,L,L,LOO,,,fixes gateway issues after brief delay in withdrawals,relief,no,,,,仅技术维护导致的短暂提现延迟，已修复，无资金缺口或抛售证据
+293,scan,,L,O,O,O,OOO,,,,other,unknown,,,,标题仅提及网关问题导致延迟，未明确是否属于技术维护或部分服务暂停，证据不足。
+294,scan,,R,O,R,R,RRR,,,Withdrawal Services Restored,relief,no,,,,提现服务已恢复，无兑付中断或清算迹象
+295,scan,,O,O,W,W,WWW,,,"suspends USD deposits, warns of fiat withdrawal pause",shock,unknown,,,,机构A暂停美元存款并警告法币提现暂停，但未明确是否出售加密资产，无法推断抛售。
+296,scan,,L,O,W,W,WWW,,,Suspends USD Deposits And Withdrawals,shock,unknown,,,,标题仅表明暂停美元存取款，未提及资金缺口或抛售义务。
+297,scan,,O,O,R,R,RRR,,,app set to reopen for customer withdrawals,relief,no,,,,恢复提现表明流动性压力缓解，未见新的兑付中断或清算迹象
+298,scan,,D,O,D,D,DDD,,,De-Pegs,shock,unknown,,,,标题仅提及脱锚，未提供兑付中断、破产或清算的具体证据。
+299,scan,,O,O,O,O,OOO,,,,other,unknown,,,,未见兑付义务
+300,scan,,O,O,D,D,DDD,,,Depeg,shock,unknown,,,,标题仅提及脱锚，未提供具体兑付义务或抛售证据。
+301,scan,,O,O,O,O,OOO,,,,other,unknown,,,,未见兑付义务
+302,scan,,O,O,O,O,OOO,,,,other,unknown,,,,未见兑付义务
+303,scan,,D,O,D,D,DDD,,,"TrueUSD Depegs on [机构A].US, Drops to 80 Cents Against [机构B]",shock,unknown,,,,标题仅显示脱锚，未提及抛售或偿付义务。
+304,scan,2146,L,W,L,L,LLL,L,LLL,halts deposit and withdrawal support for some Multichain-bridged tokens,shock,unknown,,,,仅部分代币暂停存取，未明确偿付或清算义务。
+305,scan,2146,L,W,W,W,WWW,W,WWW,Halts Deposits and Withdrawals on 10 Multichain-Bridged Tokens,shock,unknown,,,,机构A暂停了10种跨链桥接代币的存取款，但未提及资金缺口或抛售义务。
+306,scan,,O,O,R,R,RRR,,,Recovers [价位] of the $3.6 Billion Stolen,relief,unknown,,,,标题仅表明追回部分被盗资金，未提及兑付中断、破产或清算，故无抛售证据。
+307,scan,,O,O,O,O,OOO,,,,other,unknown,,,,未见兑付义务
+308,scan,,O,O,O,O,OOO,,,,other,unknown,,,,未见兑付义务
+309,scan,,L,O,W,W,WWW,,,Suspends USD Deposits And Withdrawals,shock,unknown,,,,标题仅表明暂停美元存取款，未提及出售资产或资金缺口。
+310,scan,,R,O,O,O,OOO,,,,other,unknown,,,,标题未明确具体事件，无法判断兑付中断、破产或清算，且无资金缺口或抛售证据。
+311,hc,2314,J,J,J,J,JJJ,J,JJJ,SEC Charges [机构A] Limited and Founder [人物A] with Fraud and Unregistered Offer and Sale of Securities,shock,unknown,,,,标题仅表明SEC对机构A及其创始人提起欺诈和未注册证券发行的指控，未提及任何兑付中断、破产或清算，因此无法推断未来72小时内会出现进一步兑付中断。
+312,hc,2314,J,J,J,J,JJJ,J,JJJ,Former [机构A] CEO Arrested,shock,unknown,,,,标题仅提及CEO被捕，未提供资金缺口、资产出售或兑付中断的证据。
+313,hc,2314,J,J,J,J,JJJ,J,JJJ,Former [机构A] CEO [人物A] Arrested,shock,unknown,,,,高管被捕，但未见兑付中断或资产出售的直接证据。
+314,hc,2314,J,J,J,J,JJJ,J,JJJ,Former [机构A] CEO Arrested,shock,unknown,,,,高管被捕可能引发机构运营中断或法律后果，但无明确兑付中断证据。
+315,hc,2314,J,J,O,O,OOO,O,OOO,,other,unknown,,,,未见兑付义务
+316,scan,,O,O,O,O,OOO,,,,other,unknown,,,,标题仅提及潜在破产和稳定币抛售，无明确兑付中断、破产或清算证据
+317,scan,,O,O,O,O,OOO,,,,other,unknown,,,,标题仅为传闻和分析师观点，无确凿证据表明机构B破产或机构A出售机构C资产。
+318,scan,,O,O,O,O,OOO,,,,other,unknown,,,,未见兑付义务
+319,scan,,O,O,O,O,OOO,,,,other,unknown,,,,未见兑付义务
+320,scan,,O,O,O,O,OOO,,,,other,unknown,,,,标题仅提及破产担忧，无具体事实或兑付义务证据
+321,scan,,O,O,O,O,OOO,,,,other,unknown,,,,未见兑付义务
+322,scan,,O,O,O,O,OOO,,,,other,unknown,,,,标题仅提及TVL下降和资金外流，未明确具体事件类型，证据不足。
+323,scan,,O,O,O,O,OOO,,,,other,unknown,,,,标题仅提及传闻被否认和储备下降，无明确兑付中断、破产或清算证据。
+324,scan,,O,O,O,O,OOO,,,,other,unknown,,,,未见兑付义务
+325,scan,,O,O,O,O,OOO,,,,other,unknown,,,,未见兑付义务
+326,scan,,O,O,O,O,OOO,,,,other,unknown,,,,标题仅涉及否认破产传闻，无实际兑付中断、破产或清算证据。
+327,scan,,O,O,O,O,OOO,,,,other,unknown,,,,未见兑付义务
+328,scan,,O,O,O,O,OOO,,,,other,unknown,,,,标题仅提及传闻和呼吁，无确证事实
+329,scan,,O,O,O,O,OOO,,,,other,unknown,12,,,标题明确提到出售资产换取主流币1和主流币2，但未说明是否因偿付或清算义务，且无资金缺口或救助信息。
+330,scan,,O,O,O,O,OOO,,,,other,unknown,,,,未见兑付义务
+331,scan,,O,O,O,O,OOO,,,,other,unknown,,,,未见兑付义务
+332,scan,,O,O,O,O,OOO,,,,other,unknown,,,,标题仅提及投资，未涉及兑付中断、破产或清算。
+333,scan,,O,O,O,O,OOO,,,,other,unknown,,,,未见兑付义务
+334,scan,,R,O,R,R,RRR,,,opens crypto withdrawals for eligible US users following court order,relief,unknown,,,,恢复提现，未见兑付义务
+335,scan,2383,L,W,L,L,LLL,L,LLL,"limits withdrawals in Europe, cites payment processor issues",shock,unknown,,,,未见兑付义务
+336,scan,,O,O,O,O,OOO,,,,other,unknown,,,,标题仅称涉嫌限制欧元提款，无明确证据或具体事实，故视为其他。
+337,scan,,O,O,D,D,DDD,,,Stablecoin depegging,shock,unknown,,,,标题仅提及稳定币脱锚，未提供具体机构、资金缺口或抛售证据。
+338,scan,,H,O,H,H,HHH,,,exchange hacked for $2.7M,shock,unknown,,,,黑客攻击已发生，但未提及后续兑付中断或清算。
+339,scan,,O,O,H,H,HHH,,,Suffers a $2.7 Million Hack,shock,unknown,,,,标题仅提及机构A遭黑客攻击损失270万美元，未提及兑付中断、破产或清算，无法推断未来72小时是否出现进一步危机。
+340,scan,,O,O,L,L,LLL,,,shuts [机构A] redemption for some Singapore customers,shock,unknown,,,,仅提及部分新加坡客户赎回暂停，未明确是否涉及主流币出售或资金缺口。
+341,scan,,H,O,H,H,HHH,,,Hacked for $7.9 Million,shock,unknown,,,,标题仅指出黑客攻击及损失金额，未提及后续兑付中断、破产或清算，无法判断未来72小时是否出现进一步危机。
+342,scan,,H,O,H,H,HHH,,,hacked for $7.9M,shock,unknown,,,,标题仅报告黑客攻击，未提及后续兑付中断或清算。
+343,scan,,H,O,H,H,HHH,,,Becomes Victim of $8 Million Hack,shock,unknown,,,,未见兑付义务
+344,scan,,H,O,H,H,HHH,,,suffers $8 million hack,shock,unknown,,,,未见兑付义务
+345,scan,,H,O,H,H,HHH,,,Hacked For $8 Million Worth Of [主流币2],shock,unknown,,,,标题仅表明机构A被盗价值800万美元的主流币2，未提及任何偿付或清算义务，因此无法推断未来72小时内会出现兑付中断、破产或清算。
+346,scan,,O,O,H,?,?H?,,,Loses Nearly $8M in Fresh Hack,shock,unknown,,,,新发生被盗，但未提及后续兑付中断或清算义务。
+347,scan,,O,O,O,O,OOO,,,,other,unknown,,,,标题仅提及偿付能力担忧和黑客事件，无明确兑付中断、破产或清算证据。
+348,scan,,H,O,O,O,OOO,,,,other,unknown,,,,未见兑付义务
+349,scan,,O,O,O,O,OOO,,,,other,unknown,,,,未见兑付义务
+350,scan,,O,O,H,H,HHH,,,Hacker Returns $8 Million In Stolen Crypto,shock,unknown,,,,黑客归还被盗资金，未见兑付义务或抛售证据
+351,scan,,O,O,R,R,RRR,,,Reclaims $8 Million In Stolen [主流币2],relief,no,,,,资金已追回，未见兑付义务
+352,scan,,O,O,R,R,RRR,,,Stolen [主流币2] worth $8 mln recovered by [机构A],relief,no,,,,资金已追回，未见兑付义务
+353,scan,,O,O,R,R,RRR,,,Recovers $8 Million Post Exploit,relief,unknown,,,,资金已追回，未见后续兑付中断或清算义务。
+354,scan,,W,O,W,W,WWW,,,Halts Withdrawals,shock,unknown,,,,机构B暂停提币，但未提及资金缺口或出售主流币，无法判断后续是否进一步中断。
+355,scan,,W,O,W,W,WWW,,,Halts Withdrawals,shock,unknown,,,,未见明确资金缺口或出售证据
+356,scan,,O,O,O,O,OOO,,,,other,unknown,,,,标题仅提及俄罗斯行为者可能参与黑客攻击，属于传闻或调查，无明确兑付中断、破产或清算证据。
+357,scan,,O,O,O,O,OOO,,,,other,unknown,,,,标题仅为指控，无确证事实
+358,scan,,O,O,D,D,DDD,,,Caused [机构B] Stablecoin Depeg,shock,unknown,,,,标题仅指出机构A导致机构B稳定币脱锚，未提供具体抛售或偿付义务证据。
+359,scan,,O,O,O,O,OOO,,,,other,unknown,,,,标题仅提及机构B请求法院强制Citadel提供与机构A脱锚相关的数据，属于法律程序请求，未明确兑付中断、破产或清算等危机事件。
+360,scan,,O,O,O,O,OOO,,,,other,unknown,,,,未见兑付义务
+361,scan,,O,O,W,W,WWW,,,USD Withdrawals Halted,shock,unknown,,,,标题仅表明提现暂停，未提供具体原因或后续影响，无法判断是否涉及偿付或清算。
+362,scan,,L,O,W,W,WWW,,,Halts Dollar Withdrawals,shock,unknown,,,,标题仅显示暂停美元提现，未提及出售资产或资金缺口。
+363,scan,,O,O,L,L,LLL,,,Withdrawals to Be Temporarily Suspended,other,unknown,,,,标题仅提及临时暂停提币，未说明具体原因或资金缺口，无法判断是否涉及偿付或清算。
+364,scan,,O,O,O,O,OOO,,,,other,unknown,,,,未见兑付义务
+365,scan,,R,O,R,R,RRR,,,emerges from bankruptcy and opens wallet withdrawals,relief,no,,,,机构A已走出破产并开放提现，未见兑付义务或抛售证据
+366,scan,,O,O,H,H,HHH,,,$10 Million in [主流币1] Stolen From [机构A] on Move,shock,unknown,,,,标题仅报告被盗事件，未提及偿付或清算义务，无法推断抛售。
+367,scan,,O,O,L,L,LLL,,,Withdrawals to Be Temporarily Suspended,shock,unknown,,,,标题仅表明临时暂停提币，未说明原因或是否涉及偿付，无法判断后续兑付中断。
+368,scan,,O,O,O,O,OOO,,,,other,unknown,,,,未见兑付义务
+369,scan,,O,O,O,O,OOO,,,,other,unknown,,,,未见兑付义务
+370,scan,,O,O,O,O,OOO,,,,other,unknown,,,,未见兑付义务
+371,scan,,H,O,H,H,HHH,,,Wallet Linked with [机构A] Gets Hacked: $27 Million [机构B] Lost,shock,unknown,,,,标题仅报告黑客攻击，未提及兑付中断、破产或清算，无法推断未来72小时是否出现进一步危机。
+372,scan,,O,O,O,O,OOO,,,,other,unknown,,,,未见兑付义务
+373,scan,,H,O,H,H,HHH,,,exchange loses $13.6M in hot wallet hack,shock,unknown,,,,黑客攻击导致热钱包损失，但未提及后续兑付中断或清算。
+374,scan,,O,O,R,R,RRR,,,to restore services ‘within 24 hours’ after $30M hack,relief,unknown,,,,标题仅提及恢复服务，未提供兑付中断、破产或清算的进一步证据。
+375,scan,,R,O,R,R,RRR,,,reinstates [主流币1] services,relief,unknown,,,,未见兑付义务
+376,scan,,O,O,O,O,OOO,,,,other,unknown,,,,未见兑付义务
+377,scan,,O,O,H,H,HHH,,,sees outflows top $258M following exploit,shock,unknown,,,,标题仅提及漏洞利用后资金流出，未明确后续兑付中断或破产清算。
+378,scan,,O,O,O,O,OOO,,,,other,unknown,,,,未见兑付义务
+379,scan,,H,O,H,H,HHH,,,DEX suffers $2.7M exploit after proxy admin contract upgrade,shock,unknown,,,,未见兑付义务
+380,scan,,D,O,D,D,DDD,,,TUSD Loses $1 Peg,shock,unknown,,,,标题仅表明TUSD脱锚，未提及具体兑付中断、破产或清算，无法推断未来72小时是否出现进一步危机。
+381,scan,,O,O,O,O,OOO,,,,other,unknown,,,,未见兑付义务
+382,scan,,O,O,O,O,OOO,,,,other,unknown,,,,标题仅提及出售ETF，未明确涉及偿付或清算义务，且未提供具体资金缺口或抛售证据。
+383,scan,,O,O,J,J,JJJ,,,feds charge 3,shock,unknown,,,,标题仅提及黑客攻击与联邦指控，未提供兑付中断、破产或清算信息。
+384,scan,,O,O,J,J,JJJ,,,Grand Jury Indicts Hackers Linked to $400 Million Stolen from [机构A],other,unknown,,,,标题仅涉及黑客被起诉，未提及兑付中断、破产或清算，故无抛售证据。
+385,scan,,O,O,J,J,JJJ,,,DOJ charges trio for $400 million SIM-swapping hack targeting [机构A],shock,unknown,,,,标题仅提及司法指控，未涉及兑付中断、破产或清算，故无抛售证据。
+386,scan,,O,O,J,J,JJJ,,,Attackers Are Charged,other,unknown,,,,标题仅提及攻击者被起诉，未涉及兑付中断、破产或清算，故无抛售证据。
+387,scan,,O,O,J,J,JOJ,,,SIM Swappers Charged Over $400 Million [机构A] Hack Amid Bankcuptcy Filing,shock,unknown,,,,标题仅提及SIM卡交换者被起诉及破产申请，未明确资金缺口或抛售义务。
+388,scan,,O,O,O,O,OOO,,,,other,unknown,,,,未见兑付义务
+389,scan,,O,O,R,R,RRR,,,$4.2 Million In Stolen [机构B] Recovered By [机构A] Team,relief,unknown,,,,资金已追回，未见兑付义务
+390,scan,,O,O,O,O,OOO,,,,other,unknown,,,,未见兑付义务
+391,scan,,L,O,L,L,LLL,,,suspends [代币A] withdrawals,shock,unknown,,,,仅提及暂停提币，未说明是否涉及主流币出售或资金缺口。
+392,scan,,L,O,L,L,LLL,,,temporarily suspends [机构B] network withdrawals,shock,unknown,,,,仅提及暂停提币，未说明具体原因或后续影响，无法判断是否会导致进一步兑付中断。
+393,scan,,O,O,W,W,WWW,,,Forces [机构A] To Halt Withdrawals,shock,unknown,,,,标题仅表明机构A暂停提款，未提供资金缺口、资产出售或后续中断的证据。
+394,scan,,O,O,R,R,RRR,,,recover $1.4M in stolen funds,relief,unknown,,,,资金已实际追回，未见后续兑付中断或清算义务。
+395,scan,,O,O,O,O,OOO,,,,other,unknown,,,,未见兑付义务
+396,scan,,O,O,O,O,OOO,,,,other,unknown,,,,未见兑付义务
+397,scan,,O,O,O,O,OOO,,,,other,unknown,,,,未见兑付义务
+398,scan,,O,O,O,O,OOO,,,,other,unknown,,,,未见兑付义务
+399,scan,,O,O,O,O,OOO,,,,other,unknown,,,,未见兑付义务
+400,scan,,O,O,O,O,OOO,,,,other,unknown,,,,未见兑付义务
+401,scan,,O,O,O,O,OOO,,,,other,unknown,,,,未见兑付义务
+402,scan,,O,O,O,O,OOO,,,,other,unknown,,,,未见兑付义务
+403,scan,,O,O,O,O,OOO,,,,other,unknown,,,,未见兑付义务
+404,scan,,O,O,W,W,WWW,,,Temporary [主流币2] Withdrawal Freeze,shock,unknown,,,,标题仅提及临时冻结提币，未提供资金缺口、出售或救助信息。
+405,scan,,O,O,O,O,OOO,,,,other,unknown,,,,标题仅提及协助调查黑客事件，无兑付中断、破产或清算等危机信息。
+406,scan,,R,O,R,R,RRR,,,returns $2.18B to Earn users,relief,no,,,,资金已实际返还，未见新的兑付中断或清算义务。
+407,scan,,H,O,H,H,HHH,,,Exposes $3 Million Exploit,shock,unknown,,,,标题仅提及3百万美元漏洞利用和刑事调查，未提供关于偿付义务或资产出售的证据。
+408,scan,,H,O,H,H,HHH,,,delegate’s $11M in tokens stolen in phishing scam,shock,unknown,,,,未见兑付义务
+409,scan,,O,O,O,O,OOO,,,,other,unknown,,,,未见兑付义务
+410,hc,3266,J,J,O,O,OOO,J,JJJ,,other,unknown,,,,未见兑付义务
+411,scan,,O,O,L,L,LLL,,,Temporarily Suspend Withdrawals,shock,unknown,,,,仅提及临时暂停提币，未说明具体原因或后续影响。
+412,scan,,O,O,O,O,OOO,,,,shock,unknown,1,,,德国政府向机构出售主流币1，可能引发市场担忧后续抛售，但标题未明确是否因偿付或清算义务。
+413,scan,,O,O,W,W,WWW,,,USDT Redemptions Will Be Stopped on Multiple Blockchains,shock,yes,,,,机构A停止多链USDT赎回，可能引发用户挤兑或进一步限制。
+414,scan,,O,O,O,O,OOO,,,,other,unknown,,,,标题仅为预期，无实际出售证据
+415,scan,,O,O,O,O,OOO,,,,other,unknown,,,,未见兑付义务
+416,scan,,H,O,H,H,HHH,,,Blockchain Exploit Drains Over $4 Million in Tokens,shock,unknown,,,,新发生被盗，但未提及后续兑付中断或清算。
+417,scan,,H,O,H,H,HHH,,,Hit By $5 Million Hack,shock,unknown,,,,标题仅提及黑客攻击和中断，未提供兑付义务或抛售证据。
+418,scan,,H,O,H,H,HHH,,,"Bridge Faces Hack With $12M [主流币2], [机构A] Stolen",shock,unknown,,,,未见兑付义务
+419,scan,,O,O,R,R,RRR,,,recovers $73M in stolen funds,relief,unknown,,,,资金已追回，未见后续兑付中断或清算义务
+420,scan,3403,O,W,L,L,LLL,L,LLL,To Halt Withdrawals Of These Delisted Tokens,other,unknown,,,,仅涉及特定下架代币的提现暂停，未提及主流币出售或资金缺口。
+421,scan,,O,O,O,O,OOO,,,,other,unknown,,,,未见兑付义务
+422,scan,,H,O,H,H,HHH,,,$55 Million in [机构A] Stolen From This Crypto Whale via Phishing Attack,shock,unknown,,,,标题仅提及钓鱼攻击导致资金被盗，未提供关于后续兑付中断、破产或清算的证据。
+423,scan,,H,O,H,H,HHH,,,$55M [机构A] Stolen in DeFi Saver Phishing Attack,shock,unknown,,,,标题仅报告盗窃事件，未提及后续兑付中断、破产或清算，无法判断未来72小时是否出现进一步危机。
+424,scan,,O,O,L,L,LLL,,,Temporarily Halt Flow Network Deposits and Withdrawals,other,unknown,,,,仅因主网升级临时暂停存取，非偿付或清算，无资金缺口或抛售证据
+425,scan,,O,O,L,L,LLL,,,Temporarily Suspend Deposits and Withdrawals,shock,unknown,,,,标题仅提及临时暂停存取款，未说明具体原因或是否涉及偿付义务，无法判断是否会导致进一步中断。
+426,scan,,O,O,O,O,OOO,,,,other,unknown,,,,标题仅提及出售代币换取机构A代币，未明确是否因偿付或清算而出售主流币1或2，证据不足。
+427,scan,,O,O,O,O,OOO,,,,other,unknown,,,,标题仅涉及机构B否认责任并敦促用户还款，未提及兑付中断、破产或清算等危机事件。
+428,scan,,I,O,I,I,III,,,files for Chapter 11 bankruptcy in Delaware,shock,unknown,,,,破产申请已确认，但未提及资金缺口或资产出售。
+429,scan,,O,O,H,H,HHH,,,Hacker Moves $32M Stolen [主流币2] in Four Days to [机构A],shock,unknown,,,,标题仅表明黑客转移被盗资金，未提及任何兑付中断、破产或清算义务。
+430,scan,,O,O,H,H,HHH,,,"$43 Million Worth [机构A], [机构B] Stolen",shock,unknown,,,,未见兑付义务
+431,scan,,O,O,O,O,OOO,,,,other,unknown,,,,未见兑付义务
+432,scan,,O,O,O,O,OOO,,,,other,unknown,,,,标题仅提及机构A有资格追回被盗的70亿美元主流币1，属于旧案进展或法律资格确认，无当前兑付中断、破产或清算的新冲击，也无明确出售证据。
+433,scan,,O,O,O,O,OOO,,,,other,unknown,,,,标题仅涉及对黑客的量刑建议，未提及兑付中断、破产或清算等危机事件。
+434,scan,,O,O,O,O,OOO,,,,other,unknown,2,,,标题显示巨鲸出售主流币2，但未提及与偿付或清算义务相关，可能为普通交易。
+435,scan,,O,O,O,O,OOO,,,,other,unknown,,,,未见兑付义务
+436,scan,,O,O,O,O,OOO,,,,other,unknown,,,,标题仅提及判刑，无兑付中断、破产或清算证据。
+437,scan,,H,O,H,H,HHH,,,Over $15M Stolen in [机构A] Commerce Heist,shock,unknown,,,,标题仅报告盗窃事件，未提及后续兑付中断、破产或清算，无法推断未来72小时是否出现进一步危机。
+438,scan,,O,O,O,O,OOO,,,,other,unknown,,,,标题仅提及SEC罚款，未涉及兑付中断、破产或清算，且罚款金额非资金缺口。
+439,scan,,O,O,O,O,OOO,,,,other,unknown,,,,未见兑付义务
+440,scan,,O,O,O,O,OOO,,,,other,unknown,,,,标题仅提及司法部主张返还被盗资金，未涉及兑付中断、破产或清算，且无明确资金缺口或抛售证据。
+441,scan,,O,O,O,O,OOO,,,,other,unknown,,,,未见兑付义务
+442,scan,,O,O,O,O,OOO,,,,other,unknown,,,,未见兑付义务
+443,hc,3824,J,J,O,O,OOO,J,JOJ,,other,unknown,,,,未见兑付义务
+444,hc,3864,O,I,O,O,OOO,O,OOO,,other,unknown,,,,标题仅提及市场崩盘和机构倒闭，未提供具体兑付中断、破产或清算的证据。
+445,scan,,O,O,O,O,OOO,,,,other,unknown,,,,未见兑付义务
+446,scan,,R,O,R,R,RRR,,,restores fiat deposits and withdrawals,relief,unknown,,,,恢复法币存取款表明流动性改善，但未提及未来兑付中断风险。
+447,scan,,R,O,R,R,RRR,,,"resumes USD deposit, withdrawal services",relief,no,,,,恢复服务表明兑付能力改善，无明确抛售义务
+448,scan,,R,O,R,R,RRR,,,restores USD deposits and withdrawals,relief,no,,,,恢复服务表明危机缓解，无兑付中断或清算迹象
+449,scan,,H,O,H,H,HHH,,,Suffers Massive $1.4 Billion Hack,shock,unknown,,,,新发生被盗，但未提及后续兑付中断或清算。
+450,scan,,O,O,H,H,HHH,,,Suffered a $1.5 Billion Hack,shock,unknown,,,,新发生被盗，但未提及后续兑付中断或清算
+451,scan,,H,O,H,H,HHH,,,"exchange hacked, over $1.4 billion in [主流币2]-related tokens drained",shock,unknown,,,,未见兑付义务
+452,scan,,O,O,H,H,HHH,,,Confirms $1.4 Billion Hack,shock,unknown,,,,黑客事件可能引发提款潮，但标题未提及偿付或清算义务。
+453,scan,,O,O,H,H,HHH,,,Reports Massive $1.4 Billion Hack,shock,unknown,,,,标题仅提及黑客攻击，未提供关于抛售、偿付或清算的证据。
+454,scan,,H,O,H,H,HHH,,,suffers $1.4 billion hack,shock,unknown,,,,黑客攻击导致资金损失，但未提及后续兑付中断或清算。
+455,scan,,H,O,H,H,HHH,,,Suffers $1.46B Hack,shock,unknown,,,,未见兑付义务
+456,scan,,O,O,O,O,OOO,,,,other,unknown,,,,未见兑付义务
+457,scan,,H,O,H,H,HHH,,,"Suffers Major Hack, $1.46B [主流币2] Drained",shock,unknown,,,,未见兑付义务
+458,scan,,O,O,O,O,OOO,,,,other,unknown,,,,标题仅涉及黑客身份识别和赏金，无兑付中断、破产或清算证据。
+459,scan,,O,O,H,H,HHH,,,$1.5 Billion [机构A] Hack,shock,unknown,,,,标题仅提及黑客攻击导致价格下跌，未提供关于抛售、偿付或清算的具体证据。
+460,scan,,O,O,H,H,HHH,,,North Korean [人物A] Group Identified As Culprit In [机构A]'s Historic $1.5 Billion Hack,shock,unknown,,,,标题仅指出黑客攻击责任方，未提及兑付中断、破产或清算，无法推断后续危机。
+461,scan,,O,O,H,H,HHH,,,North Korea's [人物A] Group Behind [机构A]'s $1.4 Billion [主流币2] Hack,shock,unknown,,,,标题仅指出黑客事件，未提及任何兑付中断、破产或清算，因此无法推断未来72小时内是否会出现进一步危机。
+462,scan,,O,O,O,O,OOO,,,,other,unknown,,,,标题仅提及黑客事件，无兑付中断、破产或清算证据
+463,scan,,O,O,O,O,OOO,,,,other,unknown,,,,未见兑付义务
+464,scan,,O,O,O,O,OOO,,,,other,unknown,,,,未见兑付义务
+465,scan,,O,O,O,O,OOO,,,,other,unknown,,,,未见兑付义务
+466,scan,,O,O,H,H,HHH,,,$1.5B [机构A] Hack,shock,unknown,,,,标题仅提及黑客攻击，未提供兑付中断、破产或清算的进一步证据。
+467,scan,,O,O,O,O,OOO,,,,other,unknown,,,,未见兑付义务
+468,scan,,O,O,H,H,HHH,,,hack,shock,unknown,,,,标题仅提及黑客事件和提款，未明确后续兑付中断或抛售。
+470,scan,,O,O,O,O,OOO,,,,other,unknown,,,,未见兑付义务
+471,scan,,O,O,O,O,OOO,,,,other,unknown,,,,未见兑付义务
+472,scan,,O,O,H,H,HHH,,,massive $1.4B hack,shock,unknown,,,,标题仅提及机构A遭黑客攻击损失14亿美元，未说明是否有兑付中断、破产或清算，无法推断未来72小时是否出现进一步危机。
+473,scan,,O,O,H,H,HHH,,,Record $1.5B Hack,shock,unknown,,,,标题仅提及黑客事件，未提供兑付中断、破产或清算的进一步证据。
+474,scan,,R,O,R,R,RRR,,,fully closed the [主流币2] gap,relief,no,,,,机构A已完全弥补资金缺口，未提及出售主流币1或2，无进一步兑付中断迹象。
+475,scan,,O,O,R,R,RRR,,,Secures $1.23 Billion In [主流币2] Through Whales And Loans,relief,no,,,Secures $1.23 Billion In [主流币2] Through Whales And Loans,机构A已获得资金支持，恢复服务，未见兑付义务。
+476,scan,,O,O,O,O,OOO,,,,other,unknown,,,,未见兑付义务
+477,scan,,H,O,H,H,HHH,,,Loses $49.5 Million in Hack,shock,unknown,,,,新发生被盗，但未提及偿付或清算义务，无法判断后续兑付中断。
+478,scan,,H,O,H,H,HHH,,,Attacker Drains $49.5M,shock,unknown,,,,新发生被盗，但未见明确兑付中断或抛售证据。
+479,scan,,R,O,O,O,OOO,,,,other,unknown,,,,未见兑付义务
+480,scan,,O,O,O,O,OOO,,,,other,unknown,,,,未见兑付义务
+481,scan,,O,O,O,O,OOO,,,,other,unknown,,,,标题仅提及追回黑客资金和主流币2回滚的讨论，无兑付中断、破产或清算的明确证据。
+482,scan,,O,O,O,O,OOO,,,,other,unknown,,,,标题仅提及购买主流币2，未明确出售主流币1或2，且无兑付中断、破产或清算证据。
+483,scan,,R,O,O,O,OOO,,,,other,unknown,,,,未见兑付义务
+484,scan,,O,O,R,R,RRR,,,"repays Bitget’s 40,000 [主流币2] loan",relief,unknown,,,,未见兑付义务
+485,scan,,O,O,O,O,OOO,,,,other,unknown,,,,标题仅提及黑客攻击后的声明，无兑付中断、破产或清算证据。
+486,scan,,O,O,O,O,OOO,,,,other,unknown,,,,未见兑付义务
+487,scan,,O,O,O,O,OHH,,,,other,unknown,,,,标题仅描述黑客洗钱行为，未提及兑付中断、破产或清算等危机事件。
+488,scan,,O,O,H,H,HHH,,,$1.4B hack investigators tie over 11K wallets to North Korean hackers,shock,unknown,,,,标题仅指出黑客事件与朝鲜黑客关联，未提及任何偿付、清算或抛售义务。
+489,scan,,R,O,R,R,RRR,,,"Fully Recovers from $1.5 Billion Hack, Restores Asset Backing and Withdrawal Services",relief,no,,,,机构A已恢复资产支持和提现服务，未见兑付义务或抛售证据。
+490,scan,,O,O,O,O,OOO,,,,other,unknown,,,,未见兑付义务
+491,scan,,O,O,H,H,HHH,,,Was Hacked for $1.4 Billion in [主流币2],shock,unknown,,,,标题仅陈述黑客事件，未提及后续兑付中断、破产或清算，无法推断未来72小时是否出现进一步危机。
+492,scan,,O,O,O,O,OOO,,,,other,unknown,,,,未见兑付义务
+493,scan,,O,O,H,H,HHH,,,hack,shock,unknown,,,,标题仅提及黑客事件，未提供兑付中断、破产或清算的进一步证据。
+494,scan,,O,O,H,H,HHO,,,$1.4B hack,shock,unknown,,,,标题仅提及黑客事件，未提供兑付中断、破产或清算的进一步证据。
+495,scan,,O,O,H,H,HHH,,,Hack,shock,unknown,,,,标题仅提及黑客事件，未提供兑付中断、破产或清算的进一步证据。
+496,scan,,O,O,O,O,OOO,,,,other,unknown,,,,未见兑付义务
+497,scan,,O,O,H,H,HHH,,,hacker launders $605M,shock,unknown,,,,黑客洗钱行为本身不直接表明机构A有兑付义务或抛售压力，但可能引发监管关注和市场恐慌，需观察后续是否影响其偿付能力。
+498,scan,,O,O,O,O,OOO,,,,other,unknown,,,,未见兑付义务
+499,scan,,O,O,O,O,OHO,,,,other,unknown,,,,未见兑付义务
+500,scan,,O,O,O,O,OOO,,,,other,unknown,,,,标题仅提及被盗资产仍可追踪，未涉及兑付中断、破产或清算等危机事件。
+501,scan,,O,O,O,O,OOO,,,,other,unknown,,,,未见兑付义务
+502,scan,,O,O,O,O,OOO,,,,other,unknown,,,,未见兑付义务
+503,scan,,O,O,H,H,HHH,,,hacker launders 100% of stolen $1.4B crypto,shock,unknown,,,,标题仅提及黑客洗钱，未提及机构A的兑付义务或抛售行为。
+504,scan,,O,O,O,O,OOO,,,,other,unknown,,,,未见兑付义务
+505,scan,,O,O,O,O,OOO,,,,other,unknown,,,,未见兑付义务
+506,scan,,O,O,O,O,OOO,,,,other,unknown,,,,标题仅提及洗钱指控，未明确兑付中断、破产或清算等危机事件，且无资金缺口或抛售证据。
+507,scan,,O,O,H,H,HHH,,,$1.4 Billion [主流币2] Hack,shock,unknown,,,,标题仅指出发生1.4B主流币2被盗，未提及抛售或偿付义务。
+508,scan,,O,O,O,O,OOO,,,,other,unknown,,,,未见兑付义务
+509,scan,,O,O,O,O,OOO,,,,other,unknown,,,,未见兑付义务
+510,scan,,O,O,O,O,OOO,,,,other,unknown,,,,未见兑付义务
+511,scan,,O,O,O,O,OOO,,,,other,unknown,,,,未见兑付义务
+512,scan,,O,O,H,H,HHH,,,$16 million worth of stolen [主流币1] funneled through Wasabi mixer to P2P vendors,shock,unknown,,,,标题仅提及被盗资金通过混币器转移，未提及任何偿付或清算义务，因此无抛售证据。
+513,scan,,H,O,H,H,HHH,,,Zoth Suffers $8.4M Exploit,shock,unknown,,,,未见兑付义务
+514,scan,,H,O,H,H,HHH,,,Zoth Exploited for $8.4M in Second Hack,shock,unknown,,,,未见兑付义务
+515,scan,,O,O,W,W,WWW,,,freezes over $9M from [机构A] hack,shock,unknown,,,,冻结资金可能涉及偿付或清算，但标题未明确出售主流币，故 sale 为空。
+516,scan,,O,O,O,O,OOO,,,,other,unknown,,,,未见兑付义务
+517,scan,,O,O,O,O,OOO,,,,other,unknown,,,,未见兑付义务
+518,scan,,O,O,O,O,OOO,,,,other,unknown,,,,标题仅提及清算风险，未确认实际清算或偿付义务
+519,scan,,O,O,D,D,DDD,,,FDUSD Depegs,shock,unknown,,,,标题仅提及脱锚，未明确抛售方或偿付义务。
+520,scan,,D,O,D,D,DDD,,,FDUSD Stablecoin Loses Dollar Peg,shock,unknown,,,,标题仅表明脱锚，未提及抛售或偿付义务。
+521,scan,,O,O,O,O,OOO,,,,other,unknown,,,,未见兑付义务
+522,scan,,O,O,O,O,ORO,,,,other,unknown,,,,未见兑付义务
+523,scan,,H,O,H,H,HHH,,,KiloEx Suffers a $7 Million Hack,shock,unknown,,,,黑客攻击导致损失，但未提及后续兑付中断或清算。
+524,scan,,O,O,W,W,WWW,,,Suspends Operations,shock,unknown,,,,DEX暂停运营，但未明确是否涉及主流币抛售或资金缺口。
+525,scan,3874,L,W,L,L,LLL,L,LLL,Temporarily Suspends Withdrawals,shock,unknown,,,,标题仅提及因AWS故障暂时暂停提款，未提供资金缺口、抛售或救助信息。
+526,scan,,L,O,O,O,OOO,,,,other,unknown,,,,未见兑付义务
+527,scan,,O,O,O,O,OOO,,,,other,unknown,,,,标题为疑问句，未提供确凿事实，无法判断是否发生提现暂停。
+528,scan,,O,O,H,H,HHH,,,$400 million in stolen [主流币2] vanishes through Wasabi mixer,shock,unknown,,,,标题仅报告被盗事件，未提及任何偿付或清算义务，因此无法推断未来72小时内会出现兑付中断、破产或清算。
+529,scan,,O,O,O,O,OOO,,,,other,unknown,,,,未见兑付义务
+530,scan,,O,O,H,H,HHH,,,CEO Confirms Significant Portion Of Stolen $1.4 Billion Is Now Untraceable,shock,unknown,,,,未见兑付义务
+531,scan,,H,O,H,H,HHH,,,Loopscale Suffers $5.7 Million Exploit,shock,unknown,,,,未见兑付义务
+532,scan,,O,O,O,O,OOO,,,,other,unknown,,,,未见兑付义务
+533,scan,,O,O,W,W,WWW,,,Suspend [代币A] Withdrawals,shock,unknown,,,,标题仅提及暂停提币，未提供资金缺口或抛售证据。
+534,scan,,O,O,L,L,LLL,,,Suspend Deposits and Withdrawals for Certain Tokens,other,unknown,,,,仅涉及特定代币的临时维护，未提及偿付或清算义务。
+535,scan,,O,O,O,O,OOO,,,,other,unknown,,,,未见兑付义务
+536,scan,,O,O,H,H,HHH,,,$45 million stolen from [机构A] users in the last week,shock,unknown,,,,标题仅提及被盗，未提供兑付中断、破产或清算的证据。
+537,scan,,O,O,O,O,OOO,,,,other,unknown,,,,未见兑付义务
+538,scan,,O,O,O,O,OOO,,,,other,unknown,,,,标题仅提及查封资产，未明确兑付中断、破产或清算等危机事件。
+539,scan,,O,O,O,O,OOO,,,,other,unknown,,,,未见兑付义务
+540,scan,,O,O,O,O,OOO,,,,other,unknown,,,,未见兑付义务
+541,scan,,H,O,H,H,HHH,,,Protocol Hacked for $200M+,shock,unknown,2,,,黑客可能出售被盗资产，但标题未明确出售意图或义务。
+542,scan,,O,O,H,H,HHH,,,$1.4 billion hack,shock,unknown,,,,标题仅提及安全升级，未提供兑付中断、破产或清算的证据。
+543,scan,,O,O,L,L,LLL,,,to Briefly Suspend [机构B] Chain Withdrawals,other,unknown,,,,仅提及短暂暂停提币，未明确具体原因或后续影响
+544,scan,,O,O,O,O,OOO,,,,other,unknown,,,,未见兑付义务
+545,scan,,O,O,H,H,HHH,,,Heist Propels Record $2.1 Billion in Crypto Stolen by Hackers So Far in [年份],shock,unknown,,,,标题仅报告黑客盗窃金额创纪录，未提及任何兑付中断、破产或清算义务，因此无法推断未来72小时内会出现进一步危机。
+546,scan,,O,O,W,W,WWW,,,to Suspend [机构B] Withdrawals,shock,unknown,,,,标题明确表示机构A将暂停机构B的提款，但未提供资金缺口、资产出售或救助信息。
+547,scan,,O,O,O,O,OOO,,,,other,unknown,,,,标题仅提及小概率黑客转移，无兑付中断、破产或清算证据
+548,scan,,O,O,W,W,WWW,,,To Halt [机构A] Redemption On [代币A],shock,unknown,,,,标题仅表明机构A将暂停代币A的赎回，未提供资金缺口、资产出售或后续兑付中断的证据。
+549,scan,,O,O,O,O,OOO,,,,other,unknown,,,,标题仅提及创始人否认收购谈判，未涉及兑付中断、破产或清算等危机事件。
+550,scan,,O,O,O,O,OOO,,,,other,unknown,,,,未见兑付义务
+551,scan,,O,O,O,O,OOO,,,,other,unknown,,,,标题为传闻或回顾，无明确兑付中断、破产或清算证据
+552,scan,,O,O,O,O,OOO,,,,other,unknown,,,,未见兑付义务
+553,scan,,O,O,O,O,OOO,,,,other,unknown,,,,标题仅提及钱包购买行为，未明确兑付中断、破产或清算等危机事件。
+554,scan,,O,O,R,R,RRR,,,reverses [机构A] freeze on five blockchains ends issuance and redemption,relief,unknown,,,,未见兑付义务
+555,scan,,O,O,W,W,WWW,,,to Suspend [机构B] Withdrawals,shock,unknown,,,,标题仅显示机构A将暂停机构B的提现，未提供具体原因或后续影响，无法判断是否涉及资金缺口或抛售。
+556,scan,,O,O,O,O,OOO,,,,other,unknown,,,,未见兑付义务
+557,scan,,O,O,O,O,OOO,,,,other,unknown,,,,标题仅提及脱锚原因，未提供兑付中断、破产或清算的具体证据。
+558,scan,,R,O,R,R,RRR,,,Reimburses $283M,relief,unknown,,,,未见兑付义务
+559,hc,4516,O,I,O,O,OOO,O,OOO,,other,unknown,,,,未见兑付义务
+560,scan,,O,O,O,O,OOO,,,,other,unknown,,,,未见兑付义务
+561,scan,,O,O,L,L,LLL,,,to Suspend Withdrawals on [主流币2] Network,shock,unknown,,,,仅提及暂停提币，未说明原因或后续影响，无法判断是否引发进一步兑付中断。
+562,scan,,O,O,H,H,HHH,,,x402 Protocol Hack: GoPlus Warns of $17.6K [机构A] Theft,shock,unknown,,,,标题仅提及黑客攻击和损失金额，未提供关于未来兑付中断、破产或清算的证据。
+563,scan,,O,O,O,O,OOO,,,,other,unknown,,,,未见兑付义务
+564,scan,,O,O,O,O,OOO,,,,other,unknown,,,,标题仅为辩护性声明，未提供具体兑付中断、破产或清算证据。
+565,scan,,O,O,O,O,OOO,,,,other,unknown,,,,未见兑付义务
+566,scan,,R,O,R,R,RRR,,,Resumes Withdrawals,relief,no,,,,恢复提现表明流动性压力缓解，无明确兑付中断或清算迹象
+567,scan,,O,O,O,O,OOO,,,,other,unknown,,,,标题仅提及机构A面临破产风险及对冲，未明确具体兑付中断、破产或清算事实，证据不足。
+568,scan,,O,O,O,O,OOO,,,,other,unknown,,,,标题仅为警告性预测，未提供实际兑付中断、破产或清算的证据。
+569,scan,,O,O,O,O,OOO,,,,other,unknown,,,,未见兑付义务
+570,scan,,O,O,O,O,OOO,,,,other,unknown,,,,未见兑付义务
+571,scan,,O,O,W,W,WWW,,,Shut Down Withdrawals,shock,unknown,,,,标题明确机构A将关闭机构B的提现，但未提供资金缺口或抛售证据。
+572,scan,,L,O,L,L,LLL,,,"Suspends Visa, Mastercard Withdrawals in Ukraine",shock,unknown,,,,仅提及暂停提现，未明确是否涉及出售主流币或资金缺口。
+573,scan,,O,O,O,O,OOO,,,,other,unknown,,,,未见兑付义务
+574,scan,,O,O,H,H,HHH,,,"$25 Million Stolen via 200,000 [机构A] Trade in Resolv Labs Hack",shock,unknown,,,,标题仅提及黑客攻击导致2500万美元被盗，未提供关于后续兑付中断、破产或清算的明确证据。
+575,scan,,O,O,O,O,OOO,,,,other,unknown,,,,标题仅提及CEO反应和最后通牒，无兑付中断、破产或清算证据
+576,scan,,O,O,O,O,OOO,,,,other,unknown,,,,标题仅提及诉讼索赔，无兑付中断、破产或清算证据
+577,scan,,O,O,O,O,OOO,,,,other,unknown,,,,标题仅提及集体诉讼，无兑付中断、破产或清算证据
+578,scan,,O,O,O,O,OOO,,,,other,unknown,,,,标题仅提及集体诉讼，未提供兑付中断、破产或清算的具体证据。
+579,scan,,O,O,O,O,OOO,,,,other,unknown,,,,标题仅提及诉讼和黑客事件，无兑付中断、破产或清算的明确证据。
+580,scan,,O,O,O,O,OOO,,,,other,unknown,,,,标题仅提及政府转移与黑客相关的比特币，未明确是否涉及偿付、清算或出售，且无资金缺口或救助信息。
+581,random,,O,O,O,O,OOO,,,,other,unknown,,,,标题仅提及调查，无兑付中断、破产或清算等具体事实。
+582,random,,O,O,O,O,OOO,,,,other,unknown,,,,未见兑付义务
+583,random,,O,O,O,O,OOO,,,,other,unknown,,,,未见兑付义务
+584,random,,O,O,O,O,OOO,,,,other,unknown,,,,未见兑付义务
+585,random,,O,O,O,O,OOO,,,,other,unknown,,,,未见兑付义务
+586,random,,O,O,J,J,JJJ,,,Former Employee Of NFT Marketplace Charged In First Ever Digital Asset Insider Trading Scheme,shock,unknown,,,,高管被正式起诉，但未提及兑付中断、破产或清算，无法推断未来72小时内的危机传导。
+587,random,,O,O,O,O,OOO,,,,other,unknown,,,,未见兑付义务
+588,random,,O,O,O,O,OOO,,,,other,unknown,,,,未见兑付义务
+589,random,,O,O,H,H,HHH,,,Well-known vulnerability in private keys likely exploited in $160M [机构A] hack,shock,unknown,,,,标题仅提及黑客攻击，未提供关于兑付中断、破产或清算的进一步信息。
+590,random,,O,O,O,O,OOO,,,,other,unknown,,,,未见兑付义务
+591,random,,O,O,O,O,OOO,,,,other,unknown,,,,未见兑付义务
+592,random,,O,O,O,O,OOO,,,,other,unknown,,,,未见兑付义务
+593,random,,O,O,O,O,OOO,,,,other,unknown,,,,未见兑付义务
+594,random,,O,O,O,O,OOO,,,,other,unknown,,,,未见兑付义务
+595,random,,O,O,O,O,OOO,,,,other,unknown,,,,未见兑付义务
+596,random,,O,O,O,O,OOO,,,,other,unknown,,,,未见兑付义务
+597,random,,O,O,O,O,OOO,,,,other,unknown,,,,未见兑付义务
+598,random,,O,O,O,O,OOO,,,,other,unknown,,,,未见兑付义务
+599,random,,O,O,O,O,OOO,,,,other,unknown,,,,未见兑付义务
+600,random,,O,O,O,O,OOO,,,,other,unknown,,,,未见兑付义务
+601,random,,O,O,O,O,OOO,,,,other,unknown,,,,未见兑付义务
+602,random,,O,O,O,O,OOO,,,,other,unknown,,,,未见兑付义务
+603,random,,O,O,L,L,LLL,,,Halts Certain Market Operations Due To Bug Report,shock,unknown,,,,仅提及因漏洞报告暂停部分市场操作，未明确是否涉及提币或偿付，无法判断后续兑付中断。
+604,random,,O,O,O,O,OOO,,,,other,unknown,,,,未见兑付义务
+605,random,,O,O,O,O,OOO,,,,other,unknown,,,,未见兑付义务
+606,random,,O,O,O,O,OOO,,,,other,unknown,,,,未见兑付义务
+607,random,,O,O,O,O,OOO,,,,other,unknown,,,,未见兑付义务
+608,random,,O,O,O,O,OOO,,,,other,unknown,,,,未见兑付义务
+609,random,,O,O,O,O,OOO,,,,other,unknown,,,,未见兑付义务
+610,random,,O,O,O,O,OOO,,,,other,unknown,,,,标题仅提及朝鲜网络攻击巴西金融科技公司被曝光，未涉及提币限制、脱锚、破产、被盗、高管被捕或资金缺口等具体事件，证据不足。
+611,random,,O,O,O,O,OOO,,,,other,unknown,,,,未见兑付义务
+612,random,,O,O,O,O,OOO,,,,other,unknown,,,,未见兑付义务
+613,random,,O,O,O,O,OOO,,,,other,unknown,,,,标题仅涉及审计公司和解，未提及兑付中断、破产或清算等危机事件。
+614,random,,O,O,O,O,OOO,,,,other,unknown,,,,未见兑付义务
+615,random,,O,O,O,O,OOO,,,,other,unknown,,,,未见兑付义务
+616,random,,O,O,O,O,OOO,,,,other,unknown,,,,未见兑付义务
+617,random,,O,O,O,O,OOO,,,,other,unknown,,,,未见兑付义务
+618,random,,O,O,O,O,OOO,,,,other,unknown,,,,未见兑付义务
+619,random,,O,O,O,O,OOO,,,,other,unknown,,,,未见兑付义务
+620,random,,O,O,O,O,OOO,,,,other,unknown,,,,未见兑付义务
+621,random,,O,O,O,O,OOO,,,,other,unknown,,,,标题仅涉及个人因SEC X账户黑客事件被判刑，与加密货币兑付中断、破产或清算无关，无资金缺口或抛售证据。
+622,random,,O,O,R,R,RRR,,,Back in Action,relief,unknown,,,,未见兑付义务
+623,random,,O,O,O,O,OOO,,,,other,unknown,,,,标题仅提及矿工抛售，未明确具体兑付中断、破产或清算事件，证据不足。
+624,random,,O,O,O,O,OOO,,,,other,unknown,,,,未见兑付义务
+625,random,,O,O,O,O,OOO,,,,other,unknown,,,,未见兑付义务
+626,random,,O,O,O,O,OOO,,,,other,unknown,,,,未见兑付义务
+627,random,,O,O,O,O,OOO,,,,other,unknown,,,,标题仅为观点陈述，未涉及兑付中断、破产、清算或抛售等事实。
+628,random,,O,O,O,O,OOO,,,,other,unknown,,,,未见兑付义务
+629,random,,O,O,O,O,OOO,,,,other,unknown,,,,未见兑付义务
+630,random,,O,O,O,O,OOO,,,,other,unknown,,,,未见兑付义务
+631,random,,O,O,O,O,OOO,,,,other,unknown,,,,未见兑付义务
+632,random,,O,O,O,O,OOO,,,,other,unknown,,,,标题仅提及黑客事件，未涉及兑付中断、破产或清算，无明确资金缺口或抛售证据。

@@ -1,0 +1,16 @@
+﻿id,entity,case,next,stage,why,follow_id,reported72,reported168,relief_id
+1,Crypto.com,安全事件停提,unknown,shock,标题仅提及暂停提币，未提供资金缺口或出售证据。,,unknown,unknown,4
+18,Terra,UST 脱锚,unknown,shock,标题仅提及短暂脱锚，未提供兑付中断、破产或清算的证据。,22,yes,yes,
+34,Tether,USDT 偏离锚定,unknown,other,未见兑付义务,,unknown,unknown,
+61,Celsius,借贷平台冻结提现,unknown,shock,未见明确出售主流币的证据，仅暂停提款。,99,unknown,unknown,123
+86,Voyager,冻结交易与提现,unknown,shock,机构A冻结交易和提现，但未提及出售主流币，无法判断后续抛售。,94,unknown,yes,310
+136,Binance,跨链桥大额被盗,unknown,shock,新发生被盗事件，但未提及后续兑付中断或清算。,,unknown,unknown,
+143,FTX,提款受限,unknown,shock,未见明确资金缺口或抛售证据,154,yes,yes,152
+154,BlockFi,FTX 后续停提,yes,shock,机构B暂停提币，可能因机构A倒闭引发流动性危机，未来72小时内可能进一步中断兑付或破产。,198,unknown,unknown,334
+167,FTX,破产后大额被盗,unknown,shock,标题仅表明机构A声称被黑客攻击且有3.83亿美元加密货币流出，未提及具体偿付义务或抛售行为。,188,unknown,unknown,
+179,Genesis,借贷业务停提,unknown,spread,标题仅表明机构B暂停提款，未提及出售资产或资金缺口，无法推断后续抛售。,183,yes,yes,
+228,Tether,媒体报道 USDT 脱锚,unknown,shock,标题仅表明脱锚，未提供抛售或偿付义务证据,,unknown,unknown,
+257,USDC,USDC 脱锚,unknown,shock,标题仅显示脱锚，未提及兑付中断、破产或清算，无法判断未来72小时是否出现进一步危机。,260,yes,yes,
+298,Tether,再次报道 USDT 脱锚,unknown,shock,标题仅提及脱锚，未提供兑付中断、破产或清算的具体证据。,,unknown,unknown,
+428,Silvergate,控股公司申请破产,unknown,shock,破产申请已确认，但未提及资金缺口或资产出售。,,unknown,unknown,
+449,Bybit,交易所大额被盗,unknown,shock,新发生被盗，但未提及后续兑付中断或清算。,,unknown,unknown,474

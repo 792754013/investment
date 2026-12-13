@@ -1,0 +1,250 @@
+{
+  "all": {
+    "pro": {
+      "n": 629,
+      "ref": 197,
+      "positive": 325,
+      "tp": 161,
+      "precision": 0.49538,
+      "recall": 0.81726,
+      "exact": 0.71383,
+      "abstain": 1
+    },
+    "raw": {
+      "n": 629,
+      "ref": 197,
+      "positive": 326,
+      "tp": 161,
+      "precision": 0.49387,
+      "recall": 0.81726,
+      "exact": 0.71383,
+      "abstain": 0
+    },
+    "rule": {
+      "n": 629,
+      "ref": 197,
+      "positive": 65,
+      "tp": 40,
+      "precision": 0.61538,
+      "recall": 0.20305,
+      "exact": 0.72814,
+      "abstain": 0
+    },
+    "repeats": {
+      "union": 330,
+      "intersection": 314,
+      "stable": 0.95152
+    }
+  },
+  "hc": {
+    "pro": {
+      "n": 65,
+      "ref": 51,
+      "positive": 53,
+      "tp": 40,
+      "precision": 0.75472,
+      "recall": 0.78431,
+      "exact": 0.72308,
+      "abstain": 0
+    },
+    "raw": {
+      "n": 65,
+      "ref": 51,
+      "positive": 53,
+      "tp": 40,
+      "precision": 0.75472,
+      "recall": 0.78431,
+      "exact": 0.72308,
+      "abstain": 0
+    },
+    "rule": {
+      "n": 65,
+      "ref": 51,
+      "positive": 65,
+      "tp": 40,
+      "precision": 0.61538,
+      "recall": 0.78431,
+      "exact": 0.61538,
+      "abstain": 0
+    },
+    "flash": {
+      "n": 65,
+      "ref": 51,
+      "positive": 56,
+      "tp": 46,
+      "precision": 0.82143,
+      "recall": 0.90196,
+      "exact": 0.81538,
+      "abstain": 0
+    },
+    "repeats": {
+      "union": 53,
+      "intersection": 52,
+      "stable": 0.98113
+    },
+    "flash3": {
+      "union": 56,
+      "intersection": 53,
+      "stable": 0.94643
+    }
+  },
+  "random": {
+    "pro": {
+      "n": 52,
+      "ref": 0,
+      "positive": 4,
+      "tp": 0,
+      "precision": 0.0,
+      "recall": null,
+      "exact": 0.92308,
+      "abstain": 0
+    },
+    "raw": {
+      "n": 52,
+      "ref": 0,
+      "positive": 4,
+      "tp": 0,
+      "precision": 0.0,
+      "recall": null,
+      "exact": 0.92308,
+      "abstain": 0
+    },
+    "rule": {
+      "n": 52,
+      "ref": 0,
+      "positive": 0,
+      "tp": 0,
+      "precision": null,
+      "recall": null,
+      "exact": 1.0,
+      "abstain": 0
+    },
+    "repeats": {
+      "union": 4,
+      "intersection": 4,
+      "stable": 1.0
+    }
+  },
+  "scan": {
+    "pro": {
+      "n": 577,
+      "ref": 197,
+      "positive": 321,
+      "tp": 161,
+      "precision": 0.50156,
+      "recall": 0.81726,
+      "exact": 0.69497,
+      "abstain": 1
+    },
+    "raw": {
+      "n": 577,
+      "ref": 197,
+      "positive": 322,
+      "tp": 161,
+      "precision": 0.5,
+      "recall": 0.81726,
+      "exact": 0.69497,
+      "abstain": 0
+    },
+    "rule": {
+      "n": 577,
+      "ref": 197,
+      "positive": 65,
+      "tp": 40,
+      "precision": 0.61538,
+      "recall": 0.20305,
+      "exact": 0.70364,
+      "abstain": 0
+    },
+    "repeats": {
+      "union": 326,
+      "intersection": 310,
+      "stable": 0.95092
+    }
+  },
+  "per_class": {
+    "W": {
+      "ref": 32,
+      "pro": 76,
+      "tp": 31,
+      "prec": 0.40789,
+      "recall": 0.96875
+    },
+    "L": {
+      "ref": 38,
+      "pro": 39,
+      "tp": 15,
+      "prec": 0.38462,
+      "recall": 0.39474
+    },
+    "D": {
+      "ref": 22,
+      "pro": 38,
+      "tp": 19,
+      "prec": 0.5,
+      "recall": 0.86364
+    },
+    "I": {
+      "ref": 21,
+      "pro": 30,
+      "tp": 21,
+      "prec": 0.7,
+      "recall": 1.0
+    },
+    "H": {
+      "ref": 38,
+      "pro": 75,
+      "tp": 37,
+      "prec": 0.49333,
+      "recall": 0.97368
+    },
+    "J": {
+      "ref": 19,
+      "pro": 22,
+      "tp": 15,
+      "prec": 0.68182,
+      "recall": 0.78947
+    },
+    "R": {
+      "ref": 27,
+      "pro": 45,
+      "tp": 23,
+      "prec": 0.51111,
+      "recall": 0.85185
+    }
+  },
+  "api": {
+    "deepseek-flash": {
+      "n": 231,
+      "fps": [
+        "bc19ba97cbe016479903222bb1578db6"
+      ],
+      "estimated_max_usd": 0.06064,
+      "latency": [
+        0.788,
+        1.256
+      ],
+      "tokens": 118755,
+      "fail": 0
+    },
+    "deepseek-v4-pro": {
+      "n": 2173,
+      "fps": [
+        "d400d062347a13495558bb956f2a0a0c"
+      ],
+      "estimated_max_usd": 1.93228,
+      "latency": [
+        1.358,
+        1.787
+      ],
+      "tokens": 1128079,
+      "fail": 0
+    }
+  },
+  "evidence": {
+    "gap": 0,
+    "aid": 1,
+    "sale": 9
+  },
+  "missing_quote": 1
+}

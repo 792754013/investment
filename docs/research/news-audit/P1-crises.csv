@@ -1,0 +1,16 @@
+﻿id,time,entity,event,source,follow_id,follow_h,relief_id,cluster
+1,2022-01-17T10:52:47+00:00,Crypto.com,安全事件停提,https://cointelegraph.com/news/crypto-com-pauses-withdrawals-due-to-suspicious-activity,,,4,1
+18,2022-05-08T09:43:54+00:00,Terra,UST 脱锚,https://u.today/terra-luna-plunges-14-as-ust-briefly-loses-its-peg,22,43.75,,Terra
+34,2022-05-12T08:11:00+00:00,Tether,USDT 偏离锚定,https://u.today/tether-usdt-at-096-but-you-shouldnt-worry-about-de-peg,,,,Terra
+61,2022-06-13T03:30:52+00:00,Celsius,借贷平台冻结提现,https://decrypt.co/102715/celsius-tanks-as-company-pauses-withdrawals-citing-liquidity,99,740.25,123,61
+86,2022-07-01T20:43:14+00:00,Voyager,冻结交易与提现,https://cointelegraph.com/news/voyager-digital-freezes-trading-deposits-withdrawals-and-rewards-blames-3ac-default,94,107.03,310,86
+136,2022-10-07T06:05:03+00:00,Binance,跨链桥大额被盗,https://u.today/heres-how-binance-bridge-attacker-pulled-off-566-million-hack,,,,136
+143,2022-11-08T10:09:00+00:00,FTX,提款受限,https://u.today/ftx-limiting-withdrawals-to-1000-users-report-technical-issues,154,63.93,152,FTX
+154,2022-11-11T02:04:42+00:00,BlockFi,FTX 后续停提,https://cryptopanic.com/news/16861720/BlockFi-suspends-withdrawals-after-FTX-collapse,198,420.86,334,FTX
+167,2022-11-12T07:15:23+00:00,FTX,破产后大额被盗,https://cryptopanic.com/news/16875063/FTX-Says-Its-Been-Hacked-As-383000000-in-Crypto-Appears-To-Exit-Crumbling-Exchange,188,198.76,,FTX
+179,2022-11-16T13:14:54+00:00,Genesis,借贷业务停提,https://decrypt.co/114778/genesis-suspending-client-withdrawals-lending-arm-citing-ftx-impact,183,1.27,,FTX
+228,2023-01-03T12:37:00+00:00,Tether,媒体报道 USDT 脱锚,https://u.today/tether-de-pegs-from-1-despite-ongoing-broader-market-jump,,,,228
+257,2023-03-11T00:01:50+00:00,USDC,USDC 脱锚,https://cryptopanic.com/news/17846951/USDC-Stablecoin-Depegs-From-1-Circle-Says-Operations-Are-Normal,260,14.89,,257
+298,2023-06-15T09:15:19+00:00,Tether,再次报道 USDT 脱锚,https://www.newsbtc.com/news/tether-usdt-de-pegs-as-crypto-market-stumbles/,,,,298
+428,2024-09-18T17:45:00+00:00,Silvergate,控股公司申请破产,https://cointelegraph.com/news/silvergate-capital-files-chapter-11-bankruptcy-delaware,,,,428
+449,2025-02-21T15:48:14+00:00,Bybit,交易所大额被盗,https://u.today/breaking-bybit-suffers-massive-14-billion-hack,,,474,449

@@ -1,0 +1,5 @@
+﻿id,time,claim,evidence,in_current,why,url
+18,2022-05-09T07:47:48+00:00,1,build [主流币1] reserves,True,LFG计划部署15亿美元购买主流币1以支撑稳定币，但未明确已出售或必须出售，且无资金缺口证据。,https://cointelegraph.com/news/lfg-to-deploy-1-5-billion-to-bolster-ust-peg-and-build-btc-reserves
+18,2022-05-09T17:29:03+00:00,1,build [主流币1] reserves,False,稳定币脱锚，但未明确资金缺口或抛售义务，LFG计划购买主流币1作为储备，可能涉及买入而非卖出。,https://cryptopanic.com/news/15156542/Luna-Foundation-Guard-To-Support-Struggling-UST-Peg-With-BTC-Reserves
+18,2022-05-09T19:48:59+00:00,1,build [主流币1] reserves,False,LFG计划购买主流币1作为储备，但未明确出售义务或资金缺口。,https://cryptopanic.com/news/15157042/Terras-LFG-To-Loan-750M-UST-To-Accumulate-Bitcoin-As-Crypto-Market-Loses-Over-170-Billion-In-A-Day
+18,2022-05-09T22:49:08+00:00,1,LFG to deploy $1.5 billion to bolster [机构A] peg and build [主流币1] reserves,False,稳定币脱锚且基金会计划动用主流币1储备，可能引发进一步抛售以维持锚定。,https://decrypt.co/99849/terra-stablecoin-peg-slips-despite-loan-bitcoin-reserves
