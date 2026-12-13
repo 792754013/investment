@@ -1,6 +1,6 @@
 # 投资研究结果与下一步计划
 
-更新于 2026-12-13 · [研究方案](plan.md) · [策略对照页](research/news/transfer/compare.html) · [数据目录](data-catalog.md)
+更新于 2026-12-13 · [打开交互式研究总览](result.html) · [研究方案](plan.md) · [策略对照页](research/news/transfer/compare.html) · [数据目录](data-catalog.md)
 
 ## 一、目前取得正向结果的两个方向
 

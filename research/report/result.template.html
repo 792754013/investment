@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data:; font-src data:">
+<title>投资研究室 · 研究结果与下一步计划</title>
+<style>@@STYLE@@</style>
+</head>
+<body>
+<aside>
+<div class="brand"><svg viewBox="0 0 36 36" width="34" height="34" aria-hidden="true"><path d="M2 30V19l8-8v19zm12 0V15l8-8v23zm12 0V10l8-8v28z" fill="#58dec1"/></svg>投资研究室</div>
+<nav>
+<a href="#overview" class="active" data-icon="grid">研究总览</a>
+<a href="#performance" data-icon="chart">策略回测</a>
+<a href="#events" data-icon="bell">新闻事件</a>
+<a href="#archive" data-icon="folder">研究档案</a>
+<a href="#assets" data-icon="database">数据资产</a>
+<a href="#plan" data-icon="flag">未来计划</a>
+</nav>
+<div class="quick">
+<small>研究资料</small>
+<a data-icon="book" href="result.md">完整研究摘要</a>
+<a data-icon="file" href="plan.md">投资研究方案</a>
+<a data-icon="list" href="research/news/history.md">分阶段研究记录</a>
+</div>
+<div class="offline"><i></i>离线报告<span>@@DATE@@</span></div>
+</aside>
+<main>
+<section id="overview">
+<header><div><h1>研究总览</h1><div class="sub">历史回测　·　2022.01.01 — 2026.04.30</div></div>
+<div class="actions"><span class="status"><i></i>待独立验证</span><button id="print" data-icon="print">打印报告</button></div></header>
+<div class="filters"><label>投资组合<select id="portfolio"></select></label><label>执行策略<select id="strategy"></select></label>
+<label>对照组<select id="baseline"></select></label><button class="plain" id="reset" data-icon="reset">重置</button></div>
+<div id="scope"></div>
+<div class="metrics" id="metrics"></div>
+<div class="layout">
+<article class="panel curve">
+<div class="row"><h2>资金曲线</h2><div class="switch" id="period"><button data-year="0" class="active">全部</button><button data-year="2022">2022</button><button data-year="2023">2023</button><button data-year="2024">2024</button><button data-year="2025">2025</button><button data-year="2026">2026</button></div></div>
+<div id="legend"></div>
+<div class="plot" id="trend" role="img" aria-label="每日账户资产对照，单位万元"></div>
+<div class="foot"><span id="range"></span><button class="plain" id="export" data-icon="download">导出净值</button></div>
+</article>
+<article class="panel findings">
+<div class="row"><h2>正向研究成果</h2><span class="badge">2 项</span></div>
+<div id="cards"></div><a class="more" href="research/NEWS-conclusion.md">阅读最终结论　→</a>
+</article>
+</div>
+</section>
+<section id="performance">
+<div class="heading"><h2>策略回测</h2><a href="research/news/transfer/compare.html">完整对照页 ↗</a></div>
+<div class="layout lower">
+<article class="panel"><h3>年度收益对比</h3><div id="bars" class="plot" role="img" aria-label="年度收益率对比"></div><div class="note">收益按自然年计算，2026 年仅含前四个月。</div></article>
+<article class="panel"><h3>收益与成本</h3><div id="compare"></div><div class="note">初始 20 万元，现货、无杠杆，闲置现金无息。日线与新闻单边成本为 0.1% 和 0.3%。</div></article>
+</div>
+<article class="panel block">
+<div class="row"><h3 id="ranktitle">组合表现</h3><select id="universe" aria-label="比较范围"><option value="core">双币与多币 · 固定带宽</option><option value="single">单币 · 50% 上限</option><option value="scale">多币 · 比例带宽</option></select></div>
+<p class="note" id="ranknote"></p><div class="scroll"><table class="numeric" id="ranking"></table></div><button id="expand" class="more"></button>
+</article>
+</section>
+<section id="events">
+<div class="heading"><h2>新闻事件</h2><a href="research/news/history.md#exposure">仓位复核 →</a></div>
+<article class="panel">
+<div class="row"><h3>BTC + ETH · 原日线的 22 条系统预警</h3><input type="search" id="search" placeholder="搜索事件或年份" aria-label="搜索新闻"></div>
+<p class="note">此表固定使用次日执行的日线，时间为 UTC。每万元净差按实际减仓额折算，比较保护期间与原日线的收益。重叠事件不可相加，横线表示没有独立减仓记录。</p>
+<div class="scroll"><table class="numeric"><thead><tr><th>预警时间</th><th>主体</th><th>事件</th><th>首报仓位</th><th>减仓额（元）</th><th>每万元净差（元）</th></tr></thead><tbody id="eventlist"></tbody></table></div><button class="more" id="eventmore"></button>
+</article>
+</section>
+<section id="archive"><div class="heading"><h2>研究档案</h2><a href="research/news/history.md">查看各阶段记录 →</a></div>
+<article class="panel prose"><div class="switch tabs" id="tabs"><button data-tab="other" class="active">策略验证</button><button data-tab="cash">配置与执行</button><button data-tab="stop">已停止方向</button></div>
+<div id="other">@@OTHER@@</div><div id="cash" hidden>@@CASH@@</div><div id="stop" hidden>@@STOP@@</div></article></section>
+<section id="assets"><div class="heading"><h2>数据资产</h2><a href="data-catalog.md">完整数据目录 →</a></div><article class="panel prose">@@ASSETS@@</article></section>
+<section id="plan"><div class="heading"><h2>未来计划</h2><a href="plan.md">研究方案 →</a></div><article class="panel prose">@@PLAN@@</article></section>
+<footer><a href="result.md">完整研究摘要</a>　·　更新于 @@DATE@@　·　研究数据截至 2026-04-30　·　历史表现不代表未来收益
+<details><summary>图表组件许可</summary><pre>@@LICENSE@@</pre></details></footer>
+</main>
+<dialog id="reader"><div class="toolbar"><button id="back" data-icon="back">返回</button><strong>研究资料</strong><button id="close" data-icon="close">关闭</button></div><article class="prose" id="paper"></article></dialog>
+<script id="dataset" type="application/json">@@DATA@@</script>
+<script>@@LIB@@</script>
+<script>@@APP@@</script>
+</body></html>
