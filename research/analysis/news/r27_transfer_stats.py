@@ -6,6 +6,7 @@ import numpy as np
 import pandas as pd
 from lab import trials
 from r25_transfer import OUT, PORT, PRIMARY, ROOT
+from study_files import main_panel
 
 
 def inference(x):
@@ -40,8 +41,7 @@ def inference(x):
 
 
 def main():
-    data = pd.read_csv(OUT / "06-main.csv")
-    nav = np.load(ROOT / "06-main.npz")["paths"]
+    data, nav = main_panel()
     np.testing.assert_allclose(nav[:, -1], data.final)
     dates = pd.date_range("2022-01-01", periods=1581)
     log = np.diff(np.log(nav), axis=1)

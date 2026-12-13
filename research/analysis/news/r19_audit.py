@@ -5,9 +5,10 @@ import hashlib
 import json
 
 import r15_flow as flow
-from lab.paths import REPO_ROOT, data_root
+from lab.paths import data_root
+from study_files import EVIDENCE
 
-OUT = REPO_ROOT / "docs/research/news-audit"
+OUT = EVIDENCE / "news-audit"
 CACHE = data_root() / "research/r19"
 CACHE.mkdir(exist_ok=True)
 

@@ -7,7 +7,7 @@ from pathlib import Path
 import numpy as np
 import pytest
 
-OUT = Path(__file__).resolve().parents[2] / "docs/research/news-audit"
+OUT = Path(__file__).resolve().parents[2] / "docs/research/news/news-audit"
 
 
 def rows(name):

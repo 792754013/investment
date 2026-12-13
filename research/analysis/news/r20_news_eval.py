@@ -2,6 +2,7 @@
 
 import json
 from functools import lru_cache
+from pathlib import Path
 
 import numpy as np
 import pandas as pd
@@ -376,9 +377,7 @@ def main():
         sample="in_sample",
         params={
             "impl": digest((OUT / "implementation.md").read_text()),
-            "code": digest(
-                (REPO_ROOT / "research/analysis/r20_news_eval.py").read_text()
-            ),
+            "code": digest(Path(__file__).read_text()),
             "b0": digest((REPO_ROOT / "configs/strategies/opp007_b0.toml").read_text()),
         },
         metrics={},

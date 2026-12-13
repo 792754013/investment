@@ -376,7 +376,6 @@ def sweep():
         panel(label, g, allm)
         if len(g) > 2:
             panel(label, g, allm, scaled=True, tag="scale")
-    save("06-main")
     for a in PRIMARY:
         panel(
             "omit_" + a,
@@ -404,7 +403,6 @@ def sweep():
                 v=v,
                 period="crossL" if "LUNA" in g else "cross",
             )
-    save("07-stress")
     for h in range(1, 24):
         for l, g in units:
             panel(l, g, h=h, tag="clock", half=len(g) == 1)

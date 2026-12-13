@@ -7,13 +7,13 @@ from functools import lru_cache
 import numpy as np
 import polars as pl
 from lab import lake, trials
-from lab.paths import REPO_ROOT
 from r12_rules import SYS_INST_RE
 from r19_audit import digest, write
 from r19_events import CASES, MAJOR, at
 from r20_news_eval import CAP, DAYS, END, START, market, minute
+from study_files import EVIDENCE
 
-ROOT = REPO_ROOT / "docs/research"
+ROOT = EVIDENCE
 OUT = ROOT / "news-exposure"
 BASE = ROOT / "news-audit"
 

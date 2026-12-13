@@ -5,7 +5,7 @@ from pathlib import Path
 import numpy as np
 import pandas as pd
 
-OUT = Path(__file__).resolve().parents[2] / "docs/research/timing-stability"
+OUT = Path(__file__).resolve().parents[2] / "docs/research/news/timing-stability"
 
 
 def table(name):

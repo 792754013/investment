@@ -1,5 +1,6 @@
 """Open history only. Perpetual hourly taker turnover, spot minutes, OKX archive."""
 
+from argparse import ArgumentParser
 from concurrent.futures import ThreadPoolExecutor
 from hashlib import sha256
 from io import BytesIO
@@ -62,13 +63,15 @@ def valid(a, m):
     return True
 
 
-def okx(a):
+def okx(a, timing=False):
     parts = []
     for y in range(2022, 2027):
         for m in range(1, 13):
             if (y, m) > (2026, 4):
                 break
             f = okx_raw() / "spot_1m" / f"{y}{m:02d}" / f"{a}-USDT.zip"
+            if timing and not f.exists():
+                raise FileNotFoundError(f)
             if f.exists() and valid(a, f"{y}-{m:02d}"):
                 parts.append(
                     read_zip_csv(f).select(
@@ -79,24 +82,32 @@ def okx(a):
                 )
     if parts:
         data = pl.concat(parts).unique("ts").sort("ts")
-        lake.write("transfer_okx", data, ts_col="ts", part=a)
+        if timing:
+            data = data.with_columns(inst_id=pl.lit(a + "USDT")).drop("asset")
+        lake.write(
+            "timing_okx_1m" if timing else "transfer_okx", data, ts_col="ts", part=a
+        )
         print("OK", a, len(data), flush=True)
 
 
-def fetch(job):
+def fetch(client, job, dataset=None):
     a, m, fut = job
     inst = (("1000" + a) if fut and a in ["SHIB", "PEPE", "LUNC"] else a) + "USDT"
     kind, tf, ds = (
         ("futures/um", "1h", "transfer_z") if fut else ("spot", "1m", "transfer_spot")
     )
     part = f"{a}_{m}"
+    if dataset:
+        assert not fut
+        ds = dataset
+        part = f"{inst}_{m}"
     if (lake_dir() / ds / (part + ".parquet")).exists():
         return
     url = f"https://data.binance.vision/data/{kind}/monthly/klines/{inst}/{tf}/{inst}-{tf}-{m}.zip"
     for retry in range(4):
         try:
             f = client.get(url)
-            if f.status_code == 404:
+            if f.status_code == 404 and not dataset:
                 print("absent", part, tf, flush=True)
                 return
             raw = f.raise_for_status().content
@@ -126,6 +137,10 @@ def fetch(job):
             assert d["ts"].dt.strftime("%Y-%m").unique().to_list() == [m] and d[
                 "ts"
             ].n_unique() == len(d)
+            if dataset:
+                d = d.select(
+                    "ts", "open", "close", inst_id=pl.lit(inst), sha=pl.col("sha")
+                )
             lake.write(ds, d, ts_col="ts", part=part)
             return
         except (
@@ -141,7 +156,7 @@ def fetch(job):
                 sleep(1 + retry)
 
 
-if __name__ == "__main__":
+def transfer_jobs():
     dates = (
         lake.scan("bn_spot_1d")
         .select(
@@ -152,7 +167,7 @@ if __name__ == "__main__":
         .collect()
     )
     available = set(dates.iter_rows())
-    jobs = [
+    return [
         (a, m, f)
         for a in BASE + EXTRA + ["BTC", "ETH"]
         for b, m in sorted(available)
@@ -160,15 +175,42 @@ if __name__ == "__main__":
         for f in (True, False)
         if (f and m >= "2022-01") or (not f)
     ]
-    print("jobs", len(jobs), flush=True)
-    with (
-        httpx.Client(timeout=35, follow_redirects=True) as client,
-        ThreadPoolExecutor(10) as pool,
-    ):
-        work = [pool.submit(okx, a) for a in BASE] + [
-            pool.submit(fetch, j) for j in jobs
+
+
+def main():
+    parser = ArgumentParser(
+        description="Historical news study ingestion, through April 2026 only"
+    )
+    parser.add_argument("stage", choices=("spot", "timing", "transfer"))
+    stage = parser.parse_args().stage
+    dataset = None
+    local = []
+    if stage == "transfer":
+        jobs = transfer_jobs()
+        local = BASE
+    else:
+        early = stage == "timing"
+        dataset = "timing_early_1m" if early else "news_spot_1m"
+        if early:
+            local = ["BTC", "ETH"]
+        jobs = [
+            (a, f"{y}-{m:02}", False)
+            for y in range(2017, 2027)
+            for m in range(1, 13)
+            if (2017, 8) <= (y, m) < (2026, 5) and (y < 2022) == early
+            for a in ("BTC", "ETH")
         ]
-        for i, w in enumerate(work):
-            w.result()
-            if i % 100 == 0:
-                print(i, flush=True)
+    assert all(m < "2026-05" for _, m, _ in jobs)
+    with (
+        httpx.Client(timeout=40, follow_redirects=True) as client,
+        ThreadPoolExecutor(8) as pool,
+    ):
+        work = [pool.submit(okx, a, stage == "timing") for a in local]
+        work.extend(pool.submit(fetch, client, j, dataset) for j in jobs)
+        for task in work:
+            task.result()
+    print(stage, len(jobs), "monthly jobs processed", len(local), "OKX assets")
+
+
+if __name__ == "__main__":
+    main()

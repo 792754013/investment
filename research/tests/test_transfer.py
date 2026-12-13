@@ -6,11 +6,15 @@ from pathlib import Path
 import numpy as np
 import pandas as pd
 
-OUT = Path(__file__).resolve().parents[2] / "docs/research/transfer"
+OUT = Path(__file__).resolve().parents[2] / "docs/research/news/transfer"
 
 
 def table(n):
     return pd.read_csv(next(OUT.glob(f"{n:02d}-*.csv")))
+
+
+def primary_rows():
+    return table(8).query("tag in ['single', 'whole', 'core', 'scale']")
 
 
 def test_experiment_scope():
@@ -33,7 +37,7 @@ def test_experiment_scope():
         "TRX",
         "MATIC",
     ]
-    r = table(6)
+    r = primary_rows()
     assert len(r) == 294
     assert r.groupby(["tag", "label"])["mode"].nunique().eq(6).all()
     assert set(r["mode"]) == {"H", "B", "C", "D", "N2", "N3"}
@@ -85,7 +89,7 @@ def test_transfer_known_times():
 
 
 def test_nav_and_news():
-    r = table(6)
+    r = primary_rows()
     nav = table(14).set_index("utc")
     assert len(nav) == 1582
     for row in r.itertuples():
@@ -147,6 +151,6 @@ def test_view():
     text = (OUT / "compare.html").read_text()
     data = json.JSONDecoder().raw_decode(text.split("const data=", 1)[1])[0]
     assert len(data) == 294
-    for row, r in zip(data, table(6).itertuples(), strict=True):
+    for row, r in zip(data, primary_rows().itertuples(), strict=True):
         assert row[0:2] == [r.tag, r.label] and row[3] == r.mode
         assert len(row[-1]) == 1582 and abs(row[-1][-1] * 10000 - r.final) < 0.1

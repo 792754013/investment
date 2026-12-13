@@ -4,12 +4,10 @@ import numpy as np
 import pandas as pd
 import polars as pl
 from lab import lake
-from lab.paths import data_root
 from r19_signals import exits
 from r25_events import ALIASES, OUT, PRIMARY
+from study_files import TRANSFER_CACHE as ROOT
 
-ROOT = data_root() / "research/r25"
-ROOT.mkdir(exist_ok=True, parents=True)
 START = pd.Timestamp("2022-01-01", tz="UTC")
 END = 1581 * 1440
 SWAP = {"FTM": "S", "MATIC": "POL", "LUNA": "LUNC"}
@@ -89,6 +87,7 @@ def events():
 
 
 def build():
+    ROOT.mkdir(exist_ok=True, parents=True)
     events()
     rows = []
     for venue in ["BN", "OK"]:

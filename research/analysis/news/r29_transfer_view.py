@@ -3,13 +3,12 @@
 import json
 
 import numpy as np
-import pandas as pd
-from r25_prepare import OUT, ROOT
+from study_files import TRANSFER as OUT
+from study_files import main_panel
 
 
 def render():
-    r = pd.read_csv(OUT / "06-main.csv")
-    nav = np.load(ROOT / "06-main.npz")["paths"]
+    r, nav = main_panel()
     payload = []
     for row in r.itertuples():
         name = (

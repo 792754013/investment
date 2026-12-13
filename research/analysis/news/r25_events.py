@@ -2,12 +2,11 @@
 
 import re
 from hashlib import sha256
-from pathlib import Path
 
 import pandas as pd
 from lab import lake, trials
+from study_files import TRANSFER as OUT
 
-OUT = Path(__file__).resolve().parents[2] / "docs/research/transfer"
 PRIMARY = [
     "BTC",
     "ETH",
