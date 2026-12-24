@@ -1,0 +1,30 @@
+# OPP-009 A 股小票机器学习避坑（PV）。草稿冻结 2026-12-24；用户确认 G1 后不得修改。
+# 规则代码：research/analysis/r45_oos.py、r33_cn_xs.py
+[model]
+file = "opp009_pv_2026.lgb.txt"
+sha256 = "7595bc98be00bd68c4977bc7edd908ab4c56d13748f4c6f7f51676457c298a03"
+features = ["SIZE", "TURN", "REV", "VOL", "MAX", "ILLIQ", "MOM", "PVC", "ON", "ID"]
+train_signals_until = "2025-11-28"
+retrain = "每年末按同样口径重训一次，参数不变"
+
+[universe]
+boards = ["60", "00"]
+min_listed_days = 250
+min_avg_amount_20d = 5e6
+min_price = 2.0
+size_tier = "流通市值最小 1/3；已持有的升出最小 1/2 才卖"
+
+[portfolio]
+capital = 300000
+names = 50
+buy_rank_min = 0.5
+sell_rank_below = 0.3
+rebalance = "月末收盘出信号，次日收盘成交"
+seeds = 24
+
+[cost]
+commission = 0.0003
+commission_min = 5.0
+stamp_sell = 0.0005
+slippage = 0.002
+delist_haircut = 0.5
