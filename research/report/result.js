@@ -473,7 +473,7 @@ $('#cards').innerHTML = findings
       '<a class="card" href="' +
       a.getAttribute('href') +
       '"><div class="cardhead">' +
-      icon(i ? 'shield' : 'chart') +
+      icon(['wallet', 'chart', 'shield'][i]) +
       a.textContent +
       icon('right') +
       '</div><p>' +

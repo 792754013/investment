@@ -30,7 +30,7 @@ def test_assembled_report(monkeypatch):
     p = data["portfolios"]
     assert len(p) == 35
     assert len(data["events"]) == 22
-    assert len(data["findings"]) == 2
+    assert len(data["findings"]) == 3
     assert sum(len(x["runs"]) for x in p.values()) == 106
     for label, expected in [("B", 371883), ("S", 395283), ("C", 411409), ("D", 430341)]:
         assert round(p["core_G0"]["runs"][label]["final"]) == expected

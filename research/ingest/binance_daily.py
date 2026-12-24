@@ -23,7 +23,7 @@ import json
 import re
 import sys
 import zipfile
-from datetime import date
+from datetime import UTC, date, datetime
 
 import httpx
 import polars as pl
@@ -281,6 +281,47 @@ def cmd_panel_ingest() -> None:
     print(f"  bn_spot_1d 写入 {n_spot} 个交易对，bn_funding 写入 {n_fund} 个", flush=True)
 
 
+# ---------- OPP-007 B0 封存段（只下载 BTC/ETH 现货日线，写入 data/sealed/，本命令不显示任何价格） ----------
+
+def cmd_b0_sealed(last: str) -> None:
+    """2026-05 起：完整月份用月度归档，最后一个月用日度归档。last 是含当天的最后一天，例如 2026-12-23。"""
+    end, jobs, d = date.fromisoformat(last), [], date(2026, 5, 1)
+    while d < date(end.year, end.month, 1):
+        jobs.append(("monthly", f"{d:%Y-%m}"))
+        d = date(d.year + (d.month == 12), d.month % 12 + 1, 1)
+    jobs += [("daily", f"{end:%Y-%m}-{i:02d}") for i in range(1, end.day + 1)]
+    with httpx.Client(timeout=60, follow_redirects=True) as c:
+        for s in ("BTCUSDT", "ETHUSDT"):
+            for kind, tag in jobs:
+                p = root() / "klines" / s / f"{tag}.zip"
+                if p.exists():
+                    continue
+                r = c.get(f"{BASE}/spot/{kind}/klines/{s}/1d/{s}-1d-{tag}.zip")
+                if r.status_code == 404 and tag == f"{end}":  # 归档晚一天发布：最后一天用公开行情接口补
+                    p = p.with_name(f"{tag}.api.zip")
+                    t0 = int(datetime(end.year, end.month, end.day, tzinfo=UTC).timestamp() * 1000)
+                    q = c.get("https://data-api.binance.vision/api/v3/klines",
+                              params={"symbol": s, "interval": "1d", "startTime": t0, "limit": 1})
+                    q.raise_for_status()
+                    row = q.json()[0]
+                    if row[0] != t0 or row[6] >= datetime.now(UTC).timestamp() * 1000:
+                        raise SystemExit(f"{s} {tag} 日线还没收盘")
+                    with zipfile.ZipFile(p, "w") as z:
+                        z.writestr(f"{tag}.csv", ",".join(map(str, row)) + "\n")
+                    continue
+                r.raise_for_status()
+                p.write_bytes(r.content)
+            k = pl.concat([read_csv(p, KCOLS).select(
+                to_ts("open_time").alias("ts"),
+                *(pl.col(c).cast(pl.Float64) for c in ("open", "high", "low", "close", "volume", "quote_volume")),
+            ) for p in sorted((root() / "klines" / s).glob("*.zip"))]).unique("ts").sort("ts").with_columns(pl.lit(s).alias("inst_id"))
+            want = (end - k["ts"].min().date()).days + 1
+            if k.height != want or k["ts"].max().date() != end:
+                raise SystemExit(f"{s} 缺日线：有 {k.height} 天，应有 {want} 天")
+            lake.write("bn_spot_1d", k, ts_col="ts", part=s)
+            print(f"  {s} 齐全，到 {end}", flush=True)
+
+
 if __name__ == "__main__":
     cmd = sys.argv[1] if len(sys.argv) > 1 else ""
     if cmd == "download":
@@ -291,5 +332,7 @@ if __name__ == "__main__":
         cmd_panel_download()
     elif cmd == "panel-ingest":
         cmd_panel_ingest()
+    elif cmd == "b0-sealed":
+        cmd_b0_sealed(sys.argv[2])
     else:
         sys.exit(__doc__)

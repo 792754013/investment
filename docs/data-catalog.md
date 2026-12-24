@@ -11,7 +11,7 @@
 
 | 目录 | 内容 | 谁能读 | 当前大小 |
 |---|---|---|---|
-| `data/raw/` | 下载的原始文件（zip、parquet、json、csv），含封存段 | 只给入库脚本读 | 约 70 GB |
+| `data/raw/` | 下载的原始文件（zip、parquet、json、csv），含封存段 | 只给入库脚本读 | 约 15 GB（2026-12-24 删除 Binance 逐笔原始包后） |
 | `data/lake/` | 封存起点之前的数据，每个数据集一个目录，每个分区一个 parquet | 分析代码，经 `lab.lake.scan()` | 约 12 GB |
 | `data/sealed/` | 封存起点之后的数据，目录结构和 lake 相同 | 未解封前不得读取 | 约 1.1 GB |
 
@@ -58,7 +58,7 @@ df = lake.scan("cb_daily").filter(...).collect()   # 返回 polars LazyFrame，�
 | `okx_swap_1h` | OKX 永续 1 小时 K 线 | 加密 | 1h | 393 | 2021-12-31 ～ 2026-04-30 | 有 | 127 MB | `okx_history.py` | — |
 | `okx_spot_1h` | OKX 现货 1 小时 K 线 | 加密 | 1h | 277 | 2021-12-31 ～ 2026-04-30 | 有 | 127 MB | `okx_history.py` | — |
 | `okx_swap_1m` | OKX 永续 1 分钟 K 线 | 加密 | 1m | 393 | 2021-12-31 ～ 2026-04-30 | 有 | 4.6 GB | `okx_history.py ingest1m` | — |
-| `bn_spot_1d` | Binance 现货日线，全部 USDT 交易对（含已下架） | 加密 | 1d | 587 | 2017-08-17 ～ 2026-04-30 | 无 | 27 MB | `binance_daily.py` | r08、r09 |
+| `bn_spot_1d` | Binance 现货日线，全部 USDT 交易对（含已下架） | 加密 | 1d | 587 | 2017-08-17 ～ 2026-04-30 | 仅 BTC/ETH，到 2026-12-23（2026-12-24 已解封使用） | 27 MB | `binance_daily.py` | r08、r09、r28 |
 | `bn_funding` | Binance U 本位永续资金费 | 加密 | 每次结算 | 469 | 2020-01-01 ～ 2026-04-30 | 无 | 16 MB | `binance_daily.py` | r08、r09 |
 | `bn_swap_1s` | Binance 永续 BTC/ETH 逐笔聚合的 1 秒 K 线 | 加密 | 1s | 2 | 2022-01-01 ～ 2026-04-30 | 无 | 6.9 GB | `binance_trades.py` | — |
 | `bn_metrics` | Binance 永续 BTC/ETH 持仓量、多空比 | 加密 | 5m | 2 | 2022-01-01 ～ 2026-04-30 | 无 | 26 MB | `binance_trades.py` | — |
@@ -152,7 +152,9 @@ df = lake.scan("cb_daily").filter(...).collect()   # 返回 polars LazyFrame，�
 - **来源**：`data.binance.vision/data/futures/um`。逐笔 aggTrades 月度归档；metrics 日度归档。
 - **命令**：`download`（大文件 3 个并发，小文件 12 个）、`ingest`。
 - **更新方式**：固定 2022-01-01 ～ 2026-04-30，只有 BTCUSDT、ETHUSDT，**没有封存段**。`bn_swap_1s` 分区 = 合约-月份（`BTC-USDT-SWAP-2024-03`），`bn_metrics` 分区 = 合约。
-- **raw**：`data/raw/binance/`，约 55 GB（`aggTrades` 55 GB，`metrics` 39 MB）。这是全仓库最大的一块。
+- **raw**：`data/raw/binance/`，现在只有 `metrics`（44 MB）。`aggTrades`（118 个月度 zip，2022-01 ～ 2026-11，约 62 GB）已于 2026-12-24 由用户确认删除，1 秒聚合全部保留在 `bn_swap_1s`。
+  - **不要直接运行 `download`**：它会把缺失的 62 GB 逐笔包全部重新下载。只补个别月份时，先改脚本里的 `FIRST/LAST`。
+  - 需要毫秒级单笔明细时，从 data.binance.vision 重新下载。
 - **字段**：
   - `bn_swap_1s`（2.64 亿行）：`ts`（秒）、`open/high/low/close`、`vol_quote`（USDT 成交额）、`buy_quote`（主动买入的 USDT 成交额）、`n_trades`（aggTrade 笔数）、`max_trade_quote`（这一秒最大一笔的 USDT 金额）、`inst_id`。
   - `bn_metrics`（5 分钟一条）：`ts`、`oi_value`（持仓价值，USDT）、`ls_ratio`（账户多空比）、`top_ls_ratio`（大户多空比）、`taker_ls_vol`（主动买卖量比）、`inst_id`。
@@ -389,3 +391,42 @@ df = lake.scan("cb_daily").filter(...).collect()   # 返回 polars LazyFrame，�
 - 没有港股、美股个股。美股只有指数（标普 500 价格指数 2004 起，FRED 的 `sp500` 只有 2016 起；纳斯达克综合指数）。
 - 汇率只有美元兑人民币。
 - 黄金只有一条国际金价序列（2006 起），没有国内金价（上海金交所）。
+
+### 附：`market_scan.py`、`tender_events.py`（2026-12-24 全市场方向复核）
+
+- **数据集**：`scan_ipo`（新股申购、中签率、首日表现，东方财富）、`scan_cb`（转债申购）、`dvol_1d`（Deribit BTC/ETH 波动率指数，2021-03 起）、`unlock_daily`（代币累计解锁量，DefiLlama）、`tender_events`（A 股要约收购事件，2014 年起，巨潮原文）、`tender_px`（对应股票不复权日线，含退市）。都有封存段。
+- **命令**：`market_scan.py ipo|cb|dvol|unlock|unlock_ingest|tender`；`tender` 需要 `uv run --with pypdf`，随后跑 `tender_events.py`。raw 在 `data/raw/scan/`。
+- **已知的坑**：
+  1. `unlock_daily` 是现在的解锁表，不是当时的快照，有前视风险；已去掉挖矿激励。
+  2. `tender_events` 由正则抽取，人工修正写在 `r20_market_scan.py` 的 `FIX`、`EXTRA`、`VOID`，直接用原表会有错。
+  3. `scan_ipo` 的 `PROFIT` 按首日均价一类口径，不是收盘收益；申购在封存前、上市在封存后的行要按 `LISTING_DATE` 过滤。
+
+### A 股主板个股与财报（2026-12-24）
+
+| 数据集 | 内容 | 范围 | 入库脚本 |
+|---|---|---|---|
+| `cn_stock_1d` | 主板（60、00）日线，含退市，3,380 只 | 2009-01～2026-04 | `cn_stock_panel.py` |
+| `cn_stock_gem_1d` | 创业板、科创板日线，含退市，2,003 只，字段同上 | 2009～2026-04 | `cn_stock_panel.py … gem` |
+| `cn_stock_old_1d` | 早期主板日线，含退市，1,662 只，字段同上 | 1999～2009 | `cn_stock_panel.py … old` |
+| `cn_stock_oos_1d` | OPP-009 判定用的主板日线，3,180 只；**2026-05 起在封存段，已为 OPP-009 解封一次** | 2025-06～2026-12-23 | `cn_stock_panel.py … oos` |
+| `cn_etf_nav` | 5 只代表性 ETF 的净值日收益、单位净值、场内收盘价（510300、512100、511260、518880、513500） | 上市起 | `cn_etf_nav.py` |
+| `fund_e1_meta`、`fund_e1_nav` | 沪深 300、标普 500、黄金、国债 / 政金债共 305 只存续基金：费率、规模、申购状态（2026-12-24 快照）；净值日收益、场内价和成交额 | 上市起；净值含封存段 | `cn_fund_e1.py` |
+| `cn_report` | 业绩报表：EPS、ROE、BPS、现金流、公告日 | 报告期 2008 起 | `cn_fund_em.py` |
+| `cn_holders` | 股东户数及公告日 | 2013 起 | `cn_fund_em.py` |
+
+- `cn_stock_1d`：`close` 不复权，总回报 = `close × adj`（新浪乘法因子）；`volume` 单位手，`turn` 为 %，`amount` 单位元；流通市值 ≈ `amount ÷ turn%`。腾讯自带后复权是加法口径，不能算收益。没有当时的 ST 名单。
+- `cn_report`、`cn_holders`：**退市公司没有记录**，缺失本身就含未来信息，不能当信号。数值可能是重述后的。
+- 都没有下载封存段。
+
+### 短线数据（2026-12-24，放在 `~/lab-data/`，不在 `data/` 里）
+
+| 位置 | 内容 | 范围 | 入库脚本 |
+|---|---|---|---|
+| `lighter/trades/日期.parquet` | Lighter 全部市场逐笔成交，7.6 GB | 2025-07-01～2026-04-30 | `lighter_trades.py` |
+| `lighter/markets.json` | Lighter 市场编号和价格、数量小数位（2026-12-24 快照） | — | 公开接口 `orderBooks` |
+| `bybit/ob1s/{BTCUSDT,ETHUSDT}/日期.parquet` | Bybit 订单簿整理成每秒一行：买一卖一、1～10bp 深度、吃单冲击、挂单变化 | 2025-08-21～2025-09-28，未下完 | `bybit_ob.py`、`ob_sec.c` |
+| `short/` | OPP-008 的中间特征、模型和预测，20 GB，可以重算 | 见 [OPP008-interim.md](research/OPP008-interim.md) | `r51`～`r61` |
+
+- Lighter 的 `price`、`size` 是整数，要按 `markets.json` 的小数位换算；`is_maker_ask=True` 表示吃单买入；有少量价格为 0 的记录，要过滤。
+- Bybit 的 200 档在 BTC 上大约只覆盖中价两侧 8bp，所以 `db10`、`da10` 常等于 `db5`、`da5`。2025-08-21 以前是 500 档包，每天每币约 0.35～0.7 GB。
+- 这些数据不经过 `lab.lake`，没有封存保护，用的时候自己把好日期。

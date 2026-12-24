@@ -125,8 +125,8 @@ def build():
     sections = re.split(r"<h2>.*?</h2>", render(source))
     assert len(sections) == 6
     tables = re.findall(r"<tr>(.*?)</tr>", sections[1], re.DOTALL)
-    findings = [re.findall(r"<td>(.*?)</td>", row, re.DOTALL) for row in tables[1:3]]
-    assert len(findings) == 2 and all(len(row) == 3 for row in findings)
+    findings = [re.findall(r"<td>(.*?)</td>", row, re.DOTALL) for row in tables[1:4]]
+    assert len(findings) == 3 and all(len(row) == 3 for row in findings)
     catalog = render(DOC / "data-catalog.md")
     assets = catalog.split('id="news-data"')[1].split("</h3>", 1)[1].split("<h2>", 1)[0]
     docpaths = {
