@@ -54,14 +54,14 @@ def hours(a, b):
 
 
 def c5m():
-    """封存段 5 分钟条，接在旧文件最后 60 天之后；上市天数沿用旧文件的起点。"""
+    """封存段 5 分钟条，接在旧文件 2025-12 起的部分之后（滚动窗口按行数算，留足余量）；上市天数沿用旧文件的起点。"""
     old = pl.scan_parquet(D / "okx5m.parquet"); first = {r[0]: r[1] for r in old.group_by("inst_id").agg((c_("ts") - pl.duration(days=c_("age"))).min()).collect().rows()}
     q = lake.scan("okx_swap_1m", unseal=True, reason=WHY).filter(c_("ts") >= S0); ids = q.select("inst_id").unique().collect()["inst_id"].sort().to_list(); out = []
     for i in ids:
         d = q.filter(c_("inst_id") == i).sort("ts").collect(); f = first.get(i, d["ts"][0])
         g = d.group_by_dynamic("ts", every="5m").agg(open=c_("open").first(), high=c_("high").max(), low=c_("low").min(), close=c_("close").last(), vol=c_("vol_quote").sum(), rv=(c_("close").log().diff() ** 2).sum(), c1=c_("close").first(), h1=c_("high").first(), l1=c_("low").first())
         out.append(g.with_columns(inst_id=pl.lit(i), age=(c_("ts") - pl.lit(f)).dt.total_days()))
-    n = pl.concat(out); o = old.filter(c_("ts") >= datetime(2026, 3, 1, tzinfo=UTC)).collect(); pl.concat([o.select(n.columns).cast(dict(n.schema)), n]).write_parquet(D / "okx5m_s.parquet", compression="zstd")
+    n = pl.concat(out); o = old.filter(c_("ts") >= datetime(2025, 12, 1, tzinfo=UTC)).collect(); pl.concat([o.select(n.columns).cast(dict(n.schema)), n]).write_parquet(D / "okx5m_s.parquet", compression="zstd")
     e = n.group_by("inst_id").agg(c_("ts").max())["ts"]; print("品种", len(ids), "最晚", e.max(), "BTC 最晚", n.filter(c_("inst_id") == "BTC-USDT-SWAP")["ts"].max())
 
 
