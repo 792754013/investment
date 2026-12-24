@@ -23,7 +23,8 @@
 - **不做任何前向记录或纸面跟踪**（用户 2026-12-24）：不提议、不询问、不列为下一步或通过条件；只找有用的方案。
 - **用户的决定**（plan.md 第 9 节）：以赚钱为主；A 股资金最多约 30 万元，前提是风险可控（plan.md 3.3 节限额，单机会上限 30 万元）；研究时间按 plan.md 3.4 节按需投入（执行研究前 2～3 个月每月约 5～10 小时，之后每季度约 2 小时）；1 个月内开户；加密方向不再以法律风险为前置条件（用户 2026-11-03 决定，由用户自行判断），和其他增量机会一样按准入六问、G0、G1 走。
 - **底仓政策由用户自定**，不替用户选配置比例，也不替用户选产品；执行研究只给比较和结论。
-- **一切在本地 Mac 上跑**：不买 VPS，也不要建议购买；不搭 Go 平台；没有通过 plan.md 第 7 节的条件之前，不写自动下单代码；不买付费数据。定时任务用 launchd，Mac 休眠或断网造成的缺口如实记录，不插值。
+- **本项目以 Windows 台式机为主**（用户 2026-12-24 决定，原来在 Mac 上跑）：仓库在 `C:\Users\79275\github\investment`，大文件在 `C:\Users\79275\lab-data`。研究只在这台上跑，不要和 Mac 同时跑，避免 `research/trials.csv` 冲突。其他文档里写的"本地 Mac"都按这台理解。
+- **一切在本地跑**：不买 VPS，也不要建议购买；不搭 Go 平台；没有通过 plan.md 第 7 节的条件之前，不写自动下单代码；不买付费数据。定时任务用 Windows 任务计划程序（`ops/launchd/` 只适用于 Mac），电脑休眠或断网造成的缺口如实记录，不插值。
 - `research/` 下的代码是一次性原型，够用即可，不要为将来做抽象。各方向共用的只有 `research/src/lab/`：数据湖 `lake`、封存 `seal`、试验日志 `trials`、收益指标和显著性 `metrics`、交易成本 `costs`（默认悲观）、A 股交易日历 `calendar`；新代码优先用这些，不要再各写一遍。
 
 ## 研究纪律（硬性规定）
@@ -56,13 +57,23 @@
 
 ## 命令
 
-```bash
+在 PowerShell 里、仓库根目录下运行：
+
+```powershell
+$env:PYTHONUTF8 = '1'       # 每个新终端先设一次，否则读写中文文件会报错或乱码
 uv sync --all-packages      # 安装或更新环境
 uv run pytest -q            # 跑测试
 uv run jupyter lab          # notebook
 ```
 
-如果出现 `ModuleNotFoundError: No module named 'lab'`：macOS 给 `.venv` 里的 `.pth` 文件加了 hidden 标记，Python 3.13 会跳过它。运行 `chflags nohidden .venv/lib/python3.13/site-packages/*.pth` 即可。这个标记会被系统反复加回来（疑似 iCloud 同步 Documents），所以每次运行脚本前都先执行一次。
+Windows 上要注意：
+
+- Python 用官方安装版（`C:\Program Files\Python313`），项目环境的解释器是 `.venv\Scripts\python.exe`。文档里的 `.venv/bin/python` 和 `export X=...` 是 Mac 写法，要换成对应的 Windows 写法。
+- 深度学习用单独的环境 `C:\Users\79275\lab-data\venv-dl`（PyTorch CUDA 版，显卡 RTX 5060 Ti 8 GB），训练日志在 `C:\Users\79275\lab-data\logs`。
+- `research/ingest/bybit_ob.py` 还不能在这台上跑：缺 `unzip` 和 C 编译器；而且 `ob_sec.c` 用 `long` 存毫秒时间戳，在 Windows 上只有 32 位，会算错。要在 WSL2 里跑，或者先改代码。
+- `test_result_page.py` 会因为路径里的反斜杠失败，是已知的系统差异，和研究结果无关。
+
+只在 Mac 上：如果出现 `ModuleNotFoundError: No module named 'lab'`，是 macOS 给 `.venv` 里的 `.pth` 文件加了 hidden 标记，Python 3.13 会跳过它。运行 `chflags nohidden .venv/lib/python3.13/site-packages/*.pth` 即可。这个标记会被系统反复加回来（疑似 iCloud 同步 Documents），所以每次运行脚本前都先执行一次。
 
 ## 安全
 
