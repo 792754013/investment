@@ -1,5 +1,7 @@
 # OPP-008 加密永续短线：阶段结论与迁移说明
 
+> 已有最终结论：[OPP008-conclusion.md](OPP008-conclusion.md)。以下是 2026-12-24 迁移前的中间记录。
+
 - 日期：2026-12-24。用户要求停止，转到配置更高的台式机继续。
 - **状态：未完成，没有证明能盈利。** 深度学习和带订单簿的模型都没有结果，也没有做独立复核。
 - 方案见 [OPP008-shortterm-plan.md](OPP008-shortterm-plan.md)。试验记录在 `research/trials.csv`，实验名 `r51_short`，179 行（包括一次有 NaN 的重复运行，以及 HYPE 的 4 行无效结果）。

@@ -423,6 +423,7 @@ df = lake.scan("cb_daily").filter(...).collect()   # 返回 polars LazyFrame，�
 | 位置 | 内容 | 范围 | 入库脚本 |
 |---|---|---|---|
 | `lighter/trades/日期.parquet` | Lighter 全部市场逐笔成交，7.6 GB | 2025-07-01～2026-04-30 | `lighter_trades.py` |
+| `lighter/funding.parquet` | Lighter 每小时资金费，82 个市场，多头付为正（小数） | 2025-07～2026-04 | `lighter_funding.py` |
 | `lighter/markets.json` | Lighter 市场编号和价格、数量小数位（2026-12-24 快照） | — | 公开接口 `orderBooks` |
 | `bybit/ob1s/{BTCUSDT,ETHUSDT}/日期.parquet` | Bybit 订单簿整理成每秒一行：买一卖一、1～10bp 深度、吃单冲击、挂单变化 | 2025-08-21～2025-09-28，未下完 | `bybit_ob.py`、`ob_sec.c` |
 | `short/` | OPP-008 的中间特征、模型和预测，20 GB，可以重算 | 见 [OPP008-interim.md](research/OPP008-interim.md) | `r51`～`r61` |

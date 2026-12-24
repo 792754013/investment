@@ -56,11 +56,12 @@ def main(kind, fo, start, ep):
     for k in range(n):
         i = rng.choice(ix, B); x = batch(X, i); y = torch.from_numpy(T[i]).to(D); l = nn.functional.mse_loss(net(x), y); opt.zero_grad(); l.backward(); nn.utils.clip_grad_norm_(net.parameters(), 1.); opt.step(); sch.step()
         if k % 700 == 699: print(k + 1, round(l.item(), 4), round(time.time() - t), "秒", flush=True)
-    net.eval(); R = []; del X, Y, T
+    torch.save(net.state_dict(), O / f"dl_{kind}_{fo}.pt"); net.eval(); R = []; del X, Y, T, x, y, l; V = 2048  # 预测批量：8192 会超出 8 GB 显存，溢出到内存后极慢
+    if D == "cuda": torch.cuda.empty_cache()
     with torch.no_grad():
         for y, m in months(a, b):
             x = np.load(O / f"seq_{y}-{m:02d}.npy"); yy = np.load(O / f"seqy_{y}-{m:02d}.npy"); s0 = int(datetime(y, m, 1, tzinfo=UTC).timestamp()) - 7300
-            j = np.arange(7300, len(x), 10); q = np.concatenate([net(batch(x, j[u:u + 8192])).cpu().numpy() for u in range(0, len(j), 8192)]).reshape(-1, 2, 3); R.append((s0 + j, q, yy[j]))
+            j = np.arange(7300, len(x), 10); q = np.concatenate([net(batch(x, j[u:u + V])).cpu().numpy() for u in range(0, len(j), V)]).reshape(-1, 2, 3); R.append((s0 + j, q, yy[j])); print("预测", y, m, round(time.time() - t), "秒", flush=True)
     s, q, yy = (np.concatenate([r[i] for r in R]) for i in range(3))
     for c, nm in enumerate(("BTC", "ETH")):
         v = yy[:, c, 3]; p = q[:, c] * v[:, None] * np.sqrt([30, 60, 120]) * 1e4
@@ -68,7 +69,6 @@ def main(kind, fo, start, ep):
         if fo in "AB":
             for h in range(3):
                 z = yy[:, c, h] * 1e4; k = np.isfinite(z); pp, z = p[k, h], z[k]; print(nm, fo, kind, (30, 60, 120)[h], "IC", round(np.corrcoef(pp, z)[0, 1], 4), {u: round(float((np.sign(pp) * z)[np.abs(pp) >= np.quantile(np.abs(pp), 1 - u)].mean()), 2) for u in (.1, .01, .001)}, flush=True)
-    torch.save(net.state_dict(), O / f"dl_{kind}_{fo}.pt")
 
 
 if __name__ == "__main__": main(sys.argv[1], sys.argv[2], sys.argv[3], int(sys.argv[4]))
