@@ -8,7 +8,7 @@ import polars as pl
 from lab import trials
 from r84_v3model import D, Book, SEG, U, c_, cs, hh, segs, sim, turn
 
-NC = {"SAMSUNGUSDT", "SKHYNIXUSDT", "OPENAIUSDT", "BEUSDT"}; S0 = SEG[:6] + SEG[7:]
+NC = {x + "USDT" for x in "SAMSUNG SKHYNIX OPENAI BE STRC ANTHROPIC PANW CXMT UNITREE GIGADEV ZHONGJI ZHIPU MINIMAX CSOPSKHYNIX2L NVDL".split()}; S0 = SEG[:6] + SEG[7:]
 
 
 def prep(suf="", a=U(2021, 7), b=U(2026, 5)):

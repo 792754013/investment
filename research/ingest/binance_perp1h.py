@@ -56,4 +56,20 @@ def ingest():
     print("无资金费", bad)
 
 
-if __name__ == "__main__": asyncio.run(main()) if sys.argv[1] == "download" else ingest()
+def funddec():
+    """月度归档没有的 2026-12 资金费，从公开接口批量补（不带合约名，每次 1000 条，间隔 5 秒；被限频就停），part = 合约@2026-12。"""
+    import time
+    from datetime import UTC, datetime
+    s0, b = (int(datetime(2026, 12, d, tzinfo=UTC).timestamp() * 1000) for d in (1, 21)); rows = []; k = 0
+    with httpx.Client(timeout=30, headers=UA) as c:
+        while s0 < b:
+            r = c.get("https://fapi.binance.com/fapi/v1/fundingRate", params={"startTime": s0, "endTime": b - 1, "limit": 1000}); k += 1; r.raise_for_status(); x = r.json(); rows += x; t = max((int(y["fundingTime"]) for y in x), default=b)
+            if len(x) < 1000: break
+            if t == s0: raise RuntimeError("同一毫秒超过 1000 条")
+            s0 = t; time.sleep(5)
+    d = pl.DataFrame({"ts": [int(x["fundingTime"]) for x in rows], "inst_id": [x["symbol"] for x in rows], "funding_rate": [float(x["fundingRate"]) for x in rows]}).unique(["ts", "inst_id"]).filter(pl.col("inst_id").str.ends_with("USDT")).with_columns(pl.from_epoch("ts", time_unit="ms").dt.replace_time_zone("UTC")).sort("inst_id", "ts")
+    for (s,), g in d.group_by("inst_id", maintain_order=True): lake.write("bn_swap_fund", g.select("ts", "funding_rate", "inst_id"), ts_col="ts", part=f"{s}@2026-12")
+    print("补资金费 请求", k, "合约", d["inst_id"].n_unique(), "行", d.height, d["ts"].min(), d["ts"].max())
+
+
+if __name__ == "__main__": {"download": lambda: asyncio.run(main()), "ingest": ingest, "funddec": funddec}[sys.argv[1]]()
