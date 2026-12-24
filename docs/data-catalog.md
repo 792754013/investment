@@ -60,6 +60,8 @@ df = lake.scan("cb_daily").filter(...).collect()   # 返回 polars LazyFrame，�
 | `okx_swap_1m` | OKX 永续 1 分钟 K 线 | 加密 | 1m | 393 | 2021-12-31 ～ 2026-04-30 | 有 | 4.6 GB | `okx_history.py ingest1m` | — |
 | `bn_spot_1d` | Binance 现货日线，全部 USDT 交易对（含已下架） | 加密 | 1d | 587 | 2017-08-17 ～ 2026-04-30 | 仅 BTC/ETH，到 2026-12-23（2026-12-24 已解封使用） | 27 MB | `binance_daily.py` | r08、r09、r28 |
 | `bn_funding` | Binance U 本位永续资金费 | 加密 | 每次结算 | 469 | 2020-01-01 ～ 2026-04-30 | 无 | 16 MB | `binance_daily.py` | r08、r09 |
+| `bn_swap_1h` | Binance U 本位永续小时线，全部 USDT 合约（含已下架），带主动买入额 | 加密 | 1h | 935 | 2020-01-01 ～ 2026-04-30 | 有，到 2026-12-20（2026-12-25 已用掉） | — | `binance_perp1h.py` | r83～r90_v3 |
+| `bn_swap_fund` | Binance 永续资金费，全部 USDT 合约；2026-12 来自接口（part 带 `@2026-12`） | 加密 | 每次结算 | 935 | 2020-01-01 ～ 2026-04-30 | 有，到 2026-12-20（已用掉） | — | `binance_perp1h.py` | r83～r90_v3 |
 | `bn_swap_1s` | Binance 永续 BTC/ETH 逐笔聚合的 1 秒 K 线 | 加密 | 1s | 2 | 2022-01-01 ～ 2026-04-30 | 无 | 6.9 GB | `binance_trades.py` | — |
 | `bn_metrics` | Binance 永续 BTC/ETH 持仓量、多空比 | 加密 | 5m | 2 | 2022-01-01 ～ 2026-04-30 | 无 | 26 MB | `binance_trades.py` | — |
 | `ext_sentiment` | 恐惧贪婪指数 | 外部 | 1d | 1 序列 | 2018-02-01 ～ 2026-04-30 | 有 | 20 KB | `ext_daily.py` | r09 |

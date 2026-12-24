@@ -71,6 +71,7 @@ def sim(bk, q, st, z, hl=24., cap=.05, band=.002, neu=("one", "beta", "vol", "si
             for _ in range(3): x = x - (A * iv[:, None]) @ np.linalg.solve(A.T @ (A * iv[:, None]), A.T @ x); x = x / np.abs(x).sum(); x = np.clip(x, -cap, cap)
             g[i[k]] = x / np.abs(x).sum()
         if tt >= T - 1: break
+        if tt >= 24: w = np.where(bk.ok[tt - 24:tt + 1].any(0), w, 0.)  # 停牌满 24 小时按最后价了结，防止重新上线后按新价计入
         dw = a * (g - w); dw = np.where(np.abs(g - w) < band, np.where(g == 0, dw, 0), dw); dead = (g == 0) & (np.abs(w) < .0005); dw = np.where(dead, -w, dw); dw = np.where(bk.ok[tt], dw, 0); dw = np.where(tt > bk.last, -w, dw); w = w + dw; tn[m] = np.abs(dw).sum(); W[m] = w; gr[m] = np.abs(w).sum()
         e = min((t[st[m + 1]] if m + 1 < n else t[s0] + 4) + delay, T - 1); R = np.nan_to_num(bk.PF[e] / bk.PF[tt] - 1); pp[m] = w * R - w * (cf[e + 1] - cf[tt + 1]); pr[m] = (w * R).sum(); fu[m] = (w * (cf[e + 1] - cf[tt + 1])).sum(); w = w * (1 + R)
     return dict(t=t[st[:-1]], pr=pr, fu=fu, tn=tn, gr=gr, W=W, pp=pp)
