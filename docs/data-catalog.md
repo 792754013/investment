@@ -429,6 +429,7 @@ df = lake.scan("cb_daily").filter(...).collect()   # 返回 polars LazyFrame，�
 | `lighter/markets.json` | Lighter 市场编号和价格、数量小数位（2026-12-24 快照） | — | 公开接口 `orderBooks` |
 | `lighter/liq/日期.parquet` | Lighter 爆仓、自动减仓标记：`ts`、`m`、`is_maker_ask`、`kind`、`n`（该键下爆仓笔数）、`nall`（该键下全部笔数），按前三列和逐笔对接 | 2025-01-17～2026-04-30 | `lighter_liq.py` |
 | `lighter/trades_early/日期.parquet` | 同 `trades`，另有 `trade_type` | 2025-01-17～2025-06-30 | `lighter_liq.py` |
+| `lighter/fees/日期.parquet` | Lighter 逐笔实付手续费，按 市场 × 账户 汇总：`mq`/`tq` 挂单/吃单额，`mf`/`tf` 费用，`lf` 强平罚金，`fi` 接入方费用（美元）；收费档 2026-02-08 起上调 | 2025-07-01～2026-04-30 | `lighter_fees.py` |
 | `bybit/ob1s/{BTCUSDT,ETHUSDT}/日期.parquet` | Bybit 订单簿整理成每秒一行：买一卖一、1～10bp 深度、吃单冲击、挂单变化 | 2025-08-21～2025-09-28，未下完 | `bybit_ob.py`、`ob_sec.c` |
 | `short/` | OPP-008 的中间特征、模型和预测，20 GB，可以重算 | 见 [OPP008-interim.md](research/OPP008-interim.md) | `r51`～`r61` |
 
