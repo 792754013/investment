@@ -14,7 +14,7 @@ from lab import lake
 sys.path.insert(0, str(Path(__file__).parents[1] / "ingest"))
 from binance_daily import STABLE_FIAT, TOKENIZED_STOCKS
 
-D = Path.home() / "lab-data/short"; c_ = pl.col; T0 = datetime(2020, 1, 1, tzinfo=UTC); NT = 120; STEP = 4
+D = Path.home() / "lab-data/short"; c_ = pl.col; T0 = datetime(2020, 1, 1, tzinfo=UTC); NT = 120; LO = 0; MINV = 2e6; STEP = 4
 NOTCOIN = {x[:-1] for x in TOKENIZED_STOCKS} | {"XAU", "XAG", "XPT", "XPD", "PAXG", "XAUT", "BTCDOM", "DEFI", "FOOTBALL", "BLUEBIRD", "BTCST", "COPPER", "NATGAS", "CL", "BZ", "TSLA", "MSTR", "AMZN", "PLTR", "HOOD", "INTC", "COIN", "CRCL", "QQQ", "SPY", "EWY", "EWJ"}
 
 
@@ -45,7 +45,7 @@ def build(end, suf, unseal):
     lc = np.log(C); r = np.nan_to_num(np.diff(lc, axis=0, prepend=np.nan)); r[~live] = 0; L = np.vstack([np.full((1, N), np.nan), lc[:-1]])  # L[t]=t 时刻已知的最新收盘
     days = T // 24; dv = V[:days * 24].reshape(days, 24, N).sum(1); U = np.zeros((T, N), bool); rkm = np.full((T, N), np.nan); v30 = np.full((T, N), np.nan)
     for k in range(30, days + (T % 24 > 0)):
-        m = np.median(dv[k - 30:k], 0); s = slice(k * 24, min((k + 1) * 24, T)); lv = live[k * 24 - 1]; e = lv & (age[k * 24] >= 90) & (m > 2e6); j = np.where(e)[0]; j = j[np.argsort(-m[j])][:NT]; U[s, j] = True; rkm[s, j] = np.arange(len(j)); v30[s] = m
+        m = np.median(dv[k - 30:k], 0); s = slice(k * 24, min((k + 1) * 24, T)); lv = live[k * 24 - 1]; e = lv & (age[k * 24] >= 90) & (m > MINV); j = np.where(e)[0]; j = j[np.argsort(-m[j])][LO:NT]; U[s, j] = True; rkm[s, j] = np.arange(len(j)); v30[s] = m
     var = lambda n: rs(r**2, n) / n; sd = np.sqrt(var(720)).clip(1e-3); sd7 = np.sqrt(var(168)).clip(1e-3); sd1 = np.sqrt(var(24)).clip(1e-4); rb = r[:, [bt]]
     beta = (rs(r * rb, 720) / rs(rb**2, 720).clip(1e-9)).clip(0, 3); F = {}
     lag = lambda n: np.vstack([np.full((n, N), np.nan), L[:-n]])
