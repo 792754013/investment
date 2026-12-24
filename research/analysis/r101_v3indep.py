@@ -51,7 +51,7 @@ if __name__ == "__main__":
     else:
         if (D / "v3_indep.parquet").exists(): sys.exit("已经跑过一次，不能再跑")
         R = {}; oa = run("_a", "v3p_a.parquet", hh(U(2021, 7)), E, 15); ob = run("_f", "v3p_b.parquet", hh(U(2020, 7)), hh(U(2021, 7)), 7)
-        for nm, a, b in [("A 全程", hh(U(2021, 7)), E)] + [(f"A {y}", max(hh(U(y, 1)), hh(U(2021, 7))), min(hh(U(y + 1, 1)), E)) for y in range(2021, 2027)] + [("A 26-05～12-20", hh(U(2026, 5)), E), ("A 26-10～12-20", hh(U(2026, 10)), E)]:
+        for nm, a, b in [("A 全程", hh(U(2021, 7)), E)] + [(f"A {y}", max(hh(U(y, 1)), hh(U(2021, 7))), min(hh(U(y + 1, 1)), E)) for y in range(2022, 2027)] + [("A 26-05～12-20", hh(U(2026, 5)), E), ("A 26-10～12-20", hh(U(2026, 10)), E)]:
             R[nm] = {c: s1(oa, c, a, b) for c in (0, 7, 15, 25)}; print(nm, "15bp", R[nm][15], "| 零成本/7/25 合计", [R[nm][c]["合计"] for c in (0, 7, 25)])
         R["B"] = {c: s1(ob, c, hh(U(2020, 7)), hh(U(2021, 7))) for c in (0, 7, 15)}; print("B", R["B"]); print("换手", turn(oa), turn(ob)); pc = np.sort(oa["pp"].sum(0))[::-1]; print("A 毛收益", round(float(pc.sum()) * 100, 1), "最赚10币", round(float(pc[:10].sum()) * 100, 1), "最赚30币", round(float(pc[:30].sum()) * 100, 1))
         u, x = daily(oa, 15); v = pl.read_parquet(D / "v3_fixed.parquet"); j = pl.DataFrame({"day": u, "a": x}).join(v, on="day"); print("A 与主组合日收益相关", round(float(np.corrcoef(j["a"], j["x"])[0, 1]), 3)); pl.DataFrame({"day": u, "x": x}).write_parquet(D / "v3_indep.parquet")
