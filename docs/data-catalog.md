@@ -371,7 +371,7 @@ df = lake.scan("cb_daily").filter(...).collect()   # 返回 polars LazyFrame，�
 - 没有全市场个股日线。现有的只有：转债正股 963 只（不复权，2006 起）、调样名单个股 3,205 只（后复权，只有收盘和成交额，2020 起）。两者都不是按"全部上市过的股票"取的。
 - 没有任何分钟线、逐笔、盘口（个股、转债、基金、指数都没有）。
 - 没有财务数据、估值（PE、PB）、股本、分红送转表、ST 和停牌标记、涨跌停价。
-- 没有 ETF 的价格和净值（只有 LOF），没有全市场公募基金净值（货基只有 72 只样本）。
+- ETF 只有 33 只跨境 ETF 的价格和净值（`d10_etfprem_*`）、7 只宽基 ETF 的净值（`d10_etf_nav`），见文末，没有全市场公募基金净值（货基只有 72 只样本）。
 - 没有指数成分股和权重的完整历史（只有中证 500 / 1000、国证 2000 的调入调出，2021 起）。
 - 没有转债转股价历史表、评级历史（见 3.5 节）。
 - 没有国债收益率曲线、Shibor、LPR（只有逆回购、同业存单指数、中证债券指数）。
@@ -379,8 +379,8 @@ df = lake.scan("cb_daily").filter(...).collect()   # 返回 polars LazyFrame，�
 - 没有中国宏观数据（CPI、PMI、社融等）。
 
 **期货、期权**
-- 没有 A 股股指期货、商品期货、国债期货。
-- 没有任何期权数据（上交所 ETF 期权、中金所股指期权、Deribit 等加密期权）。
+- 没有 A 股股指期货。商品期货、国债期货逐合约日线已于 2026-12-25 补上（`d10_cnfut_contract`，见文末）。
+- 没有境内期权数据（上交所 ETF 期权、中金所股指期权）。Deribit BTC 期权已于 2026-12-25 补上一部分（`d10_drb_*`，见文末）。
 
 **加密**
 - 没有订单簿深度和买卖价差。
@@ -436,3 +436,28 @@ df = lake.scan("cb_daily").filter(...).collect()   # 返回 polars LazyFrame，�
 - Lighter 的 `price`、`size` 是整数，要按 `markets.json` 的小数位换算；`is_maker_ask=True` 表示吃单买入；有少量价格为 0 的记录，要过滤。
 - Bybit 的 200 档在 BTC 上大约只覆盖中价两侧 8bp，所以 `db10`、`da10` 常等于 `db5`、`da5`。2025-08-21 以前是 500 档包，每天每币约 0.35～0.7 GB。
 - 这些数据不经过 `lab.lake`，没有封存保护，用的时候自己把好日期。
+
+### 旧方向重审用的数据（2026-12-25）
+
+- `fund_enh_nav`（lake，封存段自动分开）：沪深 300、中证 500、中证 1000 指数增强基金 A 类共 203 只的净值日收益，字段 `ts`、`code`、`name`、`idx`、`ret`、`nav`。只有现存基金，有幸存者偏差。入库脚本 `cn_fund_enh.py`；并发太高会漏抓。
+- `~/lab-data/lighter/hexec/日期.parquet`：Lighter 每个整点后 10 分钟内的主动买、卖均价和金额，2025-07-01～2026-04-30。脚本 `lighter_hour_exec.py`。
+
+### 十个方向深入研究的数据（2026-12-25）
+
+数据集名都以 `d10_` 开头，行情截至 2026-04-30。结论见 `docs/research/DEEP10-conclusion.md`。
+
+| 数据集 | 内容 | 入库脚本 | 注意 |
+|---|---|---|---|
+| `d10_cnfut_contract`、`d10_cnfut_spec` | 国内商品、国债期货逐合约日线（2002 起）；品种的乘数、费率、保证金、开户门槛 | `deep10_cnfut.py` | 先读 `docs/research/deep10/cnfut-data.md`。大商所结算价、持仓量 2018-12 起才有；费率和保证金只有现在的快照；没有连续合约；先过滤 `traded` |
+| `d10_etfprem_px`、`_nav`、`_notice`、`_halt` | 33 只跨境 ETF 的场内价、净值、公告、临时停牌日 | `deep10_etfprem.py`、`deep10_etfprem_halt.py` | 拆分在净值 T 日生效，场内价 T+1 才变；美股类净值 T+1 晚才公布 |
+| `d10_cb_terms`、`d10_cb_notice`、`d10_cb_abort` | 可转债发行条款（含退市）、发行公告、中止类公告 | `deep10_cbrights.py` | 5 只退市券换了代码；2021 年公告漏得多 |
+| `d10_fund_size`、`d10_fund_nav`、`d10_etf_nav` | 指数增强基金的季度规模、净值（含已清盘），7 只宽基 ETF 净值 | `deep10_fund.py` | `d10_fund_size` 的 `ts` 是可用日，不是报告期 |
+| `d10_ipo`、`d10_ipo_alloc` | 新股发行和首日表现；公募网下逐户获配（2023-02 起） | `deep10_fund.py`、`deep10_ipo_alloc.py` | `d10_ipo` 有重复行，先去重；获配明细起点是脚本写死的，仍缺 10 只新股 |
+| `d10_ex_events`、`_perp`、`_min`、`_fund` | OKX、Bybit、Binance 下架和监控标签公告，事件前后的分钟线和资金费 | `deep10_exevents.py`（下载用 `deep10_exann.py` 等） | 有同名不同币和已停牌的合约，按价格比和成交额过滤 |
+| `d10_us_daily` | SPY、TLT、IEF、先锋国债基金、期货连续等 17 个美国序列 | `deep10_yahoo.py`、`deep10_yahoo_tmf.py` | VUSTX、VFITX 的整月分红记在月末最后一天，月末研究要按天摊开（`r126_month_end_fix.py` 的 `spread()`）；期货连续有换月跳空 |
+| `d10_vx_contract`、`d10_vix_index` | VIX 期货逐合约（2004 起）；VIX、VIX3M 和相关 ETF | `deep10_cboe.py` | `settle` 为 0 的有 1,001 行，先用 `close` 代替，仍为 0 的丢弃 |
+| `d10_uvxy_funding` | UVXY 永续资金费，2026-06 起 | `deep10_uvxyfund.py` | 全部在封存段，只用于核实费率 |
+| `d10_drb_*` | Deribit BTC 期权：合约表、结算价、DVOL、永续分钟线、逐笔成交、分钟线 | `deep10_deribit.py` | 带方向的逐笔只有 2024-11-22 以后，更早只有分钟线 |
+| `d10_tardis_drb_trades`、`d10_tardis_drb_quotes` | Tardis 免费样本：每月 1 日逐笔；盘口只有 6 天 | `deep10_deribit.py` | 盘口样本太少，只能粗估价差 |
+
+另外查到一个旧数据的坑：`bn_swap_1h` 里已停牌、已下架的合约会一直补价格不动、成交为零的 K 线，使用前要按成交额剔除。
